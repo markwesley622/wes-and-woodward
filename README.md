@@ -109,6 +109,10 @@ Builder: `pipeline/build_prospects.py` -> `data/site/prospects.json` + `data/sit
     injects the worker, runs the refresh + current-season league pulls, and sets the old tables aside so a
     failed run restores them. Exit 2 = session expired: re-run `ep_login.py`. Headless Chromium (and spoofed
     headless Chrome) is blocked by EP's Cloudflare challenge, which is why the window is headed but off-screen.
+  - One page at a time, no browser session: `pipeline/ep_ingest.py <player|system|league> <saved page>` is the Python
+    twin of the worker's extractors. It takes a saved .html (or a scrape result saved as JSON with `rawHtml`) and writes
+    the same record. Used 2026-11-28 to add Michael Hage after the Larkin trade while the nightly pull was blocked.
+    Afterwards rsync `data/raw/ep/` into the nightly mirror or the next nightly rebuilds without the new pages.
   - By hand: inject `ep_worker.js` into an EP tab in Mark's personal Chrome via claude-in-chrome, then run the
     two queue scripts (delete the current season's league tables first so they re-pull).
 - NHL season pools for the percentiles: `data/raw/nhl_seasons/skaters_<season>.json` (NHL stats API).
