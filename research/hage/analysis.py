@@ -33,7 +33,7 @@ S["roleThresholds"] = {"bySeason": {s: {k: (round(v, 3) if isinstance(v, float) 
 
 def pgp_at(pctile, season="2025-2026"):
     v = pools[(season, "F")]["vals"]; return v[min(len(v) - 1, int(pctile / 100 * len(v)))]
-S["percentileToPoints"] = {str(p): {"pgp": round(pgp_at(p), 3), "per82": round(82 * pgp_at(p), 1), "per84": round(84 * pgp_at(p), 1)} for p in (27, 39, 43, 50, 60, 71, 73, 82, 88, 95)}
+S["percentileToPoints"] = {str(p): {"pgp": round(pgp_at(p), 3), "per82": round(82 * pgp_at(p), 1), "per84": round(84 * pgp_at(p), 1)} for p in (27, 39, 43, 46, 47, 50, 56, 60, 71, 73, 77, 82, 88, 95)}
 
 # ---- each cohort player's peak season, measured against that season's center lines
 NHLPOS = {}
@@ -94,9 +94,10 @@ def rows(nbrs):
 
 me = json.load((ROOT / "data" / "site" / "prospects" / "8484799.json").open())
 A = me["anchor"]; AGE = me["ceiling"]["age"]
-nb, pool_n = neighbours(AGE, A["feature"])
+PICK = me["draft"]["overall"]; PW = me["ceiling"]["pickWeight"]
+nb, pool_n = neighbours(AGE, A["feature"], PICK, PW)
 site = describe(nb); assert abs(site["expected"] - me["ceiling"]["expected"]) < 0.05, (site["expected"], me["ceiling"]["expected"])
-S["site"] = {"age": AGE, "nhle": A["feature"], "poolN": pool_n, **site, "rows": rows(nb)}
+S["site"] = {"age": AGE, "nhle": A["feature"], "poolN": pool_n, "score": me["score"], "pedigreeWeight": me["blend"]["w"], **site, "rows": rows(nb)}
 
 # ---- scenarios: what the number rests on
 last = me["trajectory"]["from"]; cur_pg = A["pts"] / A["lineGp"]; last_pg = 52 / 39; full = 39
@@ -109,8 +110,8 @@ S["scenarios"] = [
     scen("Last season only (what the list said before he reached 10 games)", AGE - 1, last["feature"], 21, 0.5, "52 points in 39, age 19, draft slot at quarter weight"),
     scen("This season, cools to last year's rate the rest of the way", AGE, rest_last * A["coef"], note=f"{rest_last * full:.0f} points in {full}"),
     scen("This season, splits the difference the rest of the way", AGE, rest_mid * A["coef"], note=f"{rest_mid * full:.0f} points in {full}"),
-    scen("This season as is (the live number)", AGE, A["feature"], note=f"{A['pts']} points in {A['lineGp']}, a {cur_pg * full:.0f}-point pace over {full}"),
-    scen("This season as is, draft slot switched back on at quarter weight", AGE, A["feature"], 21, 0.5, "what pedigree would add if it still counted at draft+2"),
+    scen("This season as is (the live number, draft slot at one-eighth weight)", AGE, A["feature"], PICK, PW, note=f"{A['pts']} points in {A['lineGp']}, a {cur_pg * full:.0f}-point pace over {full}"),
+    scen("This season as is, no draft slot (the rule before Nov 28)", AGE, A["feature"], note="the 38.8 the site showed on Nov 28 before the change"),
 ]
 S["scenarioInputs"] = {"lastPgp": round(last_pg, 3), "curPgp": round(cur_pg, 3), "fullSeasonGames": full}
 
@@ -137,8 +138,9 @@ S["calibration"] = {"n": len(res), "bins": [{"predExpected": round(statistics.me
     "predTop": round(statistics.mean(x["pTop"] for x in b), 2), "actualTop": round(sum(x["peak"] >= 73 for x in b) / len(b), 2), "n": len(b)} for b in (res[i * q:(i + 1) * q if i < 4 else len(res)] for i in range(5))]}
 mx, my = statistics.mean(x["exp"] for x in res), statistics.mean(x["peak"] for x in res)
 S["calibration"]["r"] = round(sum((x["exp"] - mx) * (x["peak"] - my) for x in res) / math.sqrt(sum((x["exp"] - mx) ** 2 for x in res) * sum((x["peak"] - my) ** 2 for x in res)), 3)
-band = [x for x in res if 33 <= x["exp"] <= 45]
-S["calibration"]["hageBand"] = {"predExpectedRange": [33, 45], "n": len(band), "actualMeanPeak": round(statistics.mean(x["peak"] for x in band), 1), "regular": round(sum(x["reg"] for x in band) / len(band), 2),
+LO, HI = round(me["score"]) - 6, round(me["score"]) + 6
+band = [x for x in res if LO <= x["exp"] <= HI]
+S["calibration"]["hageBand"] = {"predExpectedRange": [LO, HI], "n": len(band), "actualMeanPeak": round(statistics.mean(x["peak"] for x in band), 1), "regular": round(sum(x["reg"] for x in band) / len(band), 2),
     "above": round(sum(x["peak"] >= 50 for x in band) / len(band), 2), "top": round(sum(x["peak"] >= 73 for x in band) / len(band), 2), "c1": round(sum(x["c1"] for x in band) / len(band), 2), "c2": round(sum(x["c2"] for x in band) / len(band), 2)}
 feats = sorted(r["feature"] for r in P); S["site"]["nhlePctInPool"] = bp.pct(feats, A["feature"])
 

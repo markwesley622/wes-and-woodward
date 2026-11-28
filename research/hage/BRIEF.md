@@ -1,19 +1,19 @@
 # Michael Hage: research brief
 
-Built Nov 28, 2026, six days after the Larkin trade. Every projection number comes from the site's own prospect model (`pipeline/build_prospects.py`), opened up by `research/hage/analysis.py`. Rebuild with `python3 research/hage/analysis.py && python3 research/hage/make_charts.py`. Full tables are in `out/summary.json`.
+Built Nov 28, 2026, six days after the Larkin trade. Every projection number comes from the site's own prospect model (`pipeline/build_prospects.py`), opened up by `research/hage/analysis.py`. Rebuild with `python3 research/hage/analysis.py && python3 research/hage/make_charts.py`. Updated the same day after the draft-slot change (see "The wrinkle"). Full tables are in `out/summary.json`.
 
 Hage is live on the list as of today: 3rd of 35, https://wesandwoodward.com/prospects/michael-hage/
 
 ## The short answer
 
-- **Expected outcome:** a middle-six NHL forward. The live number is an expected best season at the 39th percentile of NHL forwards, about 32 points per 82 games. A wider cut of the same comparison pool says 46th, about 36 points.
-- **Ceiling:** a first-line scorer. One comparable path in four peaked at the 71st percentile or better (about 56 points per 82), one in ten at the 82nd or better (about 66 points). The best three (Mikael Granlund, William Karlsson, Tyler Toffoli) had seasons at a first-line center's rate.
-- **Floor:** never a regular. 18 of his 50 closest paths (36%) never played half an NHL season. The wider cut says 29%.
-- **Second-line center or better:** 30% to 50% depending on the read, about 40% in the middle. That counts anyone with at least one season at the scoring rate of the league's 64th center. Doing it three or more times: 16% to 36%.
-- **First-line center:** 6% to 34% depending on the read, about 15% in the middle. That is the scoring rate of the 32nd center.
-- **How sure:** the method is honest about averages and wide about individuals. Tested on all 1,236 forwards in the age-20 pool, its forecasts track results closely in groups (chart 3), but the correlation for a single player is 0.50. Players it rated like Hage ended up anywhere from out of the league to 90-point seasons.
+- **Expected outcome:** a middle-six NHL forward with a real shot at more. The live number is an expected best season at the 46th percentile of NHL forwards, about 37 points per 82 games. The median comparable path peaked at the 56th, about 42 points.
+- **Ceiling:** a first-line scorer. One comparable path in four peaked at the 77th percentile or better (about 60 points per 82), one in ten at the 88th or better (about 74 points). Seven of the 50 had a season at a first-line center's rate, led by J.T. Miller (103 points in 2023-24).
+- **Floor:** never a regular. 14 of his 50 closest paths (28%) never played half an NHL season.
+- **Second-line center or better:** 42% on the live read, 30% to 50% across the reads. That counts anyone with at least one season at the scoring rate of the league's 64th center. Doing it three or more times: 24%.
+- **First-line center:** 14% on the live read, 6% to 34% across the reads. That is the scoring rate of the 32nd center. Three or more such seasons: 8%.
+- **How sure:** the method is honest about averages and wide about individuals. Tested on all 1,236 forwards in the age-20 pool, its forecasts track results closely in groups (chart 3), but the correlation for a single player is about 0.5. Players it rated like Hage ended up anywhere from out of the league to 100-point seasons.
 
-One thing to settle before writing: the site's number on Hage went **down** when the list switched from last season to this one, even though he is scoring more. Details under "The wrinkle." It changes how hard the article can lean on the live figure.
+The live number was 39 this morning. It is 46 now because you chose option C and the backtest picked the version of it that forecasts best. Details under "The wrinkle."
 
 ## What a first-line and second-line center means here
 
@@ -27,7 +27,7 @@ Measured, not assumed. For each season, forwards who played half the games, cent
 
 The site's tier words line up loosely with this: "top-line" starts at the 73rd percentile and "above average" at the 50th, so a second-line center sits inside "above average" and a first-line center is well into "top-line."
 
-Percentile to points, 2025-26 forwards: 27th = 26 per 82, 39th = 32, 43rd = 35, 50th = 38, 60th = 45, 71st = 56, 73rd = 57, 82nd = 66, 88th = 74, 95th = 89.
+Percentile to points, 2025-26 forwards: 27th = 26 per 82, 39th = 32, 46th = 37, 50th = 38, 56th = 42, 60th = 45, 71st = 56, 77th = 60, 82nd = 66, 88th = 74, 95th = 89.
 
 These are scoring thresholds. They say nothing about whether he stays at center. Chris Peters at FloHockey is "not 100% positive" he is a top-six center and has "long wondered" if he ends up on the wing; the numbers here cannot settle that. The NHL position labels for the comparable players are too unreliable to split centers from wingers (the feed lists Toffoli and Guentzel as centers).
 
@@ -35,31 +35,37 @@ These are scoring thresholds. They say nothing about whether he stays at center.
 
 | Read | Comparison group | Expected peak | Median | 75th pct | NHL regular | 2C season or better | 1C season | 3+ seasons at 2C |
 |---|---|---|---|---|---|---|---|---|
-| Live on the site | 50 closest at age 20 to this season (26 points in 14 games) | 39th | 43rd | 71st | 64% | 30% | 6% | 16% |
-| Wider slice | all 93 age-20 forwards within 5 NHLe points per 84 of him | 46th | 53rd | 77th | 71% | 41% | 17% | 24% |
+| Live on the site | 50 closest at age 20 to this season (26 points in 14 games), draft slot at one-eighth weight | 46th | 56th | 77th | 72% | 42% | 14% | 24% |
+| Old rule | the same 50-closest match with no draft slot (the site until Nov 28) | 39th | 43rd | 71st | 64% | 30% | 6% | 16% |
 | Last season | 50 closest at age 19 to 52 points in 39, draft slot at quarter weight | 55th | 64th | 91st | 78% | 50% | 34% | 36% |
 
-Two more for reference. If he cools to last year's rate the rest of the way (59 points in 39): expected 41st, 62% regulars, 32% a 2C season, 16% a 1C season. If draft slot still counted at quarter weight this season: expected 50th, 72% regulars, 48% and 16%.
+Two more for reference. All 93 age-20 forwards within 5 NHLe points per 84 of him, no draft slot: expected 46th, 71% regulars, 41% a 2C season, 17% a 1C season, which is almost exactly where the live read now sits. If he cools to last year's rate the rest of the way (59 points in 39, no draft slot): expected 41st, 62%, 32% and 16%.
 
 ## The wrinkle: he scored more and the number fell
 
-Before he reached 10 games this season, the list ran on last year (52 in 39 at age 19) and would have put him at 55, second in the system behind Carter Bear (61). At 10 games it switched to this season (a 72-point pace at age 20) and he came out at 39, third behind Eddie Genborg (46).
+Before he reached 10 games this season, the list ran on last year (52 in 39 at age 19) and would have put him at 55. At 10 games it switched to this season (a 72-point pace at age 20) and he came out at 39.
 
-Why:
+Why it fell:
 
-1. **The age-20 pool is thinner at the top.** Of the 178 forwards from the 2008 to 2019 drafts who became top-line scorers, 113 were still outside the NHL at 19 and only 86 at 20. The best college players of that era (Larkin, Connor, Eichel, Keller) left after one season at 17 or 18, so they are not in the pool Hage is matched against. Staying a third year puts him next to players who were not ready earlier.
-2. **None of the 50 closest are college players.** They are 30 AHL, 9 SHL, 4 KHL and 7 from other European leagues. A 20-year-old scoring 0.93 points per game in the AHL and one scoring 1.86 in the NCAA are the same player to the model. Among drafted college forwards at 20 from those classes, only Johnny Gaudreau's Hobey Baker year (33.9 NHLe per 84) beats Hage's 30.2. Three such seasons is too few to model on.
-3. **Draft slot stops counting at draft+2.** That was a deliberate choice on Oct 6. For Hage it removes a 21st overall pick's prior exactly when the comparison pool gets harsher.
-4. **Fifty neighbors is a thin slice.** The 50 nearest happen to be a weak draw: the bands on either side of him do better (30% top-line just below him, 36% across 0.35 to 0.42, against 20% for his 50).
-5. **It is 14 games.** The switch to this season happens at 10.
+1. **The age-20 pool is thinner at the top.** Of the 178 forwards from the 2008 to 2019 drafts who became top-line scorers, 113 were still outside the NHL at 19 and only 86 at 20. The best college players of that era (Larkin, Connor, Eichel, Keller) left after one season at 17 or 18, so they are not in the pool Hage is matched against.
+2. **Almost none of the closest paths are college players.** A 20-year-old scoring 0.93 points per game in the AHL and one scoring 1.86 in the NCAA are the same player to the model. Among drafted college forwards at 20 from those classes, only Johnny Gaudreau's Hobey Baker year (33.9 NHLe per 84) beats Hage's 30.2.
+3. **Draft slot stopped counting at draft+2.** For Hage that removed a 21st overall pick's prior exactly when the comparison pool got harsher.
+4. **It is 14 games.** The switch to this season happens at 10.
 
-None of this is a bug. Each rule is doing what it was written to do. Together they produce a result most readers will find backwards, in the article that sends them to the list.
+**What changed on Nov 28 (option C).** I tested both versions of C on every skater season in the comparison pool, 9,584 of them, forecasting each from the others (`research/hage/backtest.py`):
 
-Options, in the order I would take them:
+| Rule | Correlation, all skaters | Correlation at draft+2 | Error at draft+2 (RMSE) |
+|---|---|---|---|
+| Old: no draft slot from draft+2 | 0.529 | 0.492 | 22.8 |
+| Wider neighborhood (75 or 100 instead of 50) | 0.531 | 0.492 | 22.8 |
+| Draft slot kept at one-eighth weight from draft+2 | 0.538 | 0.529 | 22.3 |
+| Draft slot kept at one-quarter weight | 0.533 | 0.517 | 22.4 |
 
-- **A. Write it straight.** Use the live number, show the three reads, and make the fall part of the story: this is what staying a third year looks like to a model, and here is what it cannot see. No site change. The article works today.
-- **B. Soften the switch.** Blend last season and this one by games played until the current line is a real sample (say 25 games), instead of a hard cut at 10. Changes every prospect's number a little; removes most of the cliff.
-- **C. Widen the neighborhood or keep a sliver of draft slot at draft+2.** Either one moves Hage to the mid-40s to 50. More of a model revision; should be tested on the whole list first.
+Widening did nothing. Keeping a one-eighth weight on draft slot was the best of everything tried, so that is what shipped: 0.5 in the draft year, 0.25 the year after, 0.125 from then on, skaters only. Goalies are unchanged.
+
+Effect on the list: Hage 39 to 46, still 3rd, now level with Eddie Genborg (46.4 each; Genborg wins the tiebreak on ceiling). His ceiling tier moved from above average to top-line. The top 12 keep their order. Further down, Becher, James and Dower-Nilsson moved up and Forslund, Scott and Ali moved down, all with expected peaks under 15.
+
+He is still below last season's 55. That part is the age pool and the 14 games, and it is fair to say so in the piece.
 
 ## Does the method hold up (chart 3)
 
@@ -73,20 +79,37 @@ Leave-one-out on every age-20 forward in the pool (1,236): forecast each from th
 | 4 | 18.1 | 19.2 | 37% | 38% |
 | Highest | 35.5 | 35.0 | 60% | 59% |
 
-The 71 players forecast between 33 and 45 (Hage's neighborhood): actual average peak 42nd percentile, 72% regulars, 45% above average, 23% top-line, 27% had a second-line center season, 13% a first-line center season. Player-level correlation between forecast and result: 0.50.
+The 99 players forecast between 40 and 52 (Hage's neighborhood): actual average peak 45th percentile, 70% regulars, 51% above average, 33% top-line, 39% had a second-line center season, 15% a first-line center season.
 
-So the fair confidence statement: the odds are about right, and they are odds. About 7 in 10 that he is an NHL regular, about 4 in 10 that he has a second-line center season, about 1 in 6 a first-line one.
+So the fair confidence statement: the odds are about right, and they are odds. About 7 in 10 that he is an NHL regular, about 4 in 10 that he has a second-line center season, about 1 in 7 a first-line one.
+
+## What else would raise the correlation
+
+Tested one change at a time on the same 9,584 skater seasons (`research/hage/backtest2.py`). Live rule = 0.538.
+
+| Change | Correlation | Read |
+|---|---|---|
+| Match on league strength as well as scoring | 0.549 | The biggest single gain. An AHL 20-year-old gets compared with AHL 20-year-olds first. |
+| Two-season scoring (this year counted double) | 0.540 | Small alone, mostly helps from draft+3 on. |
+| Shrink short seasons toward the average | 0.540 | Small. Would have softened Hage's 14-game switch. |
+| Closer neighbors count more, or 100 neighbors | 0.536 to 0.540 | Nothing. |
+| Match on year-over-year change | 0.539 | Nothing. |
+| 25 neighbors | 0.532 | Worse. |
+| League strength + two seasons + closer count more | 0.553 | The best combination. |
+| Plain regression on the same inputs | 0.554 | The yardstick: about all these inputs can give. |
+
+Two conclusions. League-strength matching is worth doing next (0.538 to about 0.55), and it was not tested on what it does to the list. Beyond that the model is at the limit of points, age, league and draft slot. Getting past 0.55 needs new information, in rough order of promise: goals and primary assists split out from secondary assists, even-strength scoring separate from the power play, exact age in months instead of whole years, a share-of-team-scoring measure, and a steadier outcome (best three seasons instead of the single best one, which is noisy).
 
 ## The 50 closest paths (chart 1)
 
-What a reader sees as "Closest paths at age 20" on his page is the first eight of these. Full list with best seasons is in `summary.json` under `site.rows`.
+What a reader sees as "Closest paths at age 20" on his page is the first eight of these. Full list with best seasons is in `summary.json` under `site.rows`. With draft slot back in the match, 40 of the 50 are AHL seasons and 43 of the 50 were picked in the first two rounds.
 
-- First-line center scoring at their best (3): Mikael Granlund (67 in 77, 2017-18), William Karlsson (78 in 82, 2017-18), Tyler Toffoli (44 in 52, 2020-21).
-- Second-line (12): Olofsson, Kapanen, Lehkonen, Cirelli, Barbashev, Bødker, Foligno, Sprong, Spooner, Tippett, Comtois, Bennett.
-- Third-line (9) and depth (8): Connolly, Bärtschi, Pärssinen, Pirri, Markus Granlund, Janmark, Loktionov, Steel, and others.
-- Never played half an NHL season (18): Pajuniemi, Söderblom (yes, Elmer), Pelletier, Ho-Sang, Denisenko, Benson, Boychuk, Merkley and ten more.
+- First-line center scoring at their best (7): J.T. Miller (103 in 81, 2023-24), Mikael Granlund, William Karlsson, Jordan Kyrou, Brock Nelson, Tyler Toffoli, Gabriel Vilardi.
+- Second-line (14): Kapanen, Norris, Namestnikov, Lehkonen, Cirelli, Barbashev, Bødker, McLeod, Sprong, Spooner, Tippett, Comtois, Compher, Bennett.
+- Third-line and depth (15): Connolly, Bärtschi, Pirri, Markus Granlund, Janmark, Steel and others.
+- Never played half an NHL season (14): Pelletier, Denisenko, Ho-Sang, Benson, Shinkaruk, Boychuk, Merkley, Quenneville and six more.
 
-Anthony Cirelli is the comparable worth a paragraph: 72nd overall, 59 points in 80 at his best, a second-line center on Cup teams.
+Two worth a paragraph. Brock Nelson was the 30th pick, a center, and took until his late twenties to become a first-line scorer. J.T. Compher, a current Red Wing, is the one college player in the 50: 27.0 NHLe per 84 at Michigan at the same age, 48 points at his NHL best.
 
 ## College context (chart 4)
 
@@ -106,7 +129,7 @@ How the ranking works, in four layers, each measured within position:
 3. **Comparable paths.** The 50 drafted players from 2008 to 2019 at the same position and age with the closest NHL-equivalent scoring, and where each one's best NHL season landed. This gives the expected peak, the ceiling (75th percentile of the 50) and the share who became regulars. Players who never stuck count as zero.
 4. **Trajectory.** Change from the season before. Hage: +4.5 NHLe per 84.
 
-Draft slot counts for half in the draft year, a quarter the year after, nothing from the third season on. Rank is by expected peak. The list runs on last season until a player has 10 games this season. It rebuilds every night.
+Draft slot counts for half in the draft year, a quarter the year after, an eighth from the third season on. Rank is by expected peak. The list runs on last season until a player has 10 games this season. It rebuilds every night.
 
 What is on each prospect page: the Pipeline Rankings table (the player, two above, two below, with rank movement since Oct 6), Where he projects (the four tiles), Closest paths (eight named comparable players with draft slot, league, and NHL outcome), and every season line since his draft year.
 
@@ -116,16 +139,16 @@ Top 10 on Nov 28:
 |---|---|---|---|---|---|---|---|
 | 1 | Carter Bear | LW/C | 19 | AHL | 61 | 90, elite | 82% |
 | 2 | Eddie Genborg | LW/RW | 19 | SHL | 46 | 84, top-line | 82% |
-| 3 | Michael Hage | C | 20 | NCAA | 39 | 71, above average | 64% |
+| 3 | Michael Hage | C | 20 | NCAA | 46 | 77, top-line | 72% |
 | 4 | Trey Augustine | G | 21 | AHL | 37 | 89, elite | 42% |
 | 5 | J.P. Hurlbert | F | 18 | NCAA | 36 | 66, above average | 58% |
 | 6 | Max Plante | C | 20 | NCAA | 31 | 52, above average | 76% |
-| 7 | Jesse Kiiskinen | RW | 21 | AHL | 31 | 52, above average | 62% |
+| 7 | Jesse Kiiskinen | RW | 21 | AHL | 30 | 52, above average | 66% |
 | 8 | Michal Pradel | G | 19 | USHL | 29 | 74, top-line | 42% |
 | 9 | Michal Orsulak | G | 19 | WHL | 28 | 69, above average | 40% |
-| 10 | Anton Johansson | D | 22 | SHL | 28 | 52, above average | 46% |
+| 10 | Anton Johansson | D | 22 | SHL | 27 | 58, above average | 48% |
 
-A hook for the list: the prospect the hockey world calls Detroit's best is third on it, and the reason why is the best explanation of how it works.
+A hook for the list: the prospect the hockey world calls Detroit's best is third on it, level with Genborg, and the reason why is the best explanation of how it works.
 
 ## Facts and quotes
 

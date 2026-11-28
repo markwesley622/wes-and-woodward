@@ -49,7 +49,7 @@ def c1():
 
 # ---- c2 three reads of the same player
 def c2():
-    sc = S["scenarios"]; reads = [("This season, 50 closest", S["site"], "b"), ("This season, wider slice (93)", S["wideBand"], "a"), ("Last season, 50 closest", sc[0], "bar")]
+    sc = S["scenarios"]; reads = [("Live: this season + draft slot", S["site"], "b"), ("This season, no draft slot (old rule)", sc[4], "a"), ("Last season", sc[0], "bar")]
     cats = [("NHL regular", "pRegular"), ("Second-line center season or better", "p2C"), ("First-line center season", "p1C"), ("Three or more second-line seasons", "p2Cmulti")]
     W, H = 700, 372; x0, x1 = 250, 640; top = 92; gh = 66; bh = 15
     sx = lambda v: x0 + (x1 - x0) * v
@@ -77,10 +77,10 @@ def c3():
     body += f'<line x1="{sx(0):.1f}" y1="{sy(0):.1f}" x2="{sx(vmax):.1f}" y2="{sy(vmax):.1f}" class="ax" style="stroke-dasharray:5 4"/>'
     for b in bins:
         body += f'<circle cx="{sx(b["predExpected"]):.1f}" cy="{sy(b["actualMeanPeak"]):.1f}" r="6" class="ink"/>' + (txt(sx(b["predExpected"]) + 10, sy(b["actualMeanPeak"]) + 14, f"{b['actualRegular'] * 100:.0f}% became NHL regulars", "mut") if b["predExpected"] > 15 else "")
-    hx = S["site"]["expected"]; hb = S["calibration"]["hageBand"]
+    hx = S["site"]["score"]; hb = S["calibration"]["hageBand"]
     body += f'<line x1="{sx(hx):.1f}" y1="{y0}" x2="{sx(hx):.1f}" y2="{y1}" style="stroke:var(--c-b,#ce1126);stroke-width:1.6"/>' + txt(sx(hx) - 8, y0 + 12, f"Hage's forecast, {hx:.0f}", "b", "end")
     body += f'<circle cx="{sx((hb["predExpectedRange"][0] + hb["predExpectedRange"][1]) / 2):.1f}" cy="{sy(hb["actualMeanPeak"]):.1f}" r="6" class="b"/>'
-    body += txt(sx(hx) - 8, y0 + 27, f"the {hb['n']} forecast like him averaged {hb['actualMeanPeak']:.0f}", "b", "end")
+    body += txt(sx(hx) - 16, y0 + 27, f"the {hb['n']} forecast like him averaged {hb['actualMeanPeak']:.0f}", "b", "end")
     body += txt((x0 + x1) / 2, H - 14, "Forecast: expected best-season percentile", "ink", "middle") + txt(16, y0 - 8, "Actual average", "ink")
     desc = "Five groups of age-20 forwards: " + "; ".join(f"forecast {b['predExpected']}, actual {b['actualMeanPeak']}" for b in bins) + f". Correlation {S['calibration']['r']}."
     return svg(W, H, body, "Forecast expected peak against actual peak for every age-20 forward in the comparison pool", desc)
