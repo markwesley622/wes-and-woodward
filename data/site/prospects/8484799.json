@@ -219,54 +219,34 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 38.8,
-  "median": 43.3,
-  "p75": 71.0,
-  "p90": 81.7,
-  "pRegular": 0.64,
-  "pTopLine": 0.2,
-  "pAboveAvg": 0.44,
-  "pElite": 0.04,
+  "expected": 47.0,
+  "median": 56.2,
+  "p75": 77.3,
+  "p90": 87.7,
+  "pRegular": 0.72,
+  "pTopLine": 0.28,
+  "pAboveAvg": 0.54,
+  "pElite": 0.08,
   "poolN": 1236,
   "group": "F",
   "age": 20,
-  "pickWeight": 0.0,
-  "tier": "above average",
-  "pCeiling": 0.44,
+  "pickWeight": 0.25,
+  "tier": "top-line",
+  "pCeiling": 0.28,
   "featureBand": [
-   0.329,
-   0.389
+   0.306,
+   0.402
   ],
   "examples": [
    {
-    "name": "Andrei Loktionov",
-    "year": 2008,
-    "pick": 123,
+    "name": "Jakob Pelletier",
+    "year": 2019,
+    "pick": 26,
     "league": "AHL",
-    "feature": 0.36,
-    "peak": 50.8,
-    "tier": "above average",
-    "nhlGp": 155
-   },
-   {
-    "name": "Lauri Pajuniemi",
-    "year": 2018,
-    "pick": 132,
-    "league": "Liiga",
-    "feature": 0.36,
+    "feature": 0.365,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Mattias Janmark",
-    "year": 2013,
-    "pick": 79,
-    "league": "SHL",
-    "feature": 0.361,
-    "peak": 54.7,
-    "tier": "above average",
-    "nhlGp": 680
+    "nhlGp": 91
    },
    {
     "name": "Sam Steel",
@@ -279,34 +259,44 @@
     "nhlGp": 494
    },
    {
-    "name": "Elmer S\u00f6derblom",
-    "year": 2019,
-    "pick": 159,
-    "league": "SHL",
-    "feature": 0.359,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 107
-   },
-   {
-    "name": "Tyler Toffoli",
-    "year": 2010,
-    "pick": 47,
+    "name": "Kasperi Kapanen",
+    "year": 2014,
+    "pick": 22,
     "league": "AHL",
-    "feature": 0.365,
-    "peak": 87.5,
+    "feature": 0.348,
+    "peak": 81.7,
     "tier": "top-line",
-    "nhlGp": 972
+    "nhlGp": 571
    },
    {
-    "name": "Jakob Pelletier",
-    "year": 2019,
-    "pick": 26,
+    "name": "Beau Bennett",
+    "year": 2010,
+    "pick": 20,
     "league": "AHL",
-    "feature": 0.365,
+    "feature": 0.383,
+    "peak": 64.3,
+    "tier": "above average",
+    "nhlGp": 200
+   },
+   {
+    "name": "Ivan Barbashyov",
+    "year": 2014,
+    "pick": 33,
+    "league": "AHL",
+    "feature": 0.347,
+    "peak": 77.3,
+    "tier": "top-line",
+    "nhlGp": 670
+   },
+   {
+    "name": "Grigori Denisenko",
+    "year": 2018,
+    "pick": 15,
+    "league": "AHL",
+    "feature": 0.341,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 91
+    "nhlGp": 33
    },
    {
     "name": "Markus Granlund",
@@ -317,6 +307,16 @@
     "peak": 56.2,
     "tier": "above average",
     "nhlGp": 335
+   },
+   {
+    "name": "Tyler Toffoli",
+    "year": 2010,
+    "pick": 47,
+    "league": "AHL",
+    "feature": 0.365,
+    "peak": 87.5,
+    "tier": "top-line",
+    "nhlGp": 972
    }
   ]
  },
@@ -334,11 +334,11 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 42.0,
-  "cohortExpected": 38.8,
-  "expected": 38.8,
+  "cohortExpected": 47.0,
+  "expected": 46.4,
   "tier": "below average"
  },
  "trajectory": {
@@ -363,7 +363,7 @@
   "season": "2026-2027"
  },
  "rank": 3,
- "score": 38.8,
+ "score": 46.4,
  "rankStart": null,
  "rankStartDate": "2026-10-06"
 }

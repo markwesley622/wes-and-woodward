@@ -371,23 +371,23 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 25.4,
+  "expected": 26.7,
   "median": 0.0,
-  "p75": 51.5,
+  "p75": 58.2,
   "p90": 78.4,
-  "pRegular": 0.46,
-  "pTopLine": 0.12,
-  "pAboveAvg": 0.28,
-  "pElite": 0.06,
+  "pRegular": 0.48,
+  "pTopLine": 0.14,
+  "pAboveAvg": 0.3,
+  "pElite": 0.04,
   "poolN": 694,
   "group": "D",
   "age": 21,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "above average",
-  "pCeiling": 0.28,
+  "pCeiling": 0.3,
   "featureBand": [
-   0.199,
-   0.27
+   0.186,
+   0.279
   ],
   "examples": [
    {
@@ -399,26 +399,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 2
-   },
-   {
-    "name": "Victor Berglund",
-    "year": 2017,
-    "pick": 195,
-    "league": "SHL",
-    "feature": 0.238,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brandon Gormley",
-    "year": 2010,
-    "pick": 13,
-    "league": "AHL",
-    "feature": 0.237,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 58
    },
    {
     "name": "Matt Donovan",
@@ -441,21 +421,21 @@
     "nhlGp": 275
    },
    {
-    "name": "Victor S\u00f6derstr\u00f6m",
-    "year": 2019,
-    "pick": 11,
-    "league": "AHL",
-    "feature": 0.232,
+    "name": "Andrei Mironov",
+    "year": 2015,
+    "pick": 101,
+    "league": "KHL",
+    "feature": 0.251,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 61
+    "nhlGp": 10
    },
    {
-    "name": "Brenden Kichton",
-    "year": 2013,
-    "pick": 190,
+    "name": "Oskari Laaksonen",
+    "year": 2017,
+    "pick": 89,
     "league": "AHL",
-    "feature": 0.246,
+    "feature": 0.248,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -469,6 +449,26 @@
     "peak": 59.9,
     "tier": "above average",
     "nhlGp": 190
+   },
+   {
+    "name": "Trevor Carrick",
+    "year": 2012,
+    "pick": 115,
+    "league": "AHL",
+    "feature": 0.227,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 7
+   },
+   {
+    "name": "Mattias Ekholm",
+    "year": 2009,
+    "pick": 102,
+    "league": "Elitserien",
+    "feature": 0.224,
+    "peak": 86.3,
+    "tier": "top-line",
+    "nhlGp": 969
    }
   ]
  },
@@ -486,15 +486,15 @@
   "group": "D"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 25.4,
-  "expected": 27.6,
+  "cohortExpected": 26.7,
+  "expected": 27.4,
   "tier": "below average",
   "nhlW": 0.56,
   "nhlExpected": 29.4,
-  "beforeNhl": 25.4
+  "beforeNhl": 24.9
  },
  "trajectory": {
   "from": {
@@ -636,15 +636,15 @@
    }
   ],
   "w": 0.56,
-  "before": 25.4,
-  "after": 27.6
+  "before": 24.9,
+  "after": 27.4
  },
  "availability": {
   "gp": 42,
   "season": "2025-2026"
  },
  "rank": 10,
- "score": 27.6,
+ "score": 27.4,
  "rankStart": 10,
  "rankStartDate": "2026-10-06"
 }

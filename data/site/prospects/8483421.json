@@ -219,31 +219,41 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 4.3,
+  "expected": 1.4,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 16.4,
-  "pRegular": 0.12,
+  "p90": 0.0,
+  "pRegular": 0.04,
   "pTopLine": 0.0,
-  "pAboveAvg": 0.04,
+  "pAboveAvg": 0.02,
   "pElite": 0.0,
   "poolN": 1006,
   "group": "F",
   "age": 22,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.12,
+  "pCeiling": 0.04,
   "featureBand": [
-   0.123,
-   0.134
+   0.113,
+   0.146
   ],
   "examples": [
    {
-    "name": "Scott Winkler",
-    "year": 2008,
-    "pick": 89,
-    "league": "NCAA",
-    "feature": 0.129,
+    "name": "Spencer Watson",
+    "year": 2014,
+    "pick": 209,
+    "league": "ECHL",
+    "feature": 0.13,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jeremiah Addison",
+    "year": 2015,
+    "pick": 207,
+    "league": "USports",
+    "feature": 0.13,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -259,61 +269,51 @@
     "nhlGp": 0
    },
    {
-    "name": "Sasha Mutala",
-    "year": 2019,
-    "pick": 140,
+    "name": "Jordan Samuels-Thomas",
+    "year": 2009,
+    "pick": 203,
+    "league": "NCAA",
+    "feature": 0.131,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Eric Florchuk",
+    "year": 2018,
+    "pick": 217,
     "league": "USports",
-    "feature": 0.129,
+    "feature": 0.125,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Ludwig Blomstrand",
-    "year": 2011,
-    "pick": 120,
-    "league": "ECHL",
-    "feature": 0.13,
+    "name": "J\u00e9r\u00e9my Michel",
+    "year": 2019,
+    "pick": 217,
+    "league": "USports",
+    "feature": 0.134,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Lukas Sedlak",
+    "name": "Colin Blackwell",
     "year": 2011,
-    "pick": 158,
-    "league": "AHL",
-    "feature": 0.13,
-    "peak": 15.7,
-    "tier": "replacement level",
-    "nhlGp": 192
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.132,
+    "peak": 55.5,
+    "tier": "above average",
+    "nhlGp": 369
    },
    {
-    "name": "Justin Auger",
-    "year": 2013,
-    "pick": 103,
-    "league": "AHL",
-    "feature": 0.128,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 2
-   },
-   {
-    "name": "Cole Ully",
-    "year": 2013,
-    "pick": 131,
+    "name": "Blake Murray",
+    "year": 2019,
+    "pick": 183,
     "league": "ECHL",
     "feature": 0.128,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Blaine Byron",
-    "year": 2013,
-    "pick": 179,
-    "league": "AHL",
-    "feature": 0.13,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -334,11 +334,11 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 4.3,
-  "expected": 4.3,
+  "cohortExpected": 1.4,
+  "expected": 2.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -362,8 +362,8 @@
   "gp": 12,
   "season": "2026-2027"
  },
- "rank": 26,
- "score": 4.3,
+ "rank": 29,
+ "score": 2.2,
  "rankStart": 32,
  "rankStartDate": "2026-10-06"
 }

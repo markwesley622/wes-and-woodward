@@ -185,35 +185,25 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.5,
+  "expected": 0.2,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.04,
+  "pRegular": 0.02,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
   "poolN": 1236,
   "group": "F",
   "age": 20,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.04,
+  "pCeiling": 0.02,
   "featureBand": [
    0.012,
-   0.044
+   0.054
   ],
   "examples": [
-   {
-    "name": "Jasper Weatherby",
-    "year": 2018,
-    "pick": 102,
-    "league": "NCAA",
-    "feature": 0.027,
-    "peak": 10.6,
-    "tier": "replacement level",
-    "nhlGp": 50
-   },
    {
     "name": "Kyle Neuber",
     "year": 2009,
@@ -225,20 +215,10 @@
     "nhlGp": 0
    },
    {
-    "name": "Andreas Dahlstr\u00f6m",
-    "year": 2010,
-    "pick": 161,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.024,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Nick Oliver",
-    "year": 2009,
-    "pick": 110,
-    "league": "NCAA",
+    "name": "Derek Mathers",
+    "year": 2011,
+    "pick": 206,
+    "league": "AHL",
     "feature": 0.023,
     "peak": null,
     "tier": "did not stick",
@@ -255,31 +235,51 @@
     "nhlGp": 0
    },
    {
-    "name": "Derek Mathers",
-    "year": 2011,
-    "pick": 206,
+    "name": "Maxwell Tardy",
+    "year": 2009,
+    "pick": 202,
+    "league": "NCAA",
+    "feature": 0.033,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Lukas Sutter",
+    "year": 2014,
+    "pick": 200,
+    "league": "ECHL",
+    "feature": 0.033,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Riley Boychuk",
+    "year": 2010,
+    "pick": 208,
     "league": "AHL",
-    "feature": 0.023,
+    "feature": 0.033,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Ryder Donovan",
-    "year": 2019,
-    "pick": 110,
-    "league": "NCAA",
-    "feature": 0.023,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ben Storm",
+    "name": "Jake Jackson",
     "year": 2013,
-    "pick": 153,
+    "pick": 201,
     "league": "NCAA",
-    "feature": 0.029,
+    "feature": 0.018,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jared Fiegl",
+    "year": 2014,
+    "pick": 191,
+    "league": "NCAA",
+    "feature": 0.033,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -300,11 +300,11 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 0.5,
-  "expected": 0.5,
+  "cohortExpected": 0.2,
+  "expected": 1.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +328,8 @@
   "gp": 15,
   "season": "2026-2027"
  },
- "rank": 29,
- "score": 0.5,
+ "rank": 32,
+ "score": 1.1,
  "rankStart": 30,
  "rankStartDate": "2026-10-06"
 }

@@ -49,6 +49,7 @@ YR = int(SEASON[:4])                            # 2026
 CUR = f"{YR}-{YR + 1}"; PREV = f"{YR - 1}-{YR}"; PREV2 = f"{YR - 2}-{YR - 1}"
 COHORT_YEARS = range(2008, 2020)
 K_NEIGHBOURS = 50
+SKATER_PEDIGREE_FLOOR = 0.125       # draft-slot weight a skater keeps from draft+2 on (see pedigree_weight)
 USAGE_HALF = 20            # NHL usage weight = gp / (gp + USAGE_HALF): half at 20 games, 0.8 over a full season
 USAGE_MIN_GP = 3           # fewer NHL games this season than this and the usage read stays off
 USAGE_SHRINK = 20          # games of pool-average scoring his NHL points per game is shrunk toward
@@ -120,14 +121,18 @@ def tier(v):
 
 
 def pedigree_weight(n, group="F"):
-    """Diminishing returns on draft pedigree: 0.5 in the draft year (n <= 0), falling linearly to 0 at the
-    horizon. Skaters: neutral by draft+2 (Mark, 10/6). Goalies: neutral by draft+4, because the cohort
+    """Diminishing returns on draft pedigree: 0.5 in the draft year (n <= 0), falling linearly toward 0 at
+    the horizon. Skaters: 0.25 at draft+1, then held at 0.125 from draft+2 on (Mark, 11/28, replacing the
+    10/6 rule of neutral by draft+2: Michael Hage's number fell from 55 to 39 on scoring MORE when the slot
+    dropped out. research/hage/backtest.py, leave-one-out over every skater season of the 2008-2019 classes:
+    at draft+2 a 0.125 weight forecasts peak with r 0.529 / RMSE 22.3 against 0.492 / 22.8 with none; it is
+    neutral at draft+3 and slightly better at draft+4; 0.25 and up is worse). Goalies: neutral by draft+4, because the cohort
     says the slot keeps predicting for goalies long after it stops for skaters (2008-2019 drafted goalies:
     picks 33-64 became NHL regulars 61% of the time, picks 121+ 16%; goalies are drafted and develop later,
     so draft+2 for a goalie is where draft+0 is for a skater)."""
     if n is None: return 0.0
-    horizon = 4 if group == "G" else 2
-    return 0.5 * max(0.0, 1 - max(0, n) / horizon)
+    if group == "G": return 0.5 * max(0.0, 1 - max(0, n) / 4)
+    return max(SKATER_PEDIGREE_FLOOR, 0.5 * max(0.0, 1 - max(0, n) / 2))
 
 
 def pct(vals, v):
@@ -646,7 +651,7 @@ def main():
                       "league": "Network NHLe points coefficient per league, hockeystats.com (Patrick Bacon). Skaters: applied to points per game. Goalies: used to keep comparables in leagues of similar strength.",
                       "performance": "Skaters: points per game percentile among skaters of the same position born the same year, same league and season. Goalies: save percentage percentile among goalies born the same year, same league and season. (EliteProspects tables.) Full season needs 10+ GP; the current season 3+.",
                       "ceiling": f"Nearest {K_NEIGHBOURS} drafted players (2008-2019 classes) at the same position and age. Skaters matched on NHLe points per game; goalies on save percentage above the league-season average and league strength. Draft slot enters with weight 2w (w below). Outcome = each one's peak NHL season as a percentile within position (skaters: points per game over seasons with at least half the games; goalies: save percentage over seasons with at least a quarter); busts count as 0. Cohort expected = mean, ceiling = 75th percentile. Tiers: elite 88+, top-line 73+, above average 50+, below average 27+.",
-                      "pedigree": "Diminishing returns: w = 0.5 in the draft year (or a pre-draft anchor season), 0.25 at draft+1, 0 from draft+2. Expected peak = w x pick-band prior + (1 - w) x cohort mean.",
+                      "pedigree": "Diminishing returns: w = 0.5 in the draft year (or a pre-draft anchor season), 0.25 at draft+1, then 0.125 from draft+2 on for skaters (goalies: linear to 0 at draft+4). Expected peak = w x pick-band prior + (1 - w) x cohort mean.",
                       "trajectory": "Change in the production feature between the season the ranking rests on and the one before it: this season against last once a current-season line reaches 10 games, otherwise the two most recent full seasons (skaters NHLe points per game; goalies save percentage above league average).",
                       "nhlUsage": f"Skaters with {USAGE_MIN_GP}+ NHL games this season: the nearest {K_NEIGHBOURS} rookie NHL seasons (5+ games, 2008-2019 draft classes, seasons through {USAGE_LAST_SEASON}) at the same position within a year of his age, matched on ice time per game and, at half weight, points per game shrunk toward the pool mean by {USAGE_SHRINK} games. Their mean peak enters the expected peak at weight gp / (gp + {USAGE_HALF}). NHL API season totals. A season played mostly in the NHL is not used as the production anchor.",
                       "ranking": "By expected peak (the pedigree-blended cohort mean, then blended with NHL usage when there is one), then by the cohort 75th percentile.",

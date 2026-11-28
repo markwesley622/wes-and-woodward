@@ -246,55 +246,25 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.2,
+  "expected": 0.0,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.02,
+  "pRegular": 0.0,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
   "poolN": 1006,
   "group": "F",
   "age": 22,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.02,
+  "pCeiling": 0.0,
   "featureBand": [
-   0.069,
-   0.081
+   0.059,
+   0.094
   ],
   "examples": [
-   {
-    "name": "David Toews",
-    "year": 2008,
-    "pick": 66,
-    "league": "ECHL",
-    "feature": 0.075,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Greg Burke",
-    "year": 2008,
-    "pick": 174,
-    "league": "NCAA",
-    "feature": 0.075,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jared Knight",
-    "year": 2010,
-    "pick": 32,
-    "league": "AHL",
-    "feature": 0.075,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Michael Schumacher",
     "year": 2011,
@@ -306,30 +276,10 @@
     "nhlGp": 0
    },
    {
-    "name": "John McCarron",
-    "year": 2012,
-    "pick": 153,
-    "league": "NCAA",
-    "feature": 0.075,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ryan Olsen",
-    "year": 2012,
-    "pick": 160,
-    "league": "AHL",
-    "feature": 0.075,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Luke Stevens",
-    "year": 2015,
-    "pick": 126,
-    "league": "NCAA",
+    "name": "Mattias Elfstr\u00f6m",
+    "year": 2016,
+    "pick": 197,
+    "league": "HockeyEttan",
     "feature": 0.075,
     "peak": null,
     "tier": "did not stick",
@@ -341,6 +291,56 @@
     "pick": 193,
     "league": "ECHL",
     "feature": 0.075,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matteo Gennaro",
+    "year": 2015,
+    "pick": 203,
+    "league": "ECHL",
+    "feature": 0.073,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Travis Barron",
+    "year": 2016,
+    "pick": 191,
+    "league": "ECHL",
+    "feature": 0.076,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jack Becker",
+    "year": 2015,
+    "pick": 195,
+    "league": "NCAA",
+    "feature": 0.073,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Logan Cockerill",
+    "year": 2017,
+    "pick": 201,
+    "league": "NCAA",
+    "feature": 0.071,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Marcus Vela",
+    "year": 2015,
+    "pick": 190,
+    "league": "ECHL",
+    "feature": 0.073,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -361,12 +361,12 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 0.2,
-  "expected": 0.2,
-  "tier": "replacement level"
+  "cohortExpected": 0.0,
+  "expected": 0.9,
+  "tier": "did not stick"
  },
  "trajectory": {
   "from": {
@@ -389,8 +389,8 @@
   "gp": 13,
   "season": "2026-2027"
  },
- "rank": 31,
- "score": 0.2,
+ "rank": 34,
+ "score": 0.9,
  "rankStart": 33,
  "rankStartDate": "2026-10-06"
 }

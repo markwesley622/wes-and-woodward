@@ -185,75 +185,25 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 7.4,
+  "expected": 3.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 47.4,
-  "pRegular": 0.2,
-  "pTopLine": 0.02,
-  "pAboveAvg": 0.06,
+  "p90": 0.5,
+  "pRegular": 0.1,
+  "pTopLine": 0.0,
+  "pAboveAvg": 0.04,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.2,
+  "pCeiling": 0.1,
   "featureBand": [
-   0.073,
-   0.083
+   0.065,
+   0.092
   ],
   "examples": [
-   {
-    "name": "Patrick McNally",
-    "year": 2010,
-    "pick": 115,
-    "league": "NCAA",
-    "feature": 0.078,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brandon Hickey",
-    "year": 2014,
-    "pick": 64,
-    "league": "NCAA",
-    "feature": 0.078,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Shawn Lalonde",
-    "year": 2008,
-    "pick": 68,
-    "league": "AHL",
-    "feature": 0.079,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
-    "name": "Ben Chiarot",
-    "year": 2009,
-    "pick": 120,
-    "league": "AHL",
-    "feature": 0.077,
-    "peak": 56.0,
-    "tier": "above average",
-    "nhlGp": 807
-   },
-   {
-    "name": "Scott Mayfield",
-    "year": 2011,
-    "pick": 34,
-    "league": "AHL",
-    "feature": 0.079,
-    "peak": 53.1,
-    "tier": "above average",
-    "nhlGp": 615
-   },
    {
     "name": "David Quenneville",
     "year": 2016,
@@ -265,21 +215,71 @@
     "nhlGp": 0
    },
    {
-    "name": "Matt Delahey",
-    "year": 2008,
-    "pick": 112,
-    "league": "CIS",
-    "feature": 0.076,
+    "name": "Justin Hach\u00e9",
+    "year": 2012,
+    "pick": 208,
+    "league": "AHL",
+    "feature": 0.081,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "William Wrenn",
-    "year": 2009,
-    "pick": 43,
-    "league": "ECHL",
+    "name": "Nolan De Jong",
+    "year": 2013,
+    "pick": 197,
+    "league": "NCAA",
     "feature": 0.08,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jonatan Nielsen",
+    "year": 2012,
+    "pick": 194,
+    "league": "HockeyEttan",
+    "feature": 0.081,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "David Bernhardt",
+    "year": 2016,
+    "pick": 199,
+    "league": "Liiga",
+    "feature": 0.074,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Emil Johansson",
+    "year": 2014,
+    "pick": 206,
+    "league": "AHL",
+    "feature": 0.073,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Radim Salda",
+    "year": 2018,
+    "pick": 206,
+    "league": "Czechia",
+    "feature": 0.083,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matt Hellickson",
+    "year": 2017,
+    "pick": 214,
+    "league": "NCAA",
+    "feature": 0.084,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -300,11 +300,11 @@
   "group": "D"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 7.4,
-  "expected": 7.4,
+  "cohortExpected": 3.3,
+  "expected": 3.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +328,8 @@
   "gp": 15,
   "season": "2026-2027"
  },
- "rank": 17,
- "score": 7.4,
+ "rank": 26,
+ "score": 3.8,
  "rankStart": 28,
  "rankStartDate": "2026-10-06"
 }

@@ -218,44 +218,14 @@
   "poolN": 625,
   "group": "D",
   "age": 22,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
   "pCeiling": 0.08,
   "featureBand": [
-   0.044,
-   0.054
+   0.039,
+   0.061
   ],
   "examples": [
-   {
-    "name": "Jani Hakanp\u00e4\u00e4",
-    "year": 2010,
-    "pick": 104,
-    "league": "AHL",
-    "feature": 0.049,
-    "peak": 24.6,
-    "tier": "replacement level",
-    "nhlGp": 290
-   },
-   {
-    "name": "Anthony Bitetto",
-    "year": 2010,
-    "pick": 168,
-    "league": "AHL",
-    "feature": 0.049,
-    "peak": 13.6,
-    "tier": "replacement level",
-    "nhlGp": 197
-   },
-   {
-    "name": "Patrick Sanvido",
-    "year": 2014,
-    "pick": 195,
-    "league": "USports",
-    "feature": 0.049,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Connor Hobbs",
     "year": 2015,
@@ -267,41 +237,71 @@
     "nhlGp": 0
    },
    {
-    "name": "Ben Mirageas",
+    "name": "Fyodor Gordeyev",
     "year": 2017,
-    "pick": 77,
+    "pick": 141,
+    "league": "ECHL",
+    "feature": 0.047,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Niko Mikkola",
+    "year": 2015,
+    "pick": 127,
+    "league": "AHL",
+    "feature": 0.05,
+    "peak": 49.5,
+    "tier": "below average",
+    "nhlGp": 399
+   },
+   {
+    "name": "Cam Clarke",
+    "year": 2016,
+    "pick": 136,
     "league": "NCAA",
-    "feature": 0.049,
+    "feature": 0.046,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Eric Mestery",
-    "year": 2008,
-    "pick": 57,
-    "league": "CIS",
+    "name": "Matthew Berkovitz",
+    "year": 2014,
+    "pick": 123,
+    "league": "NCAA",
     "feature": 0.05,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Matt MacKenzie",
+    "name": "Isaac MacLeod",
     "year": 2010,
-    "pick": 83,
-    "league": "AHL",
-    "feature": 0.048,
+    "pick": 136,
+    "league": "ECHL",
+    "feature": 0.045,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Reid McNeill",
-    "year": 2010,
-    "pick": 170,
-    "league": "AHL",
-    "feature": 0.05,
+    "name": "Ryan Zuhlsdorf",
+    "year": 2015,
+    "pick": 150,
+    "league": "NCAA",
+    "feature": 0.047,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nikolas Koberstein",
+    "year": 2014,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.047,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -322,11 +322,11 @@
   "group": "D"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.0,
   "cohortExpected": 2.6,
-  "expected": 2.6,
+  "expected": 3.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -351,7 +351,7 @@
   "season": "2026-2027"
  },
  "rank": 28,
- "score": 2.6,
+ "score": 3.1,
  "rankStart": 35,
  "rankStartDate": "2026-10-06"
 }

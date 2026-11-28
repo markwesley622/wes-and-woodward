@@ -307,25 +307,35 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.0,
+  "expected": 0.3,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.0,
+  "pRegular": 0.02,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
   "poolN": 1122,
   "group": "F",
   "age": 21,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.0,
+  "pCeiling": 0.02,
   "featureBand": [
    0.0,
-   0.043
+   0.049
   ],
   "examples": [
+   {
+    "name": "Reid Duke",
+    "year": 2014,
+    "pick": 169,
+    "league": "AHL",
+    "feature": 0.0,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Ashton Bernard",
     "year": 2009,
@@ -342,36 +352,6 @@
     "pick": 190,
     "league": "CIS",
     "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Connor Crisp",
-    "year": 2013,
-    "pick": 71,
-    "league": "AHL",
-    "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Reid Duke",
-    "year": 2014,
-    "pick": 169,
-    "league": "AHL",
-    "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Max Gardiner",
-    "year": 2010,
-    "pick": 74,
-    "league": "NCAA",
-    "feature": 0.009,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -397,11 +377,31 @@
     "nhlGp": 36
    },
    {
-    "name": "Jason Clark",
-    "year": 2010,
-    "pick": 82,
-    "league": "ECHL",
+    "name": "Liam Dunda",
+    "year": 2015,
+    "pick": 176,
+    "league": "USports",
     "feature": 0.011,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Tyler Randell",
+    "year": 2009,
+    "pick": 176,
+    "league": "AHL",
+    "feature": 0.013,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 27
+   },
+   {
+    "name": "Derek Rodwell",
+    "year": 2009,
+    "pick": 144,
+    "league": "NCAA",
+    "feature": 0.02,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -422,12 +422,12 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 0.0,
-  "expected": 0.0,
-  "tier": "did not stick"
+  "cohortExpected": 0.3,
+  "expected": 1.2,
+  "tier": "replacement level"
  },
  "trajectory": {
   "from": {
@@ -450,8 +450,8 @@
   "gp": 10,
   "season": "2026-2027"
  },
- "rank": 35,
- "score": 0.0,
+ "rank": 31,
+ "score": 1.2,
  "rankStart": 31,
  "rankStartDate": "2026-10-06"
 }

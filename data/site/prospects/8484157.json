@@ -207,35 +207,25 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.0,
+  "expected": 0.2,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.0,
+  "pRegular": 0.02,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.0,
+  "pCeiling": 0.02,
   "featureBand": [
    0.0,
-   0.023
+   0.036
   ],
   "examples": [
-   {
-    "name": "Tyler Ganly",
-    "year": 2013,
-    "pick": 156,
-    "league": "ECHL",
-    "feature": 0.011,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Brett Ponich",
     "year": 2009,
@@ -247,11 +237,41 @@
     "nhlGp": 0
    },
    {
-    "name": "Tanner Faith",
-    "year": 2014,
-    "pick": 139,
-    "league": "USports",
-    "feature": 0.01,
+    "name": "Dalton Thrower",
+    "year": 2012,
+    "pick": 51,
+    "league": "ECHL",
+    "feature": 0.015,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Luke Martin",
+    "year": 2017,
+    "pick": 52,
+    "league": "ECHL",
+    "feature": 0.0,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Linus Arnesson",
+    "year": 2013,
+    "pick": 60,
+    "league": "AHL",
+    "feature": 0.019,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brock Beukeboom",
+    "year": 2010,
+    "pick": 63,
+    "league": "CIS",
+    "feature": 0.019,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -267,41 +287,21 @@
     "nhlGp": 0
    },
    {
-    "name": "Mark Shoemaker",
-    "year": 2016,
-    "pick": 180,
-    "league": "USports",
-    "feature": 0.01,
+    "name": "Eemeli R\u00e4s\u00e4nen",
+    "year": 2017,
+    "pick": 59,
+    "league": "Liiga",
+    "feature": 0.0,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Arvid Henrikson",
-    "year": 2016,
-    "pick": 187,
+    "name": "John MacLeod",
+    "year": 2014,
+    "pick": 57,
     "league": "NCAA",
-    "feature": 0.01,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Steven Delisle",
-    "year": 2008,
-    "pick": 107,
-    "league": "ECHL",
-    "feature": 0.013,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Riley Bruce",
-    "year": 2015,
-    "pick": 196,
-    "league": "USports",
-    "feature": 0.009,
+    "feature": 0.025,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -322,12 +322,12 @@
   "group": "D"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 26.1,
-  "cohortExpected": 0.0,
-  "expected": 0.0,
-  "tier": "did not stick"
+  "cohortExpected": 0.2,
+  "expected": 3.4,
+  "tier": "replacement level"
  },
  "trajectory": {
   "from": {
@@ -350,8 +350,8 @@
   "gp": 17,
   "season": "2026-2027"
  },
- "rank": 34,
- "score": 0.0,
+ "rank": 27,
+ "score": 3.4,
  "rankStart": 34,
  "rankStartDate": "2026-10-06"
 }

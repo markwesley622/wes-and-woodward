@@ -185,34 +185,74 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 10.4,
+  "expected": 14.7,
   "median": 0.0,
-  "p75": 6.0,
-  "p90": 51.7,
-  "pRegular": 0.26,
-  "pTopLine": 0.04,
-  "pAboveAvg": 0.1,
+  "p75": 19.2,
+  "p90": 61.1,
+  "pRegular": 0.36,
+  "pTopLine": 0.06,
+  "pAboveAvg": 0.12,
   "pElite": 0.02,
   "poolN": 1006,
   "group": "F",
   "age": 22,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.26,
+  "pCeiling": 0.36,
   "featureBand": [
-   0.211,
-   0.23
+   0.194,
+   0.245
   ],
   "examples": [
    {
-    "name": "Cooper Marody",
-    "year": 2015,
-    "pick": 158,
+    "name": "Rem Pitlick",
+    "year": 2016,
+    "pick": 76,
     "league": "AHL",
-    "feature": 0.22,
+    "feature": 0.222,
+    "peak": 61.1,
+    "tier": "above average",
+    "nhlGp": 132
+   },
+   {
+    "name": "Nate Schnarr",
+    "year": 2017,
+    "pick": 75,
+    "league": "AHL",
+    "feature": 0.222,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 7
+    "nhlGp": 0
+   },
+   {
+    "name": "Alexandre Grenier",
+    "year": 2011,
+    "pick": 90,
+    "league": "AHL",
+    "feature": 0.223,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 9
+   },
+   {
+    "name": "Bryan Rust",
+    "year": 2010,
+    "pick": 80,
+    "league": "AHL",
+    "feature": 0.212,
+    "peak": 94.5,
+    "tier": "elite",
+    "nhlGp": 710
+   },
+   {
+    "name": "Nicolas Deslauriers",
+    "year": 2009,
+    "pick": 84,
+    "league": "AHL",
+    "feature": 0.211,
+    "peak": 16.2,
+    "tier": "replacement level",
+    "nhlGp": 710
    },
    {
     "name": "Greg McKegg",
@@ -225,51 +265,11 @@
     "nhlGp": 233
    },
    {
-    "name": "Iiro Pakarinen",
-    "year": 2011,
-    "pick": 184,
+    "name": "Santeri Virtanen",
+    "year": 2017,
+    "pick": 105,
     "league": "Liiga",
     "feature": 0.221,
-    "peak": 18.9,
-    "tier": "replacement level",
-    "nhlGp": 134
-   },
-   {
-    "name": "Adam Erne",
-    "year": 2013,
-    "pick": 33,
-    "league": "AHL",
-    "feature": 0.221,
-    "peak": 51.7,
-    "tier": "above average",
-    "nhlGp": 424
-   },
-   {
-    "name": "Ryan Fitzgerald",
-    "year": 2013,
-    "pick": 120,
-    "league": "AHL",
-    "feature": 0.221,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Gustav Possler",
-    "year": 2013,
-    "pick": 130,
-    "league": "SHL",
-    "feature": 0.221,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Noah Rod",
-    "year": 2014,
-    "pick": 53,
-    "league": "NL",
-    "feature": 0.219,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -300,11 +300,11 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 10.4,
-  "expected": 10.4,
+  "cohortExpected": 14.7,
+  "expected": 14.5,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +328,8 @@
   "gp": 23,
   "season": "2026-2027"
  },
- "rank": 16,
- "score": 10.4,
+ "rank": 13,
+ "score": 14.5,
  "rankStart": 16,
  "rankStartDate": "2026-10-06"
 }

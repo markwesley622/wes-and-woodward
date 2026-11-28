@@ -263,54 +263,44 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 10.4,
+  "expected": 12.8,
   "median": 0.0,
-  "p75": 6.0,
-  "p90": 51.7,
-  "pRegular": 0.26,
-  "pTopLine": 0.04,
+  "p75": 21.8,
+  "p90": 51.3,
+  "pRegular": 0.4,
+  "pTopLine": 0.02,
   "pAboveAvg": 0.1,
   "pElite": 0.02,
   "poolN": 1006,
   "group": "F",
   "age": 22,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.26,
+  "pCeiling": 0.4,
   "featureBand": [
-   0.211,
-   0.23
+   0.184,
+   0.25
   ],
   "examples": [
    {
-    "name": "Cooper Marody",
-    "year": 2015,
-    "pick": 158,
+    "name": "Laurent Dauphin",
+    "year": 2013,
+    "pick": 39,
     "league": "AHL",
-    "feature": 0.22,
+    "feature": 0.217,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 7
+    "nhlGp": 94
    },
    {
-    "name": "Greg McKegg",
-    "year": 2010,
-    "pick": 62,
+    "name": "Luke Adam",
+    "year": 2008,
+    "pick": 44,
     "league": "AHL",
-    "feature": 0.221,
-    "peak": 6.0,
-    "tier": "replacement level",
-    "nhlGp": 233
-   },
-   {
-    "name": "Iiro Pakarinen",
-    "year": 2011,
-    "pick": 184,
-    "league": "Liiga",
-    "feature": 0.221,
-    "peak": 18.9,
-    "tier": "replacement level",
-    "nhlGp": 134
+    "feature": 0.217,
+    "peak": 43.3,
+    "tier": "below average",
+    "nhlGp": 90
    },
    {
     "name": "Adam Erne",
@@ -323,24 +313,14 @@
     "nhlGp": 424
    },
    {
-    "name": "Ryan Fitzgerald",
-    "year": 2013,
-    "pick": 120,
+    "name": "Isaac Ratcliffe",
+    "year": 2017,
+    "pick": 35,
     "league": "AHL",
-    "feature": 0.221,
+    "feature": 0.216,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Gustav Possler",
-    "year": 2013,
-    "pick": 130,
-    "league": "SHL",
-    "feature": 0.221,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 10
    },
    {
     "name": "Noah Rod",
@@ -351,6 +331,26 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Filip Chlap\u00edk",
+    "year": 2015,
+    "pick": 48,
+    "league": "AHL",
+    "feature": 0.214,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 57
+   },
+   {
+    "name": "Teodors Blugers",
+    "year": 2012,
+    "pick": 52,
+    "league": "AHL",
+    "feature": 0.223,
+    "peak": 59.3,
+    "tier": "above average",
+    "nhlGp": 456
    },
    {
     "name": "Joni Ikonen",
@@ -378,11 +378,11 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 10.4,
-  "expected": 10.4,
+  "cohortExpected": 12.8,
+  "expected": 14.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -406,8 +406,8 @@
   "gp": 23,
   "season": "2026-2027"
  },
- "rank": 15,
- "score": 10.4,
+ "rank": 14,
+ "score": 14.2,
  "rankStart": 20,
  "rankStartDate": "2026-10-06"
 }

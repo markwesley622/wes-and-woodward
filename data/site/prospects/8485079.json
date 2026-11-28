@@ -271,35 +271,25 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 12.4,
+  "expected": 7.2,
   "median": 0.0,
-  "p75": 18.1,
-  "p90": 61.8,
-  "pRegular": 0.28,
-  "pTopLine": 0.06,
-  "pAboveAvg": 0.1,
-  "pElite": 0.02,
+  "p75": 0.0,
+  "p90": 29.1,
+  "pRegular": 0.22,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.06,
+  "pElite": 0.0,
   "poolN": 1236,
   "group": "F",
   "age": 20,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.28,
+  "pCeiling": 0.22,
   "featureBand": [
-   0.16,
-   0.17
+   0.151,
+   0.175
   ],
   "examples": [
-   {
-    "name": "Patrick Cehlin",
-    "year": 2010,
-    "pick": 126,
-    "league": "Elitserien",
-    "feature": 0.165,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Alex Friesen",
     "year": 2010,
@@ -311,51 +301,61 @@
     "nhlGp": 1
    },
    {
-    "name": "Taylor Leier",
+    "name": "Jakov Novak",
+    "year": 2018,
+    "pick": 188,
+    "league": "NCAA",
+    "feature": 0.166,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brett Stapley",
+    "year": 2018,
+    "pick": 190,
+    "league": "NCAA",
+    "feature": 0.166,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Kevin Wall",
+    "year": 2019,
+    "pick": 181,
+    "league": "NCAA",
+    "feature": 0.168,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Anton Zlobin",
     "year": 2012,
-    "pick": 117,
+    "pick": 173,
     "league": "AHL",
-    "feature": 0.165,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 55
-   },
-   {
-    "name": "Tim S\u00f6derlund",
-    "year": 2017,
-    "pick": 112,
-    "league": "SHL",
-    "feature": 0.165,
+    "feature": 0.161,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Mikhail Abramov",
-    "year": 2019,
-    "pick": 115,
-    "league": "AHL",
-    "feature": 0.165,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Mark Kastelic",
-    "year": 2019,
-    "pick": 125,
+    "name": "Brooks Macek",
+    "year": 2010,
+    "pick": 171,
     "league": "WHL",
-    "feature": 0.165,
-    "peak": 21.2,
-    "tier": "replacement level",
-    "nhlGp": 291
+    "feature": 0.161,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
-    "name": "Nathan Moon",
-    "year": 2008,
-    "pick": 120,
-    "league": "OHL",
-    "feature": 0.164,
+    "name": "Josh Nicholls",
+    "year": 2010,
+    "pick": 182,
+    "league": "WHL",
+    "feature": 0.169,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -386,11 +386,11 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 12.4,
-  "expected": 12.4,
+  "cohortExpected": 7.2,
+  "expected": 7.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -414,8 +414,8 @@
   "gp": 24,
   "season": "2026-2027"
  },
- "rank": 14,
- "score": 12.4,
+ "rank": 17,
+ "score": 7.2,
  "rankStart": 27,
  "rankStartDate": "2026-10-06"
 }

@@ -218,30 +218,60 @@
   "poolN": 694,
   "group": "D",
   "age": 21,
-  "pickWeight": 0.0,
+  "pickWeight": 0.25,
   "tier": "replacement level",
   "pCeiling": 0.02,
   "featureBand": [
-   0.034,
-   0.044
+   0.026,
+   0.052
   ],
   "examples": [
    {
-    "name": "Jonathan Racine",
-    "year": 2011,
-    "pick": 87,
-    "league": "AHL",
-    "feature": 0.039,
+    "name": "Drew Olson",
+    "year": 2008,
+    "pick": 118,
+    "league": "NCAA",
+    "feature": 0.038,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 1
+    "nhlGp": 0
    },
    {
-    "name": "Jordan Fransoo",
+    "name": "Petter Granberg",
+    "year": 2010,
+    "pick": 116,
+    "league": "AHL",
+    "feature": 0.037,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 45
+   },
+   {
+    "name": "Tony DeHart",
+    "year": 2010,
+    "pick": 125,
+    "league": "ECHL",
+    "feature": 0.038,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Roope Laavainen",
+    "year": 2017,
+    "pick": 119,
+    "league": "Liiga",
+    "feature": 0.042,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Colin Suellentrop",
     "year": 2011,
-    "pick": 186,
+    "pick": 116,
     "league": "CIS",
-    "feature": 0.039,
+    "feature": 0.034,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -257,51 +287,21 @@
     "nhlGp": 0
    },
    {
-    "name": "Benton Maass",
-    "year": 2017,
-    "pick": 182,
-    "league": "NCAA",
-    "feature": 0.039,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Drew Olson",
-    "year": 2008,
-    "pick": 118,
-    "league": "NCAA",
-    "feature": 0.038,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jonathan Carlsson",
-    "year": 2008,
-    "pick": 162,
-    "league": "ECHL",
-    "feature": 0.04,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Tony DeHart",
-    "year": 2010,
-    "pick": 125,
-    "league": "ECHL",
-    "feature": 0.038,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Austin Osmanski",
-    "year": 2016,
-    "pick": 189,
+    "name": "Ryan Rehill",
+    "year": 2014,
+    "pick": 131,
     "league": "USports",
-    "feature": 0.038,
+    "feature": 0.036,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jan Kostalek",
+    "year": 2013,
+    "pick": 114,
+    "league": "AHL",
+    "feature": 0.045,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -322,11 +322,11 @@
   "group": "D"
  },
  "blend": {
-  "w": 0.0,
+  "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
   "cohortExpected": 0.4,
-  "expected": 0.4,
+  "expected": 1.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -351,7 +351,7 @@
   "season": "2026-2027"
  },
  "rank": 30,
- "score": 0.4,
+ "score": 1.9,
  "rankStart": 13,
  "rankStartDate": "2026-10-06"
 }
