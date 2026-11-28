@@ -33,7 +33,7 @@ S["roleThresholds"] = {"bySeason": {s: {k: (round(v, 3) if isinstance(v, float) 
 
 def pgp_at(pctile, season="2025-2026"):
     v = pools[(season, "F")]["vals"]; return v[min(len(v) - 1, int(pctile / 100 * len(v)))]
-S["percentileToPoints"] = {str(p): {"pgp": round(pgp_at(p), 3), "per82": round(82 * pgp_at(p), 1), "per84": round(84 * pgp_at(p), 1)} for p in (27, 39, 43, 46, 47, 50, 56, 60, 71, 73, 77, 82, 88, 95)}
+S["percentileToPoints"] = {str(p): {"pgp": round(pgp_at(p), 3), "per82": round(82 * pgp_at(p), 1), "per84": round(84 * pgp_at(p), 1)} for p in range(20, 100)}
 
 # ---- each cohort player's peak season, measured against that season's center lines
 NHLPOS = {}
@@ -64,12 +64,17 @@ def peak_detail(pid):
     _cache[pid] = {"best": best, "seasons1C": n1, "seasons2C": n2, "pos": nhl_pos(rec["player"]["name"])}
     return _cache[pid]
 
-def neighbours(age, feature, pick=None, pick_w=0.0, group="F", where=None, k=K):
-    pool = [r for r in cohort if r["group"] == group and r["age"] == age and (where is None or where(r))]
-    sd_f = statistics.pstdev([r["feature"] for r in [r for r in cohort if r["group"] == group and r["age"] == age]]) or 1.0
+NCAA = bp.NHLE["coefficients"]["NCAA"]
+def neighbours(age, feature, pick=None, pick_w=0.0, group="F", where=None, k=K, coef=NCAA, legacy=False):
+    """The site's match (two-season scoring, league strength, draft slot). legacy = the rule before Nov 28:
+    one season of scoring, no league term."""
+    full = [r for r in cohort if r["group"] == group and r["age"] == age]
+    pool = [r for r in full if where is None or where(r)]
+    fk = "feature1" if legacy else "feature"
+    sd_f = statistics.pstdev([r[fk] for r in full]) or 1.0; sd_c = statistics.pstdev([math.log(r["coef"]) for r in full]) or 1.0
     lp = [math.log(r["pick"]) for r in pool]; sd_p = statistics.pstdev(lp) or 1.0
     lpick = math.log(pick) if pick else statistics.median(lp)
-    d = lambda r: abs(r["feature"] - feature) / sd_f + pick_w * abs(math.log(r["pick"]) - lpick) / sd_p
+    d = lambda r: abs(r[fk] - feature) / sd_f + pick_w * abs(math.log(r["pick"]) - lpick) / sd_p + (0 if legacy else bp.LEAGUE_MATCH * abs(math.log(r["coef"]) - math.log(coef)) / sd_c)
     return sorted(pool, key=d)[:k], len(pool)
 
 def describe(nbrs):
@@ -87,7 +92,7 @@ def rows(nbrs):
     out = []
     for x in nbrs:
         d = peak_detail(x["pid"]); b = d["best"]
-        out.append({"name": x["name"], "draft": x["year"], "pick": x["pick"], "season": x["season"], "league": x["league"], "gp": x["gp"], "nhle": x["feature"], "nhle84": round(84 * x["feature"], 1),
+        out.append({"name": x["name"], "draft": x["year"], "pick": x["pick"], "season": x["season"], "league": x["league"], "gp": x["gp"], "nhle": x["feature"], "nhle84": round(84 * x["feature"], 1), "nhle84season": round(84 * x.get("feature1", x["feature"]), 1),
                     "peakPct": x["peak"], "tier": bp.tier(x["peak"]), "nhlGp": x["nhlGp"], "nhlPos": d["pos"], "bestSeason": b and b["season"], "bestLine": b and f"{b['pts']} in {b['gp']}",
                     "line": ("1C" if b["c1"] else "2C" if b["c2"] else "3C" if b["c3"] else "depth") if b else "did not stick", "seasons1C": d["seasons1C"], "seasons2C": d["seasons2C"]})
     return out
@@ -101,17 +106,21 @@ S["site"] = {"age": AGE, "nhle": A["feature"], "poolN": pool_n, "score": me["sco
 
 # ---- scenarios: what the number rests on
 last = me["trajectory"]["from"]; cur_pg = A["pts"] / A["lineGp"]; last_pg = 52 / 39; full = 39
-def scen(label, age, feat, pick=None, w=0.0, note=""):
-    n, _ = neighbours(age, feat, pick, w); d = describe(n); d.pop("n", None)
+rec_me = json.load((bp.EP / "player" / f"{EPID}.json").open())
+f_2425 = bp.primary_line(rec_me, "2024-2025", "F", tabs)["feature"]; F1 = A["feature1"]            # this season alone
+two = lambda this, before: (2 * this + before) / 3
+def scen(label, age, feat, pick=None, w=0.0, note="", legacy=False):
+    n, _ = neighbours(age, feat, pick, w, legacy=legacy); d = describe(n); d.pop("n", None)
     return {"label": label, "age": age, "nhle": round(feat, 3), "nhle84": round(84 * feat, 1), "note": note, **d}
 rest_last = (A["pts"] + last_pg * (full - A["lineGp"])) / full
 rest_mid = (A["pts"] + (last_pg + cur_pg) / 2 * (full - A["lineGp"])) / full
 S["scenarios"] = [
-    scen("Last season only (what the list said before he reached 10 games)", AGE - 1, last["feature"], 21, 0.5, "52 points in 39, age 19, draft slot at quarter weight"),
-    scen("This season, cools to last year's rate the rest of the way", AGE, rest_last * A["coef"], note=f"{rest_last * full:.0f} points in {full}"),
-    scen("This season, splits the difference the rest of the way", AGE, rest_mid * A["coef"], note=f"{rest_mid * full:.0f} points in {full}"),
-    scen("This season as is (the live number, draft slot at one-eighth weight)", AGE, A["feature"], PICK, PW, note=f"{A['pts']} points in {A['lineGp']}, a {cur_pg * full:.0f}-point pace over {full}"),
-    scen("This season as is, no draft slot (the rule before Nov 28)", AGE, A["feature"], note="the 38.8 the site showed on Nov 28 before the change"),
+    scen("Last season's read (what the list would have said before he reached 10 games)", AGE - 1, two(last["feature"], f_2425), 21, 0.5, "52 points in 39 at 19, with his freshman year behind it, draft slot at quarter weight"),
+    scen("This season, cools to last year's rate the rest of the way", AGE, two(rest_last * A["coef"], last["feature"]), PICK, PW, note=f"{rest_last * full:.0f} points in {full}"),
+    scen("This season, splits the difference the rest of the way", AGE, two(rest_mid * A["coef"], last["feature"]), PICK, PW, note=f"{rest_mid * full:.0f} points in {full}"),
+    scen("Live on the site (two seasons, league strength, draft slot at one-eighth weight)", AGE, A["feature"], PICK, PW, note=f"{A['pts']} points in {A['lineGp']} this season counted double, 52 in 39 last season counted once"),
+    scen("This season alone, same rule", AGE, F1, PICK, PW, note=f"if the model ignored last season: {A['pts']} points in {A['lineGp']}, a {cur_pg * full:.0f}-point pace over {full}"),
+    scen("The rule before Nov 28 (one season, any league, no draft slot)", AGE, F1, legacy=True, note="the 38.8 the site showed on the morning of Nov 28"),
 ]
 S["scenarioInputs"] = {"lastPgp": round(last_pg, 3), "curPgp": round(cur_pg, 3), "fullSeasonGames": full}
 
@@ -124,10 +133,10 @@ S["ncaaAt"] = {"aboveOrNear": describe([r for r in cohort if r["group"] == "F" a
 
 # ---- how much to trust it: leave-one-out on every age-20 forward in the cohort
 P = [r for r in cohort if r["group"] == "F" and r["age"] == AGE]
-sd = statistics.pstdev([r["feature"] for r in P])
+sd = statistics.pstdev([r["feature"] for r in P]); sdc = statistics.pstdev([math.log(r["coef"]) for r in P])
 res = []
 for r in P:
-    n = sorted((x for x in P if x["pid"] != r["pid"]), key=lambda x: abs(x["feature"] - r["feature"]) / sd)[:K]
+    n = sorted((x for x in P if x["pid"] != r["pid"]), key=lambda x: abs(x["feature"] - r["feature"]) / sd + bp.LEAGUE_MATCH * abs(math.log(x["coef"]) - math.log(r["coef"])) / sdc)[:K]
     s = bp.summarise(n); d = peak_detail(r["pid"])["best"]
     res.append({"exp": s["expected"], "pReg": s["pRegular"], "pAbove": s["pAboveAvg"], "pTop": s["pTopLine"], "peak": r["peak"] or 0.0, "reg": r["regular"], "feature": r["feature"],
                 "c1": bool(d and d["c1"]), "c2": bool(d and d["c2"])})
@@ -154,7 +163,7 @@ for r in nb: S["site"]["leagues"][r["league"]] = S["site"]["leagues"].get(r["lea
 top = {r["pid"] for r in cohort if r["group"] == "F" and (r["peak"] or 0) >= 73}
 S["agePools"] = [{"age": a, "pool": len({r["pid"] for r in cohort if r["group"] == "F" and r["age"] == a}),
                   "futureTopLineStillInPool": len({r["pid"] for r in cohort if r["group"] == "F" and r["age"] == a} & top), "futureTopLineTotal": len(top)} for a in (18, 19, 20, 21)]
-S["collegeStars"] = [{"name": r["name"], "season": r["season"], "age": r["age"], "gp": r["gp"], "nhle84": round(84 * r["feature"], 1), "peakPct": r["peak"], "pick": r["pick"]}
+S["collegeStars"] = [{"name": r["name"], "season": r["season"], "age": r["age"], "gp": r["gp"], "nhle84": round(84 * r.get("feature1", r["feature"]), 1), "peakPct": r["peak"], "pick": r["pick"]}
                      for nm in ("Dylan Larkin", "Kyle Connor", "Jack Eichel", "Clayton Keller", "Johnny Gaudreau", "Brock Boeser", "Cole Caufield", "Matt Boldy") for r in cohort if r["name"] == nm and r["league"] == "NCAA"]
 u21 = {}
 for f in (bp.EP / "league").glob("ncaa_2026-2027_F_U21_p*.json"):
@@ -168,5 +177,7 @@ S["ranking"] = [{"rank": p["rank"], "name": p["name"], "pos": p["position"], "ag
                  "tier": (p.get("ceiling") or {}).get("tier"), "pRegular": (p.get("ceiling") or {}).get("pRegular"), "slug": p["slug"]} for p in allp["prospects"][:12]]
 S["hage"] = {k: me[k] for k in ("anchor", "performance", "pedigree", "blend", "trajectory", "rank", "score", "draft", "birthDate", "height", "weight", "shoots")}
 (OUT / "summary.json").write_text(json.dumps(S, indent=1))
-print(json.dumps({k: S[k] for k in ("wideBand", "agePools", "collegeStars", "ncaaU21")}, indent=1))
+for x in S["scenarios"]: print({k: x[k] for k in ("label", "nhle84", "expected", "median", "p75", "p90", "pRegular", "p2C", "p1C", "p2Cmulti", "p1Cmulti")})
+print({k: v for k, v in S["site"].items() if k != "rows"}); print({k: v for k, v in S["ncaa"].items() if k != "rows"}); print(S["wideBand"]); print(S["calibration"]["hageBand"], S["calibration"]["r"])
+print([(r["name"], r["league"], r["pick"], r["peakPct"], r["line"]) for r in S["site"]["rows"]])
 print(S["site"]["leagues"])

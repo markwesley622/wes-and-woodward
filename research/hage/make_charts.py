@@ -27,7 +27,7 @@ def c1():
     rows = S["site"]["rows"]; stuck = sorted((r for r in rows if r["peakPct"] is not None), key=lambda r: -r["peakPct"]); gone = [r for r in rows if r["peakPct"] is None]
     W = 760; x0, x1 = 150, 540; top = 86; rh = 15; H = top + rh * len(stuck) + 78
     sx = lambda v: x0 + (x1 - x0) * v / 100
-    body = txt(16, 24, f"The 50 closest paths to Hage's season: {len(stuck)} had an NHL career, {len(gone)} did not", "t")
+    body = txt(16, 24, f"The 50 closest paths to Hage's last two seasons: {len(stuck)} had an NHL career, {len(gone)} did not", "t")
     body += txt(16, 42, "Best NHL season of each, as a points-per-game percentile among forwards who played half the games.", "mut sub")
     body += legend(16, 62, [("b", "first-line center scoring"), ("a", "second-line"), ("bar", "third-line"), ("lite", "depth")])
     for v in (25, 50, 75, 100):
@@ -45,11 +45,11 @@ def c1():
         line += w_ + ", "
     body += txt(16, yy, line.rstrip(", "), "mut")
     desc = "Horizontal bars, one per comparable player who reached the NHL, sorted by best-season percentile. " + "; ".join(f"{r['name']} {r['peakPct']:.0f}" for r in stuck[:8]) + "."
-    return svg(W, int(yy + 16), body, "The 50 closest paths to Michael Hage's 2026-27 season and how each NHL career peaked", desc)
+    return svg(W, int(yy + 16), body, "The 50 closest paths to Michael Hage's last two seasons and how each NHL career peaked", desc)
 
 # ---- c2 three reads of the same player
 def c2():
-    sc = S["scenarios"]; reads = [("Live: this season + draft slot", S["site"], "b"), ("This season, no draft slot (old rule)", sc[4], "a"), ("Last season", sc[0], "bar")]
+    sc = S["scenarios"]; reads = [("Live: two seasons, league strength, draft slot", S["site"], "b"), ("The rule before Nov 28", sc[5], "a"), ("Last season's read", sc[0], "bar")]
     cats = [("NHL regular", "pRegular"), ("Second-line center season or better", "p2C"), ("First-line center season", "p1C"), ("Three or more second-line seasons", "p2Cmulti")]
     W, H = 700, 372; x0, x1 = 250, 640; top = 92; gh = 66; bh = 15
     sx = lambda v: x0 + (x1 - x0) * v
@@ -91,7 +91,7 @@ def c4():
             ("Cole Caufield", "2020-2021"), ("Matt Boldy", "2020-2021"), ("Brock Boeser", "2016-2017")}
     rows = [{"name": r["name"], "season": r["season"], "age": r["age"], "gp": r["gp"], "v": r["nhle84"], "me": False} for r in S["collegeStars"] if (r["name"], r["season"]) in keep]
     for r in S["ncaaTopSeasons"]:
-        if r["name"] in ("Ryan Donato", "J.T. Compher", "Derek Stepan"): rows.append({"name": r["name"], "season": r["season"], "age": r["age"], "gp": r["gp"], "v": r["nhle84"], "me": False})
+        if r["name"] in ("Ryan Donato", "J.T. Compher", "Derek Stepan"): rows.append({"name": r["name"], "season": r["season"], "age": r["age"], "gp": r["gp"], "v": r["nhle84season"], "me": False})
     h = S["hage"]; rows.append({"name": "Michael Hage", "season": "2026-2027", "age": 20, "gp": h["anchor"]["lineGp"], "v": h["anchor"]["nhlePace"], "me": True})
     rows.append({"name": "Michael Hage", "season": "2025-2026", "age": 19, "gp": h["trajectory"]["from"]["gp"], "v": round(84 * h["trajectory"]["from"]["feature"], 1), "me": True})
     rows.sort(key=lambda r: -r["v"])
