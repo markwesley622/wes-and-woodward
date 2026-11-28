@@ -129,7 +129,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.071
+  "feature": 0.094,
+  "feature1": 0.071,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -163,104 +165,104 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 2.6,
+  "expected": 7.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 3.4,
-  "pRegular": 0.12,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
-  "pElite": 0.0,
+  "p90": 31.0,
+  "pRegular": 0.24,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.04,
+  "pElite": 0.02,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.12,
+  "pCeiling": 0.24,
   "featureBand": [
-   0.053,
-   0.086
+   0.066,
+   0.115
   ],
   "examples": [
    {
-    "name": "Christoffer Ehn",
+    "name": "Austin Poganski",
     "year": 2014,
-    "pick": 106,
-    "league": "SHL",
-    "feature": 0.069,
-    "peak": 3.4,
-    "tier": "replacement level",
-    "nhlGp": 114
-   },
-   {
-    "name": "Emil Molin",
-    "year": 2011,
-    "pick": 105,
-    "league": "Elitserien",
-    "feature": 0.068,
+    "pick": 110,
+    "league": "NCAA",
+    "feature": 0.097,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 22
    },
    {
-    "name": "Alexander F\u00e4llstr\u00f6m",
-    "year": 2009,
-    "pick": 116,
-    "league": "NCAA",
-    "feature": 0.073,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brandon Duhaime",
-    "year": 2016,
-    "pick": 106,
-    "league": "NCAA",
-    "feature": 0.067,
-    "peak": 18.8,
-    "tier": "replacement level",
-    "nhlGp": 378
-   },
-   {
-    "name": "Sam Lafferty",
-    "year": 2014,
+    "name": "Aidan Muir",
+    "year": 2013,
     "pick": 113,
     "league": "NCAA",
-    "feature": 0.075,
-    "peak": 41.6,
-    "tier": "below average",
-    "nhlGp": 378
+    "feature": 0.0903,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
-    "name": "Matt Buckles",
+    "name": "Chris Wagner",
+    "year": 2010,
+    "pick": 122,
+    "league": "NCAA",
+    "feature": 0.0977,
+    "peak": 15.8,
+    "tier": "replacement level",
+    "nhlGp": 401
+   },
+   {
+    "name": "David Pope",
     "year": 2013,
+    "pick": 109,
+    "league": "NCAA",
+    "feature": 0.0843,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Adam Gilmour",
+    "year": 2012,
     "pick": 98,
     "league": "NCAA",
-    "feature": 0.074,
+    "feature": 0.0997,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Daniel Bernhardt",
-    "year": 2015,
-    "pick": 119,
-    "league": "OHL",
-    "feature": 0.067,
+    "name": "Taylor Stefishen",
+    "year": 2008,
+    "pick": 136,
+    "league": "NCAA",
+    "feature": 0.0963,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Ben Thomson",
-    "year": 2012,
+    "name": "Tyce Thompson",
+    "year": 2019,
     "pick": 96,
-    "league": "OHL",
-    "feature": 0.069,
+    "league": "NCAA",
+    "feature": 0.102,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 3
+    "nhlGp": 11
+   },
+   {
+    "name": "Jeff Costello",
+    "year": 2009,
+    "pick": 146,
+    "league": "NCAA",
+    "feature": 0.095,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -281,8 +283,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 2.6,
-  "expected": 5.3,
+  "cohortExpected": 7.3,
+  "expected": 8.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -306,8 +308,8 @@
   "gp": 11,
   "season": "2026-2027"
  },
- "rank": 22,
- "score": 5.3,
+ "rank": 17,
+ "score": 8.8,
  "rankStart": 14,
  "rankStartDate": "2026-10-06"
 }

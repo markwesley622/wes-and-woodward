@@ -241,7 +241,9 @@
   "lines": [
    "AHL"
   ],
-  "feature": 0.118
+  "feature": 0.1417,
+  "feature1": 0.118,
+  "featureSeasons": 2
  },
  "league": {
   "name": "AHL",
@@ -275,91 +277,51 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 4.5,
+  "expected": 7.8,
   "median": 0.0,
-  "p75": 0.0,
-  "p90": 13.6,
-  "pRegular": 0.2,
-  "pTopLine": 0.02,
-  "pAboveAvg": 0.02,
+  "p75": 8.4,
+  "p90": 27.9,
+  "pRegular": 0.3,
+  "pTopLine": 0.04,
+  "pAboveAvg": 0.04,
   "pElite": 0.0,
   "poolN": 1122,
   "group": "F",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.2,
+  "pCeiling": 0.3,
   "featureBand": [
-   0.1,
-   0.137
+   0.121,
+   0.166
   ],
   "examples": [
    {
-    "name": "Niklas Nordgren",
+    "name": "Oskar B\u00e4ck",
     "year": 2018,
-    "pick": 74,
-    "league": "Mestis",
-    "feature": 0.116,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Cliff Pu",
-    "year": 2016,
-    "pick": 69,
+    "pick": 75,
     "league": "AHL",
-    "feature": 0.119,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "feature": 0.142,
+    "peak": 12.9,
+    "tier": "replacement level",
+    "nhlGp": 148
    },
    {
     "name": "Yevgeni Grachyov",
     "year": 2008,
     "pick": 75,
     "league": "AHL",
-    "feature": 0.121,
+    "feature": 0.1413,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 34
    },
    {
-    "name": "Jakub Lauko",
-    "year": 2018,
-    "pick": 77,
-    "league": "AHL",
-    "feature": 0.115,
-    "peak": 6.0,
-    "tier": "replacement level",
-    "nhlGp": 139
-   },
-   {
-    "name": "Taylor Cammarata",
+    "name": "Ryan Kujawinski",
     "year": 2013,
-    "pick": 76,
-    "league": "NCAA",
-    "feature": 0.114,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "James Livingston",
-    "year": 2008,
-    "pick": 70,
+    "pick": 73,
     "league": "AHL",
-    "feature": 0.114,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Deven Sideroff",
-    "year": 2015,
-    "pick": 84,
-    "league": "AHL",
-    "feature": 0.117,
+    "feature": 0.1433,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -369,10 +331,50 @@
     "year": 2018,
     "pick": 78,
     "league": "AHL",
-    "feature": 0.113,
+    "feature": 0.14,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 16
+   },
+   {
+    "name": "Daniel Catenacci",
+    "year": 2011,
+    "pick": 77,
+    "league": "AHL",
+    "feature": 0.1447,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 12
+   },
+   {
+    "name": "Joonas N\u00e4ttinen",
+    "year": 2009,
+    "pick": 65,
+    "league": "AHL",
+    "feature": 0.1407,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Andy Andreoff",
+    "year": 2011,
+    "pick": 80,
+    "league": "AHL",
+    "feature": 0.145,
+    "peak": 10.8,
+    "tier": "replacement level",
+    "nhlGp": 188
+   },
+   {
+    "name": "Dominic Turgeon",
+    "year": 2014,
+    "pick": 63,
+    "league": "AHL",
+    "feature": 0.145,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 9
    }
   ]
  },
@@ -393,8 +395,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 4.5,
-  "expected": 5.6,
+  "cohortExpected": 7.8,
+  "expected": 8.5,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -418,8 +420,8 @@
   "gp": 23,
   "season": "2026-2027"
  },
- "rank": 20,
- "score": 5.6,
+ "rank": 18,
+ "score": 8.5,
  "rankStart": 12,
  "rankStartDate": "2026-10-06"
 }

@@ -107,7 +107,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.125
+  "feature": 0.1503,
+  "feature1": 0.125,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -141,104 +143,104 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 30.6,
-  "median": 19.8,
-  "p75": 65.7,
-  "p90": 83.9,
-  "pRegular": 0.58,
-  "pTopLine": 0.22,
-  "pAboveAvg": 0.32,
-  "pElite": 0.08,
+  "expected": 36.6,
+  "median": 25.0,
+  "p75": 78.7,
+  "p90": 88.2,
+  "pRegular": 0.64,
+  "pTopLine": 0.28,
+  "pAboveAvg": 0.4,
+  "pElite": 0.1,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
-  "tier": "above average",
-  "pCeiling": 0.32,
+  "tier": "top-line",
+  "pCeiling": 0.28,
   "featureBand": [
-   0.084,
-   0.159
+   0.115,
+   0.179
   ],
   "examples": [
    {
-    "name": "Simon Holmstr\u00f6m",
-    "year": 2019,
-    "pick": 23,
-    "league": "AHL",
-    "feature": 0.127,
-    "peak": 65.7,
-    "tier": "above average",
-    "nhlGp": 281
+    "name": "Jack Roslovic",
+    "year": 2015,
+    "pick": 25,
+    "league": "NCAA",
+    "feature": 0.15,
+    "peak": 79.4,
+    "tier": "top-line",
+    "nhlGp": 598
    },
    {
-    "name": "Hunter Shinkaruk",
-    "year": 2013,
-    "pick": 24,
-    "league": "WHL",
-    "feature": 0.125,
+    "name": "Tage Thompson",
+    "year": 2016,
+    "pick": 26,
+    "league": "NCAA",
+    "feature": 0.1547,
+    "peak": 96.8,
+    "tier": "elite",
+    "nhlGp": 531
+   },
+   {
+    "name": "Beau Bennett",
+    "year": 2010,
+    "pick": 20,
+    "league": "NCAA",
+    "feature": 0.1443,
+    "peak": 64.3,
+    "tier": "above average",
+    "nhlGp": 200
+   },
+   {
+    "name": "Shane Bowers",
+    "year": 2017,
+    "pick": 28,
+    "league": "NCAA",
+    "feature": 0.144,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 15
+    "nhlGp": 13
    },
    {
     "name": "Matt Puempel",
     "year": 2011,
     "pick": 24,
     "league": "OHL",
-    "feature": 0.132,
+    "feature": 0.1483,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 87
    },
    {
-    "name": "Henrik Borgstr\u00f6m",
-    "year": 2016,
-    "pick": 23,
-    "league": "U20 SM-liiga",
-    "feature": 0.114,
-    "peak": 36.8,
-    "tier": "below average",
-    "nhlGp": 111
-   },
-   {
-    "name": "Nick Schmaltz",
-    "year": 2014,
-    "pick": 20,
-    "league": "NCAA",
-    "feature": 0.124,
-    "peak": 88.2,
-    "tier": "elite",
-    "nhlGp": 673
-   },
-   {
-    "name": "Anton Gustafsson",
-    "year": 2008,
-    "pick": 21,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.13,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Marko Dano",
+    "name": "Hunter Shinkaruk",
     "year": 2013,
-    "pick": 27,
-    "league": "KHL",
-    "feature": 0.125,
+    "pick": 24,
+    "league": "WHL",
+    "feature": 0.1463,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 141
+    "nhlGp": 15
    },
    {
-    "name": "Phillip Danault",
-    "year": 2011,
-    "pick": 26,
-    "league": "QMJHL",
-    "feature": 0.128,
-    "peak": 74.2,
-    "tier": "top-line",
-    "nhlGp": 788
+    "name": "Louis Leblanc",
+    "year": 2009,
+    "pick": 18,
+    "league": "NCAA",
+    "feature": 0.143,
+    "peak": 22.8,
+    "tier": "replacement level",
+    "nhlGp": 50
+   },
+   {
+    "name": "Ryan Poehling",
+    "year": 2017,
+    "pick": 25,
+    "league": "NCAA",
+    "feature": 0.1317,
+    "peak": 53.2,
+    "tier": "above average",
+    "nhlGp": 360
    }
   ]
  },
@@ -259,8 +261,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 42.0,
-  "cohortExpected": 30.6,
-  "expected": 36.3,
+  "cohortExpected": 36.6,
+  "expected": 39.3,
   "tier": "below average"
  },
  "trajectory": {
@@ -284,8 +286,8 @@
   "gp": 14,
   "season": "2026-2027"
  },
- "rank": 5,
- "score": 36.3,
+ "rank": 4,
+ "score": 39.3,
  "rankStart": 3,
  "rankStartDate": "2026-10-06"
 }

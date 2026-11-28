@@ -173,7 +173,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.011
+  "feature": 0.0107,
+  "feature1": 0.011,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -207,13 +209,13 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.2,
+  "expected": 1.3,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
   "pRegular": 0.02,
   "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
+  "pAboveAvg": 0.02,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
@@ -222,26 +224,26 @@
   "tier": "replacement level",
   "pCeiling": 0.02,
   "featureBand": [
-   0.0,
-   0.036
+   0.006,
+   0.066
   ],
   "examples": [
    {
-    "name": "Brett Ponich",
-    "year": 2009,
-    "pick": 48,
-    "league": "AHL",
-    "feature": 0.01,
+    "name": "Matt Cairns",
+    "year": 2016,
+    "pick": 84,
+    "league": "NCAA",
+    "feature": 0.0147,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Dalton Thrower",
+    "name": "Rhett Holland",
     "year": 2012,
-    "pick": 51,
-    "league": "ECHL",
-    "feature": 0.015,
+    "pick": 102,
+    "league": "NCAA",
+    "feature": 0.018,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -251,47 +253,7 @@
     "year": 2017,
     "pick": 52,
     "league": "ECHL",
-    "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Linus Arnesson",
-    "year": 2013,
-    "pick": 60,
-    "league": "AHL",
-    "feature": 0.019,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brock Beukeboom",
-    "year": 2010,
-    "pick": 63,
-    "league": "CIS",
-    "feature": 0.019,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Matt Cairns",
-    "year": 2016,
-    "pick": 84,
-    "league": "NCAA",
-    "feature": 0.01,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Eemeli R\u00e4s\u00e4nen",
-    "year": 2017,
-    "pick": 59,
-    "league": "Liiga",
-    "feature": 0.0,
+    "feature": 0.0163,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -301,7 +263,47 @@
     "year": 2014,
     "pick": 57,
     "league": "NCAA",
-    "feature": 0.025,
+    "feature": 0.0323,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Dalton Thrower",
+    "year": 2012,
+    "pick": 51,
+    "league": "ECHL",
+    "feature": 0.018,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mike McKee",
+    "year": 2012,
+    "pick": 140,
+    "league": "NCAA",
+    "feature": 0.0143,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jack Glover",
+    "year": 2014,
+    "pick": 69,
+    "league": "NCAA",
+    "feature": 0.0313,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Eddie Wittchow",
+    "year": 2011,
+    "pick": 154,
+    "league": "NCAA",
+    "feature": 0.0123,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -325,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 26.1,
-  "cohortExpected": 0.2,
-  "expected": 3.4,
+  "cohortExpected": 1.3,
+  "expected": 4.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -350,8 +352,8 @@
   "gp": 17,
   "season": "2026-2027"
  },
- "rank": 27,
- "score": 3.4,
+ "rank": 26,
+ "score": 4.4,
  "rankStart": 34,
  "rankStartDate": "2026-10-06"
 }

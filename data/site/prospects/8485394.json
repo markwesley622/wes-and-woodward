@@ -231,7 +231,9 @@
   "lines": [
    "SHL"
   ],
-  "feature": 0.477
+  "feature": 0.4133,
+  "feature1": 0.477,
+  "featureSeasons": 2
  },
  "league": {
   "name": "SHL",
@@ -265,23 +267,23 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 54.0,
-  "median": 56.8,
-  "p75": 83.5,
-  "p90": 95.7,
-  "pRegular": 0.82,
-  "pTopLine": 0.34,
-  "pAboveAvg": 0.6,
-  "pElite": 0.24,
+  "expected": 47.1,
+  "median": 52.0,
+  "p75": 75.6,
+  "p90": 94.3,
+  "pRegular": 0.76,
+  "pTopLine": 0.3,
+  "pAboveAvg": 0.52,
+  "pElite": 0.18,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "top-line",
-  "pCeiling": 0.34,
+  "pCeiling": 0.3,
   "featureBand": [
-   0.293,
-   0.628
+   0.246,
+   0.472
   ],
   "examples": [
    {
@@ -289,7 +291,7 @@
     "year": 2010,
     "pick": 51,
     "league": "Elitserien",
-    "feature": 0.441,
+    "feature": 0.3947,
     "peak": 67.2,
     "tier": "above average",
     "nhlGp": 774
@@ -299,70 +301,70 @@
     "year": 2013,
     "pick": 75,
     "league": "KHL",
-    "feature": 0.45,
+    "feature": 0.4093,
     "peak": 94.3,
     "tier": "elite",
     "nhlGp": 676
    },
    {
-    "name": "Tyler Ennis",
-    "year": 2008,
-    "pick": 26,
-    "league": "AHL",
-    "feature": 0.434,
-    "peak": 77.2,
-    "tier": "top-line",
-    "nhlGp": 700
-   },
-   {
-    "name": "Aleksi Heponiemi",
-    "year": 2017,
-    "pick": 40,
-    "league": "Liiga",
-    "feature": 0.398,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 25
-   },
-   {
-    "name": "Johan Larsson",
-    "year": 2010,
-    "pick": 56,
-    "league": "Elitserien",
-    "feature": 0.4,
-    "peak": 22.4,
-    "tier": "replacement level",
-    "nhlGp": 488
+    "name": "Nikolai Prokhorkin",
+    "year": 2012,
+    "pick": 121,
+    "league": "KHL",
+    "feature": 0.4157,
+    "peak": 29.4,
+    "tier": "below average",
+    "nhlGp": 43
    },
    {
     "name": "Carl Grundstr\u00f6m",
     "year": 2016,
     "pick": 57,
     "league": "SHL",
-    "feature": 0.399,
+    "feature": 0.3507,
     "peak": 30.5,
     "tier": "below average",
     "nhlGp": 343
    },
    {
-    "name": "Mikael Granlund",
-    "year": 2010,
-    "pick": 9,
-    "league": "SM-liiga",
-    "feature": 0.489,
-    "peak": 94.0,
-    "tier": "elite",
-    "nhlGp": 962
+    "name": "Aleksi Heponiemi",
+    "year": 2017,
+    "pick": 40,
+    "league": "Liiga",
+    "feature": 0.3577,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 25
    },
    {
     "name": "Jesper Boqvist",
     "year": 2017,
     "pick": 36,
     "league": "SHL",
-    "feature": 0.388,
+    "feature": 0.3403,
     "peak": 42.6,
     "tier": "below average",
     "nhlGp": 387
+   },
+   {
+    "name": "Martin R\u00e9way",
+    "year": 2013,
+    "pick": 116,
+    "league": "Czechia",
+    "feature": 0.4573,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jonathan Dahl\u00e9n",
+    "year": 2016,
+    "pick": 42,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.3447,
+    "peak": 35.6,
+    "tier": "below average",
+    "nhlGp": 61
    }
   ]
  },
@@ -383,8 +385,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 54.0,
-  "expected": 46.4,
+  "cohortExpected": 47.1,
+  "expected": 41.2,
   "tier": "below average"
  },
  "trajectory": {
@@ -408,8 +410,8 @@
   "gp": 19,
   "season": "2026-2027"
  },
- "rank": 2,
- "score": 46.4,
+ "rank": 3,
+ "score": 41.2,
  "rankStart": 5,
  "rankStartDate": "2026-10-06"
 }

@@ -129,7 +129,9 @@
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.023
+  "feature": 0.0263,
+  "feature1": 0.023,
+  "featureSeasons": 2
  },
  "league": {
   "name": "QMJHL",
@@ -163,11 +165,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 1.9,
+  "expected": 1.1,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.06,
+  "pRegular": 0.04,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -176,58 +178,28 @@
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.06,
+  "pCeiling": 0.04,
   "featureBand": [
-   0.007,
+   0.008,
    0.059
   ],
   "examples": [
    {
-    "name": "Kyle Neuber",
-    "year": 2009,
-    "pick": 197,
+    "name": "Derek Mathers",
+    "year": 2011,
+    "pick": 206,
     "league": "OHL",
-    "feature": 0.021,
+    "feature": 0.0263,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Jake Jackson",
-    "year": 2013,
-    "pick": 201,
-    "league": "USHL",
-    "feature": 0.027,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brett Perlini",
-    "year": 2010,
-    "pick": 192,
-    "league": "NCAA",
-    "feature": 0.022,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Gustav Olhaver",
-    "year": 2015,
-    "pick": 191,
-    "league": "WHL",
-    "feature": 0.022,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Nick Pastujov",
-    "year": 2016,
-    "pick": 193,
-    "league": "NCAA",
-    "feature": 0.021,
+    "name": "Maxime Legault",
+    "year": 2009,
+    "pick": 194,
+    "league": "QMJHL",
+    "feature": 0.037,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -237,7 +209,37 @@
     "year": 2012,
     "pick": 200,
     "league": "J20 SuperElit",
-    "feature": 0.017,
+    "feature": 0.024,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Gustav Olhaver",
+    "year": 2015,
+    "pick": 191,
+    "league": "WHL",
+    "feature": 0.0253,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jake Jackson",
+    "year": 2013,
+    "pick": 201,
+    "league": "USHL",
+    "feature": 0.0307,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jean-S\u00e9bastien B\u00e9rub\u00e9",
+    "year": 2008,
+    "pick": 205,
+    "league": "QMJHL",
+    "feature": 0.0447,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -247,17 +249,17 @@
     "year": 2010,
     "pick": 190,
     "league": "WHL",
-    "feature": 0.025,
+    "feature": 0.0227,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Troy Josephs",
-    "year": 2013,
-    "pick": 209,
-    "league": "OJHL",
-    "feature": 0.03,
+    "name": "Jermaine Loewen",
+    "year": 2018,
+    "pick": 199,
+    "league": "WHL",
+    "feature": 0.0347,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -281,8 +283,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 1.9,
-  "expected": 4.7,
+  "cohortExpected": 1.1,
+  "expected": 4.3,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -306,8 +308,8 @@
   "gp": 55,
   "season": "2025-2026"
  },
- "rank": 24,
- "score": 4.7,
+ "rank": 27,
+ "score": 4.3,
  "rankStart": 26,
  "rankStartDate": "2026-10-06"
 }

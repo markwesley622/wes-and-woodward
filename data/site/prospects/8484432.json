@@ -275,7 +275,9 @@
   "lines": [
    "DEL"
   ],
-  "feature": 0.0
+  "feature": 0.0163,
+  "feature1": 0.0,
+  "featureSeasons": 2
  },
  "league": {
   "name": "DEL",
@@ -307,11 +309,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.3,
+  "expected": 0.6,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.02,
+  "pRegular": 0.04,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -320,88 +322,88 @@
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.02,
+  "pCeiling": 0.04,
   "featureBand": [
    0.0,
-   0.049
+   0.097
   ],
   "examples": [
-   {
-    "name": "Reid Duke",
-    "year": 2014,
-    "pick": 169,
-    "league": "AHL",
-    "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ashton Bernard",
-    "year": 2009,
-    "pick": 174,
-    "league": "LNAH",
-    "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Randy McNaught",
-    "year": 2010,
-    "pick": 190,
-    "league": "CIS",
-    "feature": 0.0,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Mitchell Mattson",
-    "year": 2016,
-    "pick": 126,
-    "league": "NCAA",
-    "feature": 0.009,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Bokondji Imama",
-    "year": 2015,
-    "pick": 180,
-    "league": "AHL",
-    "feature": 0.01,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 36
-   },
-   {
-    "name": "Liam Dunda",
-    "year": 2015,
-    "pick": 176,
-    "league": "USports",
-    "feature": 0.011,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Tyler Randell",
     "year": 2009,
     "pick": 176,
     "league": "AHL",
-    "feature": 0.013,
+    "feature": 0.0243,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 27
    },
    {
-    "name": "Derek Rodwell",
+    "name": "Pavel Koltygin",
+    "year": 2017,
+    "pick": 176,
+    "league": "VHL",
+    "feature": 0.0273,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Derek Mathers",
+    "year": 2011,
+    "pick": 206,
+    "league": "AHL",
+    "feature": 0.0223,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Kyle Neuber",
     "year": 2009,
-    "pick": 144,
-    "league": "NCAA",
-    "feature": 0.02,
+    "pick": 197,
+    "league": "AHL",
+    "feature": 0.0253,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Ryley Grantham",
+    "year": 2008,
+    "pick": 168,
+    "league": "AHL",
+    "feature": 0.0357,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Connor Crisp",
+    "year": 2013,
+    "pick": 71,
+    "league": "AHL",
+    "feature": 0.0167,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Darren Kramer",
+    "year": 2011,
+    "pick": 156,
+    "league": "AHL",
+    "feature": 0.0387,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Curtis Hall",
+    "year": 2018,
+    "pick": 119,
+    "league": "AHL",
+    "feature": 0.0347,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -425,8 +427,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 0.3,
-  "expected": 1.2,
+  "cohortExpected": 0.6,
+  "expected": 1.5,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -450,8 +452,8 @@
   "gp": 10,
   "season": "2026-2027"
  },
- "rank": 31,
- "score": 1.2,
+ "rank": 34,
+ "score": 1.5,
  "rankStart": 31,
  "rankStartDate": "2026-10-06"
 }

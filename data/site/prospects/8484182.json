@@ -173,7 +173,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.039
+  "feature": 0.06,
+  "feature1": 0.039,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -207,101 +209,101 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.4,
+  "expected": 5.9,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 0.0,
-  "pRegular": 0.02,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
+  "p90": 19.0,
+  "pRegular": 0.1,
+  "pTopLine": 0.04,
+  "pAboveAvg": 0.08,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.02,
+  "pCeiling": 0.1,
   "featureBand": [
-   0.026,
-   0.052
+   0.045,
+   0.079
   ],
   "examples": [
    {
-    "name": "Drew Olson",
-    "year": 2008,
-    "pick": 118,
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
     "league": "NCAA",
-    "feature": 0.038,
+    "feature": 0.0603,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Petter Granberg",
-    "year": 2010,
-    "pick": 116,
-    "league": "AHL",
-    "feature": 0.037,
+    "name": "Patrick Wey",
+    "year": 2009,
+    "pick": 115,
+    "league": "NCAA",
+    "feature": 0.0593,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 45
+    "nhlGp": 9
    },
    {
-    "name": "Tony DeHart",
-    "year": 2010,
-    "pick": 125,
-    "league": "ECHL",
-    "feature": 0.038,
+    "name": "Sean Lorenz",
+    "year": 2008,
+    "pick": 115,
+    "league": "NCAA",
+    "feature": 0.0633,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Roope Laavainen",
+    "name": "Eric Knodel",
+    "year": 2009,
+    "pick": 128,
+    "league": "NCAA",
+    "feature": 0.063,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Carter Berger",
+    "year": 2019,
+    "pick": 106,
+    "league": "NCAA",
+    "feature": 0.057,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Tyler Inamoto",
     "year": 2017,
-    "pick": 119,
-    "league": "Liiga",
-    "feature": 0.042,
+    "pick": 133,
+    "league": "NCAA",
+    "feature": 0.0577,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Colin Suellentrop",
-    "year": 2011,
-    "pick": 116,
-    "league": "CIS",
-    "feature": 0.034,
+    "name": "Ryan Hegarty",
+    "year": 2008,
+    "pick": 113,
+    "league": "NCAA",
+    "feature": 0.0553,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Clark Seymour",
-    "year": 2012,
-    "pick": 143,
-    "league": "ECHL",
-    "feature": 0.039,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ryan Rehill",
+    "name": "Nikolas Koberstein",
     "year": 2014,
-    "pick": 131,
-    "league": "USports",
-    "feature": 0.036,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jan Kostalek",
-    "year": 2013,
-    "pick": 114,
-    "league": "AHL",
-    "feature": 0.045,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.056,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -325,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 0.4,
-  "expected": 1.9,
+  "cohortExpected": 5.9,
+  "expected": 6.7,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -350,8 +352,8 @@
   "gp": 15,
   "season": "2026-2027"
  },
- "rank": 30,
- "score": 1.9,
+ "rank": 22,
+ "score": 6.7,
  "rankStart": 13,
  "rankStartDate": "2026-10-06"
 }

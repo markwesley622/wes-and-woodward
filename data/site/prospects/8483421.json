@@ -195,7 +195,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.129
+  "feature": 0.1137,
+  "feature1": 0.129,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -219,11 +221,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 1.4,
+  "expected": 2.2,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.04,
+  "pRegular": 0.08,
   "pTopLine": 0.0,
   "pAboveAvg": 0.02,
   "pElite": 0.0,
@@ -232,28 +234,18 @@
   "age": 22,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.04,
+  "pCeiling": 0.08,
   "featureBand": [
-   0.113,
+   0.084,
    0.146
   ],
   "examples": [
    {
-    "name": "Spencer Watson",
-    "year": 2014,
-    "pick": 209,
-    "league": "ECHL",
-    "feature": 0.13,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jeremiah Addison",
+    "name": "Nikita Pavlychev",
     "year": 2015,
-    "pick": 207,
-    "league": "USports",
-    "feature": 0.13,
+    "pick": 197,
+    "league": "NCAA",
+    "feature": 0.1153,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -263,57 +255,67 @@
     "year": 2013,
     "pick": 201,
     "league": "NCAA",
-    "feature": 0.129,
+    "feature": 0.1113,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Jordan Samuels-Thomas",
-    "year": 2009,
-    "pick": 203,
-    "league": "NCAA",
-    "feature": 0.131,
+    "name": "Nikolaj Krag Christensen",
+    "year": 2016,
+    "pick": 209,
+    "league": "Denmark",
+    "feature": 0.1177,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Eric Florchuk",
+    "name": "Liam Gorman",
     "year": 2018,
-    "pick": 217,
-    "league": "USports",
-    "feature": 0.125,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "J\u00e9r\u00e9my Michel",
-    "year": 2019,
-    "pick": 217,
-    "league": "USports",
-    "feature": 0.134,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Colin Blackwell",
-    "year": 2011,
-    "pick": 194,
+    "pick": 177,
     "league": "NCAA",
-    "feature": 0.132,
-    "peak": 55.5,
-    "tier": "above average",
-    "nhlGp": 369
+    "feature": 0.1113,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
-    "name": "Blake Murray",
+    "name": "Troy Josephs",
+    "year": 2013,
+    "pick": 209,
+    "league": "NCAA",
+    "feature": 0.1237,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jack Malone",
     "year": 2019,
-    "pick": 183,
-    "league": "ECHL",
-    "feature": 0.128,
+    "pick": 180,
+    "league": "NCAA",
+    "feature": 0.109,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nicholas Tremblay",
+    "year": 2008,
+    "pick": 173,
+    "league": "NCAA",
+    "feature": 0.117,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Wade Murphy",
+    "year": 2013,
+    "pick": 185,
+    "league": "NCAA",
+    "feature": 0.106,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -337,8 +339,8 @@
   "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 1.4,
-  "expected": 2.2,
+  "cohortExpected": 2.2,
+  "expected": 2.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -362,8 +364,8 @@
   "gp": 12,
   "season": "2026-2027"
  },
- "rank": 29,
- "score": 2.2,
+ "rank": 28,
+ "score": 2.9,
  "rankStart": 32,
  "rankStartDate": "2026-10-06"
 }

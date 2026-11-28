@@ -107,7 +107,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.036
+  "feature": 0.0577,
+  "feature1": 0.036,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -141,101 +143,101 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 3.1,
+  "expected": 5.5,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 3.7,
-  "pRegular": 0.1,
+  "p90": 31.0,
+  "pRegular": 0.14,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.02,
+  "pAboveAvg": 0.04,
   "pElite": 0.0,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.1,
+  "pCeiling": 0.14,
   "featureBand": [
-   0.017,
-   0.064
+   0.034,
+   0.081
   ],
   "examples": [
    {
-    "name": "Julien Cayer",
-    "year": 2008,
-    "pick": 151,
-    "league": "USHS-Prep",
-    "feature": 0.037,
+    "name": "Josh Nodler",
+    "year": 2019,
+    "pick": 150,
+    "league": "NCAA",
+    "feature": 0.0657,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Garret Ross",
-    "year": 2012,
-    "pick": 139,
-    "league": "OHL",
-    "feature": 0.041,
+    "name": "Nolan Stevens",
+    "year": 2016,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.0543,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Kale Howarth",
-    "year": 2017,
-    "pick": 148,
-    "league": "BCHL",
-    "feature": 0.041,
+    "name": "Graham McPhee",
+    "year": 2016,
+    "pick": 149,
+    "league": "NCAA",
+    "feature": 0.0473,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Nick Campoli",
-    "year": 2017,
-    "pick": 158,
-    "league": "OJHL",
-    "feature": 0.036,
+    "name": "Justin Florek",
+    "year": 2010,
+    "pick": 135,
+    "league": "NCAA",
+    "feature": 0.0673,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 4
    },
    {
-    "name": "Ben Storm",
-    "year": 2013,
-    "pick": 153,
-    "league": "USHL",
-    "feature": 0.033,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Tyler Vesel",
-    "year": 2014,
-    "pick": 153,
-    "league": "USHS-Prep",
-    "feature": 0.039,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Derek Rodwell",
-    "year": 2009,
-    "pick": 144,
-    "league": "AJHL",
-    "feature": 0.044,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Evan Campbell",
-    "year": 2013,
+    "name": "Seth Ambroz",
+    "year": 2011,
     "pick": 128,
-    "league": "BCHL",
-    "feature": 0.035,
+    "league": "NCAA",
+    "feature": 0.0643,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Hunter Fejes",
+    "year": 2012,
+    "pick": 178,
+    "league": "NCAA",
+    "feature": 0.0573,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Gregg Sutch",
+    "year": 2010,
+    "pick": 143,
+    "league": "OHL",
+    "feature": 0.0597,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Gavin Hain",
+    "year": 2018,
+    "pick": 174,
+    "league": "NCAA",
+    "feature": 0.0623,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -259,8 +261,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 3.1,
-  "expected": 5.3,
+  "cohortExpected": 5.5,
+  "expected": 6.5,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -285,7 +287,7 @@
   "season": "2026-2027"
  },
  "rank": 23,
- "score": 5.3,
+ "score": 6.5,
  "rankStart": 17,
  "rankStartDate": "2026-10-06"
 }

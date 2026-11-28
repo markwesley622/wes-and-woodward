@@ -151,7 +151,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.019
+  "feature": 0.0163,
+  "feature1": 0.019,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -185,31 +187,51 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.2,
+  "expected": 1.7,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.02,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
+  "pRegular": 0.04,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.02,
   "pElite": 0.0,
   "poolN": 756,
   "group": "D",
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.02,
+  "pCeiling": 0.04,
   "featureBand": [
-   0.009,
-   0.033
+   0.012,
+   0.043
   ],
   "examples": [
    {
-    "name": "Tanner Faith",
-    "year": 2014,
-    "pick": 139,
-    "league": "USports",
-    "feature": 0.021,
+    "name": "Steven Ruggiero",
+    "year": 2015,
+    "pick": 178,
+    "league": "NCAA",
+    "feature": 0.016,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mark Adams",
+    "year": 2009,
+    "pick": 134,
+    "league": "NCAA",
+    "feature": 0.0127,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Michael Karow",
+    "year": 2017,
+    "pick": 126,
+    "league": "NCAA",
+    "feature": 0.0187,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -225,61 +247,41 @@
     "nhlGp": 0
    },
    {
-    "name": "Alex Lepkowski",
-    "year": 2011,
-    "pick": 137,
-    "league": "OHL",
-    "feature": 0.017,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Noah Carroll",
-    "year": 2016,
-    "pick": 164,
-    "league": "USports",
-    "feature": 0.02,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Samuel Noreau",
-    "year": 2011,
-    "pick": 136,
-    "league": "ECHL",
-    "feature": 0.022,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Steven Johnson",
-    "year": 2014,
-    "pick": 120,
+    "name": "Drew Olson",
+    "year": 2008,
+    "pick": 118,
     "league": "NCAA",
-    "feature": 0.018,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ryan Segalla",
-    "year": 2013,
-    "pick": 119,
-    "league": "NCAA",
-    "feature": 0.018,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Dillon Donnelly",
-    "year": 2011,
-    "pick": 183,
-    "league": "QMJHL",
     "feature": 0.019,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nate Clurman",
+    "year": 2016,
+    "pick": 161,
+    "league": "NCAA",
+    "feature": 0.021,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Vincent Desharnais",
+    "year": 2016,
+    "pick": 183,
+    "league": "NCAA",
+    "feature": 0.0187,
+    "peak": 8.7,
+    "tier": "replacement level",
+    "nhlGp": 220
+   },
+   {
+    "name": "Kevin Lind",
+    "year": 2010,
+    "pick": 177,
+    "league": "NCAA",
+    "feature": 0.021,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -303,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 0.2,
-  "expected": 1.1,
+  "cohortExpected": 1.7,
+  "expected": 2.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +330,8 @@
   "gp": 10,
   "season": "2026-2027"
  },
- "rank": 33,
- "score": 1.1,
+ "rank": 32,
+ "score": 2.4,
  "rankStart": 25,
  "rankStartDate": "2026-10-06"
 }

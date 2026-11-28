@@ -107,7 +107,9 @@
   "lines": [
    "OHL"
   ],
-  "feature": 0.175
+  "feature": 0.152,
+  "feature1": 0.175,
+  "featureSeasons": 2
  },
  "league": {
   "name": "OHL",
@@ -141,31 +143,81 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 21.1,
+  "expected": 16.8,
   "median": 0.0,
-  "p75": 39.1,
-  "p90": 74.8,
-  "pRegular": 0.38,
-  "pTopLine": 0.12,
-  "pAboveAvg": 0.22,
-  "pElite": 0.06,
+  "p75": 37.0,
+  "p90": 62.4,
+  "pRegular": 0.32,
+  "pTopLine": 0.08,
+  "pAboveAvg": 0.18,
+  "pElite": 0.02,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "below average",
-  "pCeiling": 0.34,
+  "pCeiling": 0.3,
   "featureBand": [
-   0.151,
-   0.199
+   0.132,
+   0.172
   ],
   "examples": [
+   {
+    "name": "Noah Gregor",
+    "year": 2016,
+    "pick": 111,
+    "league": "WHL",
+    "feature": 0.1557,
+    "peak": 36.1,
+    "tier": "below average",
+    "nhlGp": 330
+   },
    {
     "name": "Michal Tepl\u00fd",
     "year": 2019,
     "pick": 105,
     "league": "WHL",
-    "feature": 0.176,
+    "feature": 0.148,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Tom K\u00fchnhackl",
+    "year": 2010,
+    "pick": 110,
+    "league": "OHL",
+    "feature": 0.146,
+    "peak": 38.9,
+    "tier": "below average",
+    "nhlGp": 232
+   },
+   {
+    "name": "Allan McShane",
+    "year": 2018,
+    "pick": 97,
+    "league": "OHL",
+    "feature": 0.1537,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matthew Strome",
+    "year": 2017,
+    "pick": 106,
+    "league": "OHL",
+    "feature": 0.1443,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Colin Long",
+    "year": 2008,
+    "pick": 99,
+    "league": "WHL",
+    "feature": 0.1497,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -175,70 +227,20 @@
     "year": 2011,
     "pick": 109,
     "league": "MHL",
-    "feature": 0.179,
+    "feature": 0.1607,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Marek Tvrdon",
-    "year": 2011,
-    "pick": 115,
-    "league": "WHL",
-    "feature": 0.174,
+    "name": "Zach Stepan",
+    "year": 2012,
+    "pick": 112,
+    "league": "USHL",
+    "feature": 0.1447,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Maxim Sushko",
-    "year": 2017,
-    "pick": 107,
-    "league": "OHL",
-    "feature": 0.164,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 2
-   },
-   {
-    "name": "Anthony Richard",
-    "year": 2015,
-    "pick": 100,
-    "league": "QMJHL",
-    "feature": 0.169,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 40
-   },
-   {
-    "name": "Noah Gregor",
-    "year": 2016,
-    "pick": 111,
-    "league": "WHL",
-    "feature": 0.165,
-    "peak": 36.1,
-    "tier": "below average",
-    "nhlGp": 330
-   },
-   {
-    "name": "Lucas Wallmark",
-    "year": 2014,
-    "pick": 97,
-    "league": "SHL",
-    "feature": 0.18,
-    "peak": 39.1,
-    "tier": "below average",
-    "nhlGp": 187
-   },
-   {
-    "name": "Chase De Leo",
-    "year": 2014,
-    "pick": 99,
-    "league": "WHL",
-    "feature": 0.168,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 7
    }
   ]
  },
@@ -259,8 +261,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 21.1,
-  "expected": 17.2,
+  "cohortExpected": 16.8,
+  "expected": 15.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -285,7 +287,7 @@
   "season": "2026-2027"
  },
  "rank": 12,
- "score": 17.2,
+ "score": 15.1,
  "rankStart": 18,
  "rankStartDate": "2026-10-06"
 }

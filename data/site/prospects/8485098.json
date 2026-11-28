@@ -151,7 +151,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.026
+  "feature": 0.022,
+  "feature1": 0.026,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -185,91 +187,31 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.2,
+  "expected": 2.2,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.02,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
-  "pElite": 0.0,
+  "pRegular": 0.06,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.02,
+  "pElite": 0.02,
   "poolN": 1236,
   "group": "F",
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.02,
+  "pCeiling": 0.06,
   "featureBand": [
-   0.012,
-   0.054
+   0.018,
+   0.071
   ],
   "examples": [
-   {
-    "name": "Kyle Neuber",
-    "year": 2009,
-    "pick": 197,
-    "league": "OHL",
-    "feature": 0.024,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Derek Mathers",
-    "year": 2011,
-    "pick": 206,
-    "league": "AHL",
-    "feature": 0.023,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Brad Navin",
     "year": 2011,
     "pick": 197,
     "league": "NCAA",
-    "feature": 0.023,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Maxwell Tardy",
-    "year": 2009,
-    "pick": 202,
-    "league": "NCAA",
-    "feature": 0.033,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Lukas Sutter",
-    "year": 2014,
-    "pick": 200,
-    "league": "ECHL",
-    "feature": 0.033,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Riley Boychuk",
-    "year": 2010,
-    "pick": 208,
-    "league": "AHL",
-    "feature": 0.033,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jake Jackson",
-    "year": 2013,
-    "pick": 201,
-    "league": "NCAA",
-    "feature": 0.018,
+    "feature": 0.026,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -279,7 +221,67 @@
     "year": 2014,
     "pick": 191,
     "league": "NCAA",
-    "feature": 0.033,
+    "feature": 0.0263,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Wade Murphy",
+    "year": 2013,
+    "pick": 185,
+    "league": "NCAA",
+    "feature": 0.0183,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Maxwell Tardy",
+    "year": 2009,
+    "pick": 202,
+    "league": "NCAA",
+    "feature": 0.0293,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Ben Storm",
+    "year": 2013,
+    "pick": 153,
+    "league": "NCAA",
+    "feature": 0.0213,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matthew Beattie",
+    "year": 2012,
+    "pick": 207,
+    "league": "NCAA",
+    "feature": 0.0353,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Luke Loheit",
+    "year": 2018,
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.035,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Patrick Johnson",
+    "year": 2008,
+    "pick": 206,
+    "league": "NCAA",
+    "feature": 0.0377,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -303,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 0.2,
-  "expected": 1.1,
+  "cohortExpected": 2.2,
+  "expected": 2.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +330,8 @@
   "gp": 15,
   "season": "2026-2027"
  },
- "rank": 32,
- "score": 1.1,
+ "rank": 29,
+ "score": 2.9,
  "rankStart": 30,
  "rankStartDate": "2026-10-06"
 }

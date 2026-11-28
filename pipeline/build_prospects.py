@@ -19,10 +19,12 @@ Decided with Mark 2026-10-06. Four layers, every one computed WITHIN POSITION (F
   4. Trajectory         change in the production feature between the anchor season and the one before it.
 
   Draft pedigree (same cohort, by pick band) enters with DIMINISHING RETURNS (Mark, 10/6): it is
-  strongest in the draft year and neutral by draft+2. w = 0.5 in the draft year (and for a pre-draft
-  anchor season), 0.25 at draft+1, 0 from draft+2. The headline expected peak blends the pick-band
-  prior and the cohort mean by w, and the comparable search weights draft slot by 2w (so at draft+2
-  comparables are chosen on production alone).
+  strongest in the draft year. w = 0.5 in the draft year (and for a pre-draft anchor season), 0.25 at
+  draft+1, 0.125 from draft+2 on for skaters (11/28). The headline expected peak blends the pick-band
+  prior and the cohort mean by w, and the comparable search weights draft slot by 2w.
+
+  Skater comparables (Mark, 11/28) are matched on TWO seasons of NHLe, this season counted double, and
+  on league strength at weight LEAGUE_MATCH, so a college 20-year-old meets college 20-year-olds first.
 
   NHL usage (Mark, 10/15): a skater with NHL games this season is also matched to rookie NHL seasons of
   the cohort classes at his position and age, chiefly on ice time per game (how the coach uses him says
@@ -49,6 +51,7 @@ YR = int(SEASON[:4])                            # 2026
 CUR = f"{YR}-{YR + 1}"; PREV = f"{YR - 1}-{YR}"; PREV2 = f"{YR - 2}-{YR - 1}"
 COHORT_YEARS = range(2008, 2020)
 K_NEIGHBOURS = 50
+LEAGUE_MATCH = 0.5          # weight of league strength in the comparable distance (see ceiling)
 SKATER_PEDIGREE_FLOOR = 0.125       # draft-slot weight a skater keeps from draft+2 on (see pedigree_weight)
 USAGE_HALF = 20            # NHL usage weight = gp / (gp + USAGE_HALF): half at 20 games, 0.8 over a full season
 USAGE_MIN_GP = 3           # fewer NHL games this season than this and the usage read stays off
@@ -331,16 +334,17 @@ def load_cohort(pools, tabs):
             if not line or line["lineGp"] < 10 or line["league"] == "NHL": continue
             rows.append({"pid": pid, "name": pl["name"], "group": g, "age": int(age_at(s, pl["dateOfBirth"])), "season": s, "league": line["league"], "coef": line["coef"],
                          "feature": line["feature"], "gp": line["lineGp"], "pick": p["overall"], "year": p["year"], "peak": out["peak"], "nhlGp": out["nhlGp"], "regular": out["peak"] is not None})
-    # goalies: one season of save percentage is noise; the feature is the two-season average when the
-    # season before is on file (same treatment as the current prospects in main())
+    # two-season feature, same treatment as the current prospects in main(). Goalies: one season of save
+    # percentage is noise, so the plain average of this season and the one before. Skaters (Mark, 11/28):
+    # this season counted double, (2 x this + last) / 3. A player with no usable season before (3% of
+    # skater rows) keeps the single season; research/hage/backtest3.py found no gain from filling the gap.
     by = {}
-    for r in rows:
-        if r["group"] == "G": by.setdefault(r["pid"], {})[r["season"]] = r
+    for r in rows: by.setdefault(r["pid"], {})[r["season"]] = r
     for seasons in by.values():
         for s, r in seasons.items():
             prev = seasons.get(f"{int(s[:4]) - 1}-{int(s[:4])}")
             r["feature1"] = r["feature"]
-            if prev: r["feature"] = round((r["feature1"] + prev.get("feature1", prev["feature"])) / 2, 4)
+            if prev: r["feature"] = two_season(r["group"], r["feature1"], prev.get("feature1", prev["feature"]))
     return rows
 
 
@@ -404,6 +408,11 @@ def nhl_usage(usage, group, age, gp, toi, ppg):
     return s
 
 
+def two_season(group, this, last):
+    """Production feature over two seasons: goalies the plain average, skaters this season counted double."""
+    return round((this + last) / 2, 4) if group == "G" else round((2 * this + last) / 3, 4)
+
+
 def summarise(nbrs):
     peaks = [n["peak"] if n["peak"] is not None else 0.0 for n in nbrs]
     if not peaks: return None
@@ -416,9 +425,13 @@ def summarise(nbrs):
 
 def ceiling(cohort, group, age, feature, coef, pick, pick_w):
     """Nearest K cohort rows at the same position and age. Distance = |Δfeature| in cohort SDs, plus
-    pick_w x |Δ log pick| in SDs (pick_w = 2 x pedigree weight, so 1.0 in the draft year and 0 from
-    draft+2), plus for goalies 0.5 x |Δ log league coefficient| so comparables come from leagues of
-    similar strength (save percentage above league average means more in a stronger league)."""
+    pick_w x |Δ log pick| in SDs (pick_w = 2 x pedigree weight), plus LEAGUE_MATCH x |Δ log league
+    coefficient| in SDs so comparables come from leagues of similar strength first. Goalies always had the
+    league term (save percentage above league average means more in a stronger league); skaters got it on
+    11/28 (Mark: Michael Hage's 50 comparables were 40 AHL 20-year-olds and one college player).
+    research/hage/backtest2.py, leave-one-out over 9,584 skater seasons: r 0.538 -> 0.549 with the league
+    term, 0.551 with the two-season feature as well. Keep it at 0.5: at 1.0 a scoring outlier is matched to
+    same-league players scoring half what he does (whatif.py)."""
     pool = [r for r in cohort if r["group"] == group and r["age"] == age]
     if len(pool) < 20: return None
     sd_f = statistics.pstdev([r["feature"] for r in pool]) or 1.0
@@ -426,7 +439,7 @@ def ceiling(cohort, group, age, feature, coef, pick, pick_w):
     lc = [math.log(r["coef"]) for r in pool]; sd_c = statistics.pstdev(lc) or 1.0
     lpick = math.log(pick) if pick else statistics.median(lp)
     for r in pool:
-        r["_d"] = abs(r["feature"] - feature) / sd_f + pick_w * abs(math.log(r["pick"]) - lpick) / sd_p + (0.5 * abs(math.log(r["coef"]) - math.log(coef)) / sd_c if group == "G" else 0.0)
+        r["_d"] = abs(r["feature"] - feature) / sd_f + pick_w * abs(math.log(r["pick"]) - lpick) / sd_p + LEAGUE_MATCH * abs(math.log(r["coef"]) - math.log(coef)) / sd_c
     pool.sort(key=lambda r: r["_d"])
     nbrs = pool[:K_NEIGHBOURS]
     s = summarise(nbrs)
@@ -589,10 +602,11 @@ def main():
         anchor_season = CUR if anchor is cur else PREV
         n_since = (int(anchor_season[:4]) - dr["year"]) if (dr and anchor) else None
         w = pedigree_weight(n_since, g) if dr else 0.0
-        if anchor and g == "G":   # two-season save-percentage feature, matching the cohort treatment
+        if anchor:   # two-season feature, matching the cohort treatment (goalies average, skaters this season double)
             before = prev2 if anchor is prev else prev
+            if before and g != "G" and (before["lineGp"] < 10 or before["league"] == "NHL"): before = None   # the cohort has no such rows either
             anchor["feature1"] = anchor["feature"]
-            if before: anchor["feature"] = round((anchor["feature"] + before["feature"]) / 2, 4); anchor["featureSeasons"] = 2
+            if before: anchor["feature"] = two_season(g, anchor["feature"], before.get("feature1", before["feature"])); anchor["featureSeasons"] = 2
             else: anchor["featureSeasons"] = 1
         perf_prev = performance(tabs, p["id"], prev["leagueSlug"], PREV, g, 10) if prev else None
         perf_cur = performance(tabs, p["id"], cur["leagueSlug"], CUR, g, 3, own=league_reg(rec, CUR, cur["leagueSlug"])) if cur else None
@@ -603,7 +617,8 @@ def main():
         traj = None
         t_to, t_from, s_to, s_from = (cur, prev, CUR, PREV) if anchor is cur else (prev, prev2, PREV, PREV2)
         if t_to and t_from:
-            traj = {"from": {"season": s_from, "league": t_from["league"], "feature": t_from["feature"], "gp": t_from["lineGp"]}, "to": {"season": s_to, "league": t_to["league"], "feature": t_to["feature"], "gp": t_to["lineGp"]}, "delta": round(t_to["feature"] - t_from["feature"], 4)}
+            one = (lambda l: l.get("feature1", l["feature"])) if g != "G" else (lambda l: l["feature"])   # skaters: season against season, not the two-season blend
+            traj = {"from": {"season": s_from, "league": t_from["league"], "feature": one(t_from), "gp": t_from["lineGp"]}, "to": {"season": s_to, "league": t_to["league"], "feature": one(t_to), "gp": t_to["lineGp"]}, "delta": round(one(t_to) - one(t_from), 4)}
         nhl_sample = None
         if land:
             rows = [t for t in land.get("seasonTotals", []) if t.get("leagueAbbrev") == "NHL" and t.get("gameTypeId") == 2]
@@ -648,9 +663,9 @@ def main():
     out = {"season": SEASON, "seasonGames": SEASON_GAMES, "built": dt.date.today().isoformat(), "cohort": {"years": [COHORT_YEARS.start, COHORT_YEARS.stop - 1], "rows": len(cohort), "players": len({r['pid'] for r in cohort}), "k": K_NEIGHBOURS},
            "nhle": {"source": NHLE["source"], "retrieved": NHLE["retrieved"]}, "prospects": prospects, "excluded": excluded,
            "method": {"prospect": "Rookie-eligible and inside draft+4 (draft year = year one). Undrafted: under 23 on Sept 15. NHL-roster players who qualify are ranked; their page keeps the NHL template while they are up.",
-                      "league": "Network NHLe points coefficient per league, hockeystats.com (Patrick Bacon). Skaters: applied to points per game. Goalies: used to keep comparables in leagues of similar strength.",
+                      "league": "Network NHLe points coefficient per league, hockeystats.com (Patrick Bacon). Skaters: applied to points per game. Both: used to keep comparables in leagues of similar strength.",
                       "performance": "Skaters: points per game percentile among skaters of the same position born the same year, same league and season. Goalies: save percentage percentile among goalies born the same year, same league and season. (EliteProspects tables.) Full season needs 10+ GP; the current season 3+.",
-                      "ceiling": f"Nearest {K_NEIGHBOURS} drafted players (2008-2019 classes) at the same position and age. Skaters matched on NHLe points per game; goalies on save percentage above the league-season average and league strength. Draft slot enters with weight 2w (w below). Outcome = each one's peak NHL season as a percentile within position (skaters: points per game over seasons with at least half the games; goalies: save percentage over seasons with at least a quarter); busts count as 0. Cohort expected = mean, ceiling = 75th percentile. Tiers: elite 88+, top-line 73+, above average 50+, below average 27+.",
+                      "ceiling": f"Nearest {K_NEIGHBOURS} drafted players (2008-2019 classes) at the same position and age. Skaters matched on NHLe points per game over two seasons (this season counted double; one season when the season before is missing) and on league strength, so comparables come from similar leagues first; goalies on two-season save percentage above the league-season average and league strength. Draft slot enters with weight 2w (w below). Outcome = each one's peak NHL season as a percentile within position (skaters: points per game over seasons with at least half the games; goalies: save percentage over seasons with at least a quarter); busts count as 0. Cohort expected = mean, ceiling = 75th percentile. Tiers: elite 88+, top-line 73+, above average 50+, below average 27+.",
                       "pedigree": "Diminishing returns: w = 0.5 in the draft year (or a pre-draft anchor season), 0.25 at draft+1, then 0.125 from draft+2 on for skaters (goalies: linear to 0 at draft+4). Expected peak = w x pick-band prior + (1 - w) x cohort mean.",
                       "trajectory": "Change in the production feature between the season the ranking rests on and the one before it: this season against last once a current-season line reaches 10 games, otherwise the two most recent full seasons (skaters NHLe points per game; goalies save percentage above league average).",
                       "nhlUsage": f"Skaters with {USAGE_MIN_GP}+ NHL games this season: the nearest {K_NEIGHBOURS} rookie NHL seasons (5+ games, 2008-2019 draft classes, seasons through {USAGE_LAST_SEASON}) at the same position within a year of his age, matched on ice time per game and, at half weight, points per game shrunk toward the pool mean by {USAGE_SHRINK} games. Their mean peak enters the expected peak at weight gp / (gp + {USAGE_HALF}). NHL API season totals. A season played mostly in the NHL is not used as the production anchor.",

@@ -151,7 +151,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.078
+  "feature": 0.077,
+  "feature1": 0.078,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -185,91 +187,41 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 3.3,
+  "expected": 9.5,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 0.5,
-  "pRegular": 0.1,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.04,
+  "p90": 54.1,
+  "pRegular": 0.2,
+  "pTopLine": 0.04,
+  "pAboveAvg": 0.14,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.1,
+  "pCeiling": 0.2,
   "featureBand": [
-   0.065,
-   0.092
+   0.054,
+   0.102
   ],
   "examples": [
    {
-    "name": "David Quenneville",
-    "year": 2016,
-    "pick": 200,
-    "league": "AHL",
-    "feature": 0.077,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Justin Hach\u00e9",
-    "year": 2012,
-    "pick": 208,
-    "league": "AHL",
-    "feature": 0.081,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Nolan De Jong",
+    "name": "John Gilmour",
     "year": 2013,
-    "pick": 197,
+    "pick": 198,
     "league": "NCAA",
-    "feature": 0.08,
+    "feature": 0.0773,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 37
    },
    {
-    "name": "Jonatan Nielsen",
-    "year": 2012,
-    "pick": 194,
-    "league": "HockeyEttan",
-    "feature": 0.081,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "David Bernhardt",
-    "year": 2016,
-    "pick": 199,
-    "league": "Liiga",
-    "feature": 0.074,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Emil Johansson",
-    "year": 2014,
-    "pick": 206,
-    "league": "AHL",
-    "feature": 0.073,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Radim Salda",
-    "year": 2018,
-    "pick": 206,
-    "league": "Czechia",
-    "feature": 0.083,
+    "name": "Jack Sadek",
+    "year": 2015,
+    "pick": 204,
+    "league": "NCAA",
+    "feature": 0.0733,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -279,7 +231,57 @@
     "year": 2017,
     "pick": 214,
     "league": "NCAA",
-    "feature": 0.084,
+    "feature": 0.082,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mike Bergin",
+    "year": 2008,
+    "pick": 209,
+    "league": "NCAA",
+    "feature": 0.071,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nolan De Jong",
+    "year": 2013,
+    "pick": 197,
+    "league": "NCAA",
+    "feature": 0.072,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nick Pryor",
+    "year": 2008,
+    "pick": 208,
+    "league": "NCAA",
+    "feature": 0.07,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jake Bischoff",
+    "year": 2012,
+    "pick": 185,
+    "league": "NCAA",
+    "feature": 0.0823,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 4
+   },
+   {
+    "name": "Dean Stewart",
+    "year": 2016,
+    "pick": 188,
+    "league": "NCAA",
+    "feature": 0.083,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -303,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 3.3,
-  "expected": 3.8,
+  "cohortExpected": 9.5,
+  "expected": 9.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +330,8 @@
   "gp": 15,
   "season": "2026-2027"
  },
- "rank": 26,
- "score": 3.8,
+ "rank": 16,
+ "score": 9.2,
  "rankStart": 28,
  "rankStartDate": "2026-10-06"
 }

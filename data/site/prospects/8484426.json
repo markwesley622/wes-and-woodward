@@ -173,7 +173,9 @@
   "lines": [
    "NCAA"
   ],
-  "feature": 0.049
+  "feature": 0.0483,
+  "feature1": 0.049,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -207,61 +209,41 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 2.6,
+  "expected": 2.2,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.08,
+  "pRegular": 0.06,
   "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
+  "pAboveAvg": 0.02,
   "pElite": 0.0,
   "poolN": 625,
   "group": "D",
   "age": 22,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.08,
+  "pCeiling": 0.06,
   "featureBand": [
-   0.039,
-   0.061
+   0.028,
+   0.072
   ],
   "examples": [
-   {
-    "name": "Connor Hobbs",
-    "year": 2015,
-    "pick": 143,
-    "league": "AHL",
-    "feature": 0.049,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Fyodor Gordeyev",
-    "year": 2017,
-    "pick": 141,
-    "league": "ECHL",
-    "feature": 0.047,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Niko Mikkola",
-    "year": 2015,
-    "pick": 127,
-    "league": "AHL",
-    "feature": 0.05,
-    "peak": 49.5,
-    "tier": "below average",
-    "nhlGp": 399
-   },
    {
     "name": "Cam Clarke",
     "year": 2016,
     "pick": 136,
     "league": "NCAA",
-    "feature": 0.046,
+    "feature": 0.0457,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Wiley Sherman",
+    "year": 2013,
+    "pick": 150,
+    "league": "NCAA",
+    "feature": 0.0493,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -277,31 +259,51 @@
     "nhlGp": 0
    },
    {
-    "name": "Isaac MacLeod",
-    "year": 2010,
-    "pick": 136,
-    "league": "ECHL",
-    "feature": 0.045,
+    "name": "Ryan Zuhlsdorf",
+    "year": 2015,
+    "pick": 150,
+    "league": "NCAA",
+    "feature": 0.046,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Ryan Zuhlsdorf",
-    "year": 2015,
-    "pick": 150,
+    "name": "Nick Seeler",
+    "year": 2011,
+    "pick": 131,
     "league": "NCAA",
-    "feature": 0.047,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "feature": 0.054,
+    "peak": 42.4,
+    "tier": "below average",
+    "nhlGp": 457
    },
    {
     "name": "Nikolas Koberstein",
     "year": 2014,
     "pick": 125,
     "league": "NCAA",
-    "feature": 0.047,
+    "feature": 0.053,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Luke Witkowski",
+    "year": 2008,
+    "pick": 160,
+    "league": "NCAA",
+    "feature": 0.0523,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 132
+   },
+   {
+    "name": "Aaron Harstad",
+    "year": 2011,
+    "pick": 187,
+    "league": "NCAA",
+    "feature": 0.049,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -325,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 2.6,
-  "expected": 3.1,
+  "cohortExpected": 2.2,
+  "expected": 2.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -350,8 +352,8 @@
   "gp": 12,
   "season": "2026-2027"
  },
- "rank": 28,
- "score": 3.1,
+ "rank": 30,
+ "score": 2.8,
  "rankStart": 35,
  "rankStartDate": "2026-10-06"
 }

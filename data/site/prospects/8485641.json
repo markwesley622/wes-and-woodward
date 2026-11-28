@@ -129,7 +129,9 @@
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.028
+  "feature": 0.0267,
+  "feature1": 0.028,
+  "featureSeasons": 2
  },
  "league": {
   "name": "QMJHL",
@@ -153,60 +155,70 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 4.9,
+  "expected": 1.4,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 20.7,
-  "pRegular": 0.12,
-  "pTopLine": 0.02,
-  "pAboveAvg": 0.06,
+  "p90": 0.0,
+  "pRegular": 0.04,
+  "pTopLine": 0.0,
+  "pAboveAvg": 0.0,
   "pElite": 0.0,
   "poolN": 794,
   "group": "D",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.12,
+  "pCeiling": 0.04,
   "featureBand": [
-   0.019,
-   0.041
+   0.008,
+   0.048
   ],
   "examples": [
    {
-    "name": "Mike Williamson",
-    "year": 2013,
-    "pick": 175,
-    "league": "AJHL",
-    "feature": 0.03,
+    "name": "Dillon Donnelly",
+    "year": 2011,
+    "pick": 183,
+    "league": "QMJHL",
+    "feature": 0.017,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Michael Kesselring",
-    "year": 2018,
-    "pick": 164,
-    "league": "NCAA",
-    "feature": 0.029,
-    "peak": 62.6,
-    "tier": "above average",
-    "nhlGp": 193
-   },
-   {
-    "name": "David Westlund",
-    "year": 2014,
-    "pick": 163,
-    "league": "SHL",
-    "feature": 0.029,
+    "name": "Reid McNeill",
+    "year": 2010,
+    "pick": 170,
+    "league": "OHL",
+    "feature": 0.0273,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Steven Ruggiero",
-    "year": 2015,
+    "name": "Rasmus Rissanen",
+    "year": 2009,
     "pick": 178,
-    "league": "USHL",
+    "league": "WHL",
+    "feature": 0.0253,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 6
+   },
+   {
+    "name": "Reilly Webb",
+    "year": 2017,
+    "pick": 164,
+    "league": "OHL",
+    "feature": 0.0263,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mark Shoemaker",
+    "year": 2016,
+    "pick": 180,
+    "league": "OHL",
     "feature": 0.026,
     "peak": null,
     "tier": "did not stick",
@@ -217,37 +229,27 @@
     "year": 2009,
     "pick": 191,
     "league": "USHL",
-    "feature": 0.028,
+    "feature": 0.0267,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Gage Ausmus",
-    "year": 2013,
-    "pick": 151,
-    "league": "NCAA",
-    "feature": 0.028,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ben Brinkman",
-    "year": 2019,
-    "pick": 173,
-    "league": "NCAA",
-    "feature": 0.033,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Nick Boka",
+    "name": "Adam Parsells",
     "year": 2015,
-    "pick": 171,
-    "league": "NCAA",
-    "feature": 0.023,
+    "pick": 160,
+    "league": "USHL",
+    "feature": 0.025,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Steven Ruggiero",
+    "year": 2015,
+    "pick": 178,
+    "league": "USHL",
+    "feature": 0.0237,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -271,8 +273,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 4.9,
-  "expected": 5.4,
+  "cohortExpected": 1.4,
+  "expected": 2.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -296,8 +298,8 @@
   "gp": 12,
   "season": "2026-2027"
  },
- "rank": 21,
- "score": 5.4,
+ "rank": 31,
+ "score": 2.8,
  "rankStart": 24,
  "rankStartDate": "2026-10-06"
 }

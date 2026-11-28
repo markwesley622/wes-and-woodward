@@ -237,7 +237,9 @@
    "NCAA",
    "WJC-20"
   ],
-  "feature": 0.241
+  "feature": 0.2323,
+  "feature1": 0.241,
+  "featureSeasons": 2
  },
  "league": {
   "name": "NCAA",
@@ -271,104 +273,104 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 33.3,
-  "median": 29.7,
-  "p75": 52.0,
-  "p90": 83.6,
+  "expected": 43.4,
+  "median": 45.5,
+  "p75": 81.2,
+  "p90": 95.6,
   "pRegular": 0.76,
-  "pTopLine": 0.14,
-  "pAboveAvg": 0.26,
-  "pElite": 0.06,
+  "pTopLine": 0.26,
+  "pAboveAvg": 0.44,
+  "pElite": 0.2,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
-  "tier": "above average",
+  "tier": "top-line",
   "pCeiling": 0.26,
   "featureBand": [
-   0.199,
-   0.271
+   0.177,
+   0.262
   ],
   "examples": [
    {
-    "name": "Zac Dalpe",
-    "year": 2008,
-    "pick": 45,
-    "league": "NCAA",
-    "feature": 0.239,
-    "peak": 7.5,
-    "tier": "replacement level",
-    "nhlGp": 168
-   },
-   {
-    "name": "Yegor Afanasyev",
-    "year": 2019,
-    "pick": 45,
-    "league": "KHL",
-    "feature": 0.236,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 19
-   },
-   {
-    "name": "Jack Drury",
-    "year": 2018,
-    "pick": 42,
-    "league": "NCAA",
-    "feature": 0.246,
-    "peak": 34.0,
-    "tier": "below average",
-    "nhlGp": 270
-   },
-   {
-    "name": "Janne Kuokkanen",
+    "name": "Wade Allison",
     "year": 2016,
-    "pick": 43,
-    "league": "AHL",
-    "feature": 0.233,
-    "peak": 58.0,
-    "tier": "above average",
-    "nhlGp": 119
-   },
-   {
-    "name": "Vladislav Kamenev",
-    "year": 2014,
-    "pick": 42,
-    "league": "AHL",
-    "feature": 0.25,
-    "peak": 10.9,
+    "pick": 52,
+    "league": "NCAA",
+    "feature": 0.2287,
+    "peak": 17.5,
     "tier": "replacement level",
-    "nhlGp": 66
+    "nhlGp": 75
    },
    {
-    "name": "Kevin Stenlund",
-    "year": 2015,
-    "pick": 58,
-    "league": "SHL",
-    "feature": 0.245,
-    "peak": 32.0,
-    "tier": "below average",
-    "nhlGp": 371
-   },
-   {
-    "name": "Ivan Morozov",
-    "year": 2018,
-    "pick": 61,
-    "league": "KHL",
+    "name": "Jason Zucker",
+    "year": 2010,
+    "pick": 59,
+    "league": "NCAA",
     "feature": 0.239,
+    "peak": 83.6,
+    "tier": "top-line",
+    "nhlGp": 832
+   },
+   {
+    "name": "Tyler Madden",
+    "year": 2018,
+    "pick": 68,
+    "league": "NCAA",
+    "feature": 0.2277,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Jeremy Morin",
-    "year": 2009,
-    "pick": 45,
-    "league": "AHL",
-    "feature": 0.227,
+    "name": "Tyler Toffoli",
+    "year": 2010,
+    "pick": 47,
+    "league": "OHL",
+    "feature": 0.225,
+    "peak": 87.5,
+    "tier": "top-line",
+    "nhlGp": 972
+   },
+   {
+    "name": "Derek Stepan",
+    "year": 2008,
+    "pick": 51,
+    "league": "NCAA",
+    "feature": 0.2547,
+    "peak": 92.9,
+    "tier": "elite",
+    "nhlGp": 890
+   },
+   {
+    "name": "Akil Thomas",
+    "year": 2018,
+    "pick": 51,
+    "league": "OHL",
+    "feature": 0.2283,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 82
+    "nhlGp": 32
+   },
+   {
+    "name": "Nic Kerdiles",
+    "year": 2012,
+    "pick": 36,
+    "league": "NCAA",
+    "feature": 0.2473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 3
+   },
+   {
+    "name": "Zac Dalpe",
+    "year": 2008,
+    "pick": 45,
+    "league": "NCAA",
+    "feature": 0.203,
+    "peak": 7.5,
+    "tier": "replacement level",
+    "nhlGp": 168
    }
   ]
  },
@@ -389,8 +391,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 33.3,
-  "expected": 30.9,
+  "cohortExpected": 43.4,
+  "expected": 38.5,
   "tier": "below average"
  },
  "trajectory": {
@@ -414,8 +416,8 @@
   "gp": 40,
   "season": "2025-2026"
  },
- "rank": 6,
- "score": 30.9,
+ "rank": 5,
+ "score": 38.5,
  "rankStart": 6,
  "rankStartDate": "2026-10-06"
 }

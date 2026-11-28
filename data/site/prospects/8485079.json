@@ -237,7 +237,9 @@
    "SHL",
    "HockeyAllsvenskan"
   ],
-  "feature": 0.165
+  "feature": 0.1417,
+  "feature1": 0.165,
+  "featureSeasons": 2
  },
  "league": {
   "name": "HockeyAllsvenskan",
@@ -271,101 +273,101 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 7.2,
+  "expected": 7.0,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 29.1,
-  "pRegular": 0.22,
-  "pTopLine": 0.02,
+  "p90": 30.0,
+  "pRegular": 0.14,
+  "pTopLine": 0.06,
   "pAboveAvg": 0.06,
-  "pElite": 0.0,
+  "pElite": 0.02,
   "poolN": 1236,
   "group": "F",
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.22,
+  "pCeiling": 0.14,
   "featureBand": [
-   0.151,
-   0.175
+   0.118,
+   0.167
   ],
   "examples": [
    {
-    "name": "Alex Friesen",
-    "year": 2010,
-    "pick": 172,
-    "league": "OHL",
-    "feature": 0.165,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
-    "name": "Jakov Novak",
-    "year": 2018,
-    "pick": 188,
-    "league": "NCAA",
-    "feature": 0.166,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brett Stapley",
-    "year": 2018,
-    "pick": 190,
-    "league": "NCAA",
-    "feature": 0.166,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Kevin Wall",
-    "year": 2019,
-    "pick": 181,
-    "league": "NCAA",
-    "feature": 0.168,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Anton Zlobin",
-    "year": 2012,
-    "pick": 173,
-    "league": "AHL",
-    "feature": 0.161,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brooks Macek",
-    "year": 2010,
-    "pick": 171,
-    "league": "WHL",
-    "feature": 0.161,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Josh Nicholls",
-    "year": 2010,
-    "pick": 182,
-    "league": "WHL",
-    "feature": 0.169,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Michael Schumacher",
+    "name": "Pathrik Westerholm",
     "year": 2011,
-    "pick": 200,
+    "pick": 180,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.1463,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nikola Pasic",
+    "year": 2019,
+    "pick": 189,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.1377,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Yegor Serdyuk",
+    "year": 2019,
+    "pick": 165,
+    "league": "VHL",
+    "feature": 0.143,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Calvin Th\u00fcrkauf",
+    "year": 2016,
+    "pick": 185,
     "league": "AHL",
-    "feature": 0.164,
+    "feature": 0.1397,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 3
+   },
+   {
+    "name": "Skyler McKenzie",
+    "year": 2017,
+    "pick": 198,
+    "league": "AHL",
+    "feature": 0.1447,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Daniel Audette",
+    "year": 2014,
+    "pick": 147,
+    "league": "AHL",
+    "feature": 0.1437,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matej Stransky",
+    "year": 2011,
+    "pick": 165,
+    "league": "AHL",
+    "feature": 0.1473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Henrik Bj\u00f6rklund",
+    "year": 2009,
+    "pick": 111,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.1387,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -389,8 +391,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 7.2,
-  "expected": 7.2,
+  "cohortExpected": 7.0,
+  "expected": 7.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -414,8 +416,8 @@
   "gp": 24,
   "season": "2026-2027"
  },
- "rank": 17,
- "score": 7.2,
+ "rank": 20,
+ "score": 7.1,
  "rankStart": 27,
  "rankStartDate": "2026-10-06"
 }

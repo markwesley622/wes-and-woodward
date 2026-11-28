@@ -173,7 +173,9 @@
   "lines": [
    "AHL"
   ],
-  "feature": 0.111
+  "feature": 0.13,
+  "feature1": 0.111,
+  "featureSeasons": 2
  },
  "league": {
   "name": "AHL",
@@ -207,11 +209,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 0.0,
+  "expected": 1.3,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.0,
+  "pRegular": 0.08,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -220,91 +222,91 @@
   "age": 23,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.0,
+  "pCeiling": 0.08,
   "featureBand": [
-   0.071,
-   0.149
+   0.083,
+   0.176
   ],
   "examples": [
-   {
-    "name": "Jakob Stukel",
-    "year": 2016,
-    "pick": 154,
-    "league": "AHL",
-    "feature": 0.111,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Spencer Smallman",
     "year": 2015,
     "pick": 138,
     "league": "AHL",
-    "feature": 0.107,
+    "feature": 0.1363,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Darian Dziurzynski",
-    "year": 2011,
-    "pick": 141,
-    "league": "AHL",
-    "feature": 0.103,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jake Marchment",
-    "year": 2014,
-    "pick": 157,
-    "league": "ECHL",
-    "feature": 0.109,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Conner Bleackley",
-    "year": 2016,
-    "pick": 144,
-    "league": "ECHL",
-    "feature": 0.121,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Liam Coughlin",
-    "year": 2014,
-    "pick": 130,
-    "league": "NCAA",
-    "feature": 0.114,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Garret Ross",
+    "name": "Brendan Woods",
     "year": 2012,
-    "pick": 139,
+    "pick": 129,
     "league": "AHL",
-    "feature": 0.12,
+    "feature": 0.137,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 7
+   },
+   {
+    "name": "Rhett Gardner",
+    "year": 2016,
+    "pick": 116,
+    "league": "AHL",
+    "feature": 0.1323,
+    "peak": 0.3,
+    "tier": "replacement level",
+    "nhlGp": 41
    },
    {
     "name": "Joel Lowry",
     "year": 2011,
     "pick": 140,
     "league": "AHL",
-    "feature": 0.101,
+    "feature": 0.1143,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Scott Timmins",
+    "year": 2009,
+    "pick": 165,
+    "league": "AHL",
+    "feature": 0.1387,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 24
+   },
+   {
+    "name": "Wade Megan",
+    "year": 2009,
+    "pick": 138,
+    "league": "AHL",
+    "feature": 0.1473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 15
+   },
+   {
+    "name": "Alexander F\u00e4llstr\u00f6m",
+    "year": 2009,
+    "pick": 116,
+    "league": "AHL",
+    "feature": 0.123,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Hunter Drew",
+    "year": 2018,
+    "pick": 178,
+    "league": "AHL",
+    "feature": 0.122,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 2
    }
   ]
  },
@@ -325,9 +327,9 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 0.0,
-  "expected": 0.9,
-  "tier": "did not stick"
+  "cohortExpected": 1.3,
+  "expected": 2.1,
+  "tier": "replacement level"
  },
  "trajectory": {
   "from": {
@@ -350,8 +352,8 @@
   "gp": 14,
   "season": "2026-2027"
  },
- "rank": 35,
- "score": 0.9,
+ "rank": 33,
+ "score": 2.1,
  "rankStart": 29,
  "rankStartDate": "2026-10-06"
 }

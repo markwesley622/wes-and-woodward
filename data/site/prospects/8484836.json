@@ -151,7 +151,9 @@
   "lines": [
    "AHL"
   ],
-  "feature": 0.22
+  "feature": 0.2073,
+  "feature1": 0.22,
+  "featureSeasons": 2
  },
  "league": {
   "name": "AHL",
@@ -185,101 +187,101 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 14.7,
+  "expected": 11.5,
   "median": 0.0,
-  "p75": 19.2,
-  "p90": 61.1,
-  "pRegular": 0.36,
+  "p75": 8.9,
+  "p90": 47.4,
+  "pRegular": 0.3,
   "pTopLine": 0.06,
-  "pAboveAvg": 0.12,
+  "pAboveAvg": 0.08,
   "pElite": 0.02,
   "poolN": 1006,
   "group": "F",
   "age": 22,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.36,
+  "pCeiling": 0.3,
   "featureBand": [
-   0.194,
-   0.245
+   0.187,
+   0.232
   ],
   "examples": [
    {
-    "name": "Rem Pitlick",
-    "year": 2016,
+    "name": "John Farinacci",
+    "year": 2019,
     "pick": 76,
     "league": "AHL",
-    "feature": 0.222,
-    "peak": 61.1,
-    "tier": "above average",
-    "nhlGp": 132
+    "feature": 0.2067,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
    },
    {
     "name": "Nate Schnarr",
     "year": 2017,
     "pick": 75,
     "league": "AHL",
-    "feature": 0.222,
+    "feature": 0.207,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Alexandre Grenier",
-    "year": 2011,
-    "pick": 90,
+    "name": "Logan Hutsko",
+    "year": 2018,
+    "pick": 89,
     "league": "AHL",
-    "feature": 0.223,
+    "feature": 0.2033,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Lukas Vejdemo",
+    "year": 2015,
+    "pick": 87,
+    "league": "AHL",
+    "feature": 0.2023,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 13
+   },
+   {
+    "name": "Tyler Madden",
+    "year": 2018,
+    "pick": 68,
+    "league": "AHL",
+    "feature": 0.2043,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "William Bitten",
+    "year": 2016,
+    "pick": 70,
+    "league": "AHL",
+    "feature": 0.212,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 4
+   },
+   {
+    "name": "JC Lipon",
+    "year": 2013,
+    "pick": 91,
+    "league": "AHL",
+    "feature": 0.2017,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 9
    },
    {
-    "name": "Bryan Rust",
-    "year": 2010,
-    "pick": 80,
+    "name": "Cliff Pu",
+    "year": 2016,
+    "pick": 69,
     "league": "AHL",
-    "feature": 0.212,
-    "peak": 94.5,
-    "tier": "elite",
-    "nhlGp": 710
-   },
-   {
-    "name": "Nicolas Deslauriers",
-    "year": 2009,
-    "pick": 84,
-    "league": "AHL",
-    "feature": 0.211,
-    "peak": 16.2,
-    "tier": "replacement level",
-    "nhlGp": 710
-   },
-   {
-    "name": "Greg McKegg",
-    "year": 2010,
-    "pick": 62,
-    "league": "AHL",
-    "feature": 0.221,
-    "peak": 6.0,
-    "tier": "replacement level",
-    "nhlGp": 233
-   },
-   {
-    "name": "Santeri Virtanen",
-    "year": 2017,
-    "pick": 105,
-    "league": "Liiga",
-    "feature": 0.221,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Joni Ikonen",
-    "year": 2017,
-    "pick": 58,
-    "league": "Liiga",
-    "feature": 0.221,
+    "feature": 0.2017,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -303,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 14.7,
-  "expected": 14.5,
+  "cohortExpected": 11.5,
+  "expected": 11.7,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -328,8 +330,8 @@
   "gp": 23,
   "season": "2026-2027"
  },
- "rank": 13,
- "score": 14.5,
+ "rank": 15,
+ "score": 11.7,
  "rankStart": 16,
  "rankStartDate": "2026-10-06"
 }

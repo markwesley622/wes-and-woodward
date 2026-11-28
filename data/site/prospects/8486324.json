@@ -175,7 +175,9 @@
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.059
+  "feature": 0.0517,
+  "feature1": 0.059,
+  "featureSeasons": 2
  },
  "league": {
   "name": "QMJHL",
@@ -199,41 +201,41 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 4.9,
+  "expected": 8.9,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 0.0,
-  "pRegular": 0.08,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.08,
-  "pElite": 0.0,
+  "p90": 57.5,
+  "pRegular": 0.14,
+  "pTopLine": 0.04,
+  "pAboveAvg": 0.12,
+  "pElite": 0.02,
   "poolN": 837,
   "group": "D",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.08,
+  "pCeiling": 0.14,
   "featureBand": [
-   0.047,
-   0.072
+   0.038,
+   0.07
   ],
   "examples": [
    {
-    "name": "John Gilmour",
-    "year": 2013,
-    "pick": 198,
-    "league": "USHL",
-    "feature": 0.059,
+    "name": "Radim Salda",
+    "year": 2018,
+    "pick": 206,
+    "league": "QMJHL",
+    "feature": 0.0553,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 37
+    "nhlGp": 0
    },
    {
-    "name": "Jordan Bendfeld",
-    "year": 2008,
-    "pick": 193,
-    "league": "WHL",
-    "feature": 0.059,
+    "name": "Justin Hach\u00e9",
+    "year": 2012,
+    "pick": 208,
+    "league": "QMJHL",
+    "feature": 0.048,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -243,60 +245,60 @@
     "year": 2017,
     "pick": 196,
     "league": "USHL",
-    "feature": 0.058,
+    "feature": 0.0517,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 26
    },
    {
-    "name": "Kelly Summers",
-    "year": 2014,
-    "pick": 189,
-    "league": "NCAA",
-    "feature": 0.059,
+    "name": "Konrad Abeltshauser",
+    "year": 2010,
+    "pick": 163,
+    "league": "QMJHL",
+    "feature": 0.0517,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Aaron Harstad",
-    "year": 2011,
-    "pick": 187,
-    "league": "USHL",
-    "feature": 0.059,
+    "name": "Petter Hansson",
+    "year": 2015,
+    "pick": 202,
+    "league": "J20 SuperElit",
+    "feature": 0.0527,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Rushan Rafikov",
+    "year": 2013,
+    "pick": 187,
+    "league": "MHL",
+    "feature": 0.0523,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "John Gilmour",
+    "year": 2013,
+    "pick": 198,
+    "league": "USHL",
+    "feature": 0.0493,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 37
    },
    {
     "name": "Chaz Reddekopp",
     "year": 2015,
     "pick": 187,
     "league": "WHL",
-    "feature": 0.06,
+    "feature": 0.0537,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Santeri Airola",
-    "year": 2019,
-    "pick": 211,
-    "league": "U20 SM-liiga",
-    "feature": 0.059,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Phil Kemp",
-    "year": 2017,
-    "pick": 208,
-    "league": "NCAA",
-    "feature": 0.06,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
    }
   ]
  },
@@ -317,8 +319,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 4.9,
-  "expected": 6.0,
+  "cohortExpected": 8.9,
+  "expected": 8.0,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -342,8 +344,8 @@
   "gp": 25,
   "season": "2026-2027"
  },
- "rank": 18,
- "score": 6.0,
+ "rank": 19,
+ "score": 8.0,
  "rankStart": 22,
  "rankStartDate": "2026-10-06"
 }

@@ -265,7 +265,9 @@
   "lines": [
    "OHL"
   ],
-  "feature": 0.091
+  "feature": 0.0797,
+  "feature1": 0.091,
+  "featureSeasons": 2
  },
  "league": {
   "name": "OHL",
@@ -299,11 +301,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 3.3,
+  "expected": 1.4,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 16.4,
-  "pRegular": 0.18,
+  "p90": 0.3,
+  "pRegular": 0.1,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -312,88 +314,88 @@
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.18,
+  "pCeiling": 0.1,
   "featureBand": [
-   0.073,
-   0.107
+   0.061,
+   0.106
   ],
   "examples": [
    {
-    "name": "Chris Wagner",
-    "year": 2010,
-    "pick": 122,
-    "league": "NCAA",
-    "feature": 0.09,
-    "peak": 15.8,
-    "tier": "replacement level",
-    "nhlGp": 401
-   },
-   {
-    "name": "Clark Bishop",
-    "year": 2014,
-    "pick": 127,
-    "league": "QMJHL",
-    "feature": 0.088,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 53
-   },
-   {
-    "name": "Liam Coughlin",
-    "year": 2014,
-    "pick": 130,
-    "league": "BCHL",
-    "feature": 0.089,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Alexis P\u00e9pin",
-    "year": 2014,
-    "pick": 114,
-    "league": "QMJHL",
-    "feature": 0.086,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Rhett Gardner",
-    "year": 2016,
-    "pick": 116,
-    "league": "NCAA",
-    "feature": 0.085,
-    "peak": 0.3,
-    "tier": "replacement level",
-    "nhlGp": 41
-   },
-   {
-    "name": "Spencer Smallman",
+    "name": "Daniel Bernhardt",
     "year": 2015,
-    "pick": 138,
-    "league": "QMJHL",
-    "feature": 0.09,
+    "pick": 119,
+    "league": "OHL",
+    "feature": 0.085,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Taylor Stefishen",
+    "name": "Matt Schmalz",
+    "year": 2015,
+    "pick": 134,
+    "league": "OHL",
+    "feature": 0.079,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Kale Kessy",
+    "year": 2011,
+    "pick": 111,
+    "league": "WHL",
+    "feature": 0.0827,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brent Pedersen",
+    "year": 2013,
+    "pick": 126,
+    "league": "OHL",
+    "feature": 0.0737,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Christopher Paquette",
+    "year": 2016,
+    "pick": 148,
+    "league": "OHL",
+    "feature": 0.0803,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matvei Guskov",
+    "year": 2019,
+    "pick": 149,
+    "league": "MHL",
+    "feature": 0.0793,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Lane MacDermid",
+    "year": 2009,
+    "pick": 112,
+    "league": "OHL",
+    "feature": 0.07,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 21
+   },
+   {
+    "name": "Kyle DeCoste",
     "year": 2008,
-    "pick": 136,
-    "league": "NCAA",
-    "feature": 0.093,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ostap Safin",
-    "year": 2017,
-    "pick": 115,
-    "league": "QMJHL",
-    "feature": 0.083,
+    "pick": 147,
+    "league": "OHL",
+    "feature": 0.0767,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -417,8 +419,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 3.3,
-  "expected": 5.8,
+  "cohortExpected": 1.4,
+  "expected": 4.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -442,8 +444,8 @@
   "gp": 27,
   "season": "2026-2027"
  },
- "rank": 19,
- "score": 5.8,
+ "rank": 25,
+ "score": 4.4,
  "rankStart": 19,
  "rankStartDate": "2026-10-06"
 }

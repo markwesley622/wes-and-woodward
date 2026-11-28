@@ -175,7 +175,9 @@
   "lines": [
    "OHL"
   ],
-  "feature": 0.089
+  "feature": 0.0767,
+  "feature1": 0.089,
+  "featureSeasons": 2
  },
  "league": {
   "name": "OHL",
@@ -199,13 +201,13 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 6.8,
+  "expected": 6.0,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 31.0,
+  "p90": 26.5,
   "pRegular": 0.18,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.04,
+  "pAboveAvg": 0.06,
   "pElite": 0.0,
   "poolN": 1362,
   "group": "F",
@@ -214,16 +216,16 @@
   "tier": "replacement level",
   "pCeiling": 0.18,
   "featureBand": [
-   0.08,
-   0.102
+   0.06,
+   0.085
   ],
   "examples": [
    {
-    "name": "Stephen Johnston",
-    "year": 2008,
-    "pick": 181,
+    "name": "Mitchell Hoelscher",
+    "year": 2018,
+    "pick": 172,
     "league": "OHL",
-    "feature": 0.089,
+    "feature": 0.0767,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -233,67 +235,67 @@
     "year": 2015,
     "pick": 169,
     "league": "USHL",
-    "feature": 0.089,
+    "feature": 0.079,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "C\u00e9drick Henley",
-    "year": 2010,
-    "pick": 173,
-    "league": "QMJHL",
-    "feature": 0.087,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "name": "Mason Appleton",
+    "year": 2015,
+    "pick": 168,
+    "league": "USHL",
+    "feature": 0.0743,
+    "peak": 52.2,
+    "tier": "above average",
+    "nhlGp": 467
    },
    {
-    "name": "Victor Olofsson",
-    "year": 2014,
-    "pick": 181,
-    "league": "J20 SuperElit",
-    "feature": 0.088,
-    "peak": 83.9,
-    "tier": "top-line",
-    "nhlGp": 451
-   },
-   {
-    "name": "Dustin Walsh",
+    "name": "Mitch Callahan",
     "year": 2009,
-    "pick": 169,
-    "league": "NCAA",
-    "feature": 0.088,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Drew Czerwonka",
-    "year": 2010,
-    "pick": 166,
+    "pick": 180,
     "league": "WHL",
-    "feature": 0.089,
+    "feature": 0.0793,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Julius V\u00e4h\u00e4talo",
-    "year": 2014,
-    "pick": 166,
-    "league": "U20 SM-liiga",
-    "feature": 0.089,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 5
    },
    {
     "name": "Ryan McGregor",
     "year": 2017,
     "pick": 172,
     "league": "OHL",
-    "feature": 0.092,
+    "feature": 0.0813,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Max McCormick",
+    "year": 2011,
+    "pick": 171,
+    "league": "USHL",
+    "feature": 0.0807,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 94
+   },
+   {
+    "name": "Avery Peterson",
+    "year": 2013,
+    "pick": 167,
+    "league": "USHL",
+    "feature": 0.073,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Austin Carroll",
+    "year": 2014,
+    "pick": 184,
+    "league": "WHL",
+    "feature": 0.0737,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -317,8 +319,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 6.8,
-  "expected": 7.2,
+  "cohortExpected": 6.0,
+  "expected": 6.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -342,8 +344,8 @@
   "gp": 21,
   "season": "2026-2027"
  },
- "rank": 16,
- "score": 7.2,
+ "rank": 21,
+ "score": 6.8,
  "rankStart": 21,
  "rankStartDate": "2026-10-06"
 }

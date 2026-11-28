@@ -349,7 +349,9 @@
    "SHL",
    "AHL"
   ],
-  "feature": 0.239
+  "feature": 0.2037,
+  "feature1": 0.239,
+  "featureSeasons": 2
  },
  "league": {
   "name": "SHL",
@@ -371,104 +373,104 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 26.7,
+  "expected": 18.6,
   "median": 0.0,
-  "p75": 58.2,
-  "p90": 78.4,
-  "pRegular": 0.48,
-  "pTopLine": 0.14,
-  "pAboveAvg": 0.3,
-  "pElite": 0.04,
+  "p75": 37.4,
+  "p90": 75.6,
+  "pRegular": 0.34,
+  "pTopLine": 0.1,
+  "pAboveAvg": 0.2,
+  "pElite": 0.02,
   "poolN": 694,
   "group": "D",
   "age": 21,
   "pickWeight": 0.25,
-  "tier": "above average",
-  "pCeiling": 0.3,
+  "tier": "below average",
+  "pCeiling": 0.26,
   "featureBand": [
-   0.186,
-   0.279
+   0.152,
+   0.263
   ],
   "examples": [
    {
-    "name": "David Farrance",
-    "year": 2017,
-    "pick": 92,
-    "league": "NCAA",
-    "feature": 0.239,
+    "name": "Erik Gustafsson",
+    "year": 2012,
+    "pick": 93,
+    "league": "SHL",
+    "feature": 0.2057,
+    "peak": 94.7,
+    "tier": "elite",
+    "nhlGp": 518
+   },
+   {
+    "name": "Magnus Nygren",
+    "year": 2011,
+    "pick": 113,
+    "league": "Elitserien",
+    "feature": 0.2077,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 2
+    "nhlGp": 0
    },
    {
-    "name": "Matt Donovan",
-    "year": 2008,
-    "pick": 96,
-    "league": "AHL",
-    "feature": 0.233,
-    "peak": 58.2,
-    "tier": "above average",
-    "nhlGp": 69
+    "name": "Victor Berglund",
+    "year": 2017,
+    "pick": 195,
+    "league": "SHL",
+    "feature": 0.208,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
-    "name": "Ethan Bear",
-    "year": 2015,
-    "pick": 124,
-    "league": "AHL",
-    "feature": 0.232,
-    "peak": 50.3,
-    "tier": "above average",
-    "nhlGp": 275
+    "name": "Henrik T\u00f6mmernes",
+    "year": 2011,
+    "pick": 210,
+    "league": "Elitserien",
+    "feature": 0.2003,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
     "name": "Andrei Mironov",
     "year": 2015,
     "pick": 101,
     "league": "KHL",
-    "feature": 0.251,
+    "feature": 0.2063,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 10
+   },
+   {
+    "name": "Vojt\u011bch Bud\u00edk",
+    "year": 2016,
+    "pick": 130,
+    "league": "Czechia",
+    "feature": 0.224,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
     "name": "Oskari Laaksonen",
     "year": 2017,
     "pick": 89,
     "league": "AHL",
-    "feature": 0.248,
+    "feature": 0.2037,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Sebastian Aho",
-    "year": 2017,
-    "pick": 139,
-    "league": "AHL",
-    "feature": 0.246,
-    "peak": 59.9,
-    "tier": "above average",
-    "nhlGp": 190
    },
    {
     "name": "Trevor Carrick",
     "year": 2012,
     "pick": 115,
     "league": "AHL",
-    "feature": 0.227,
+    "feature": 0.206,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 7
-   },
-   {
-    "name": "Mattias Ekholm",
-    "year": 2009,
-    "pick": 102,
-    "league": "Elitserien",
-    "feature": 0.224,
-    "peak": 86.3,
-    "tier": "top-line",
-    "nhlGp": 969
    }
   ]
  },
@@ -489,12 +491,12 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 26.7,
-  "expected": 27.4,
-  "tier": "below average",
+  "cohortExpected": 18.6,
+  "expected": 24.3,
+  "tier": "replacement level",
   "nhlW": 0.56,
   "nhlExpected": 29.4,
-  "beforeNhl": 24.9
+  "beforeNhl": 17.8
  },
  "trajectory": {
   "from": {
@@ -636,15 +638,15 @@
    }
   ],
   "w": 0.56,
-  "before": 24.9,
-  "after": 27.4
+  "before": 17.8,
+  "after": 24.3
  },
  "availability": {
   "gp": 42,
   "season": "2025-2026"
  },
  "rank": 10,
- "score": 27.4,
+ "score": 24.3,
  "rankStart": 10,
  "rankStartDate": "2026-10-06"
 }

@@ -309,7 +309,9 @@
   "lines": [
    "AHL"
   ],
-  "feature": 0.355
+  "feature": 0.3133,
+  "feature1": 0.355,
+  "featureSeasons": 2
  },
  "league": {
   "name": "AHL",
@@ -343,104 +345,104 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 32.4,
-  "median": 32.5,
-  "p75": 52.2,
+  "expected": 29.8,
+  "median": 29.5,
+  "p75": 47.8,
   "p90": 79.1,
-  "pRegular": 0.66,
+  "pRegular": 0.62,
   "pTopLine": 0.1,
-  "pAboveAvg": 0.26,
+  "pAboveAvg": 0.22,
   "pElite": 0.04,
   "poolN": 1122,
   "group": "F",
   "age": 21,
   "pickWeight": 0.25,
-  "tier": "above average",
-  "pCeiling": 0.26,
+  "tier": "below average",
+  "pCeiling": 0.54,
   "featureBand": [
-   0.304,
-   0.389
+   0.269,
+   0.356
   ],
   "examples": [
+   {
+    "name": "Devin Shore",
+    "year": 2012,
+    "pick": 61,
+    "league": "AHL",
+    "feature": 0.3117,
+    "peak": 46.7,
+    "tier": "below average",
+    "nhlGp": 498
+   },
+   {
+    "name": "Joey Anderson",
+    "year": 2016,
+    "pick": 73,
+    "league": "AHL",
+    "feature": 0.31,
+    "peak": 26.8,
+    "tier": "replacement level",
+    "nhlGp": 169
+   },
+   {
+    "name": "Pavel Dorofeyev",
+    "year": 2019,
+    "pick": 79,
+    "league": "AHL",
+    "feature": 0.3117,
+    "peak": 79.1,
+    "tier": "top-line",
+    "nhlGp": 235
+   },
    {
     "name": "Morgan Geekie",
     "year": 2017,
     "pick": 67,
     "league": "AHL",
-    "feature": 0.357,
+    "feature": 0.3197,
     "peak": 83.5,
     "tier": "top-line",
     "nhlGp": 418
-   },
-   {
-    "name": "Shane Prince",
-    "year": 2011,
-    "pick": 61,
-    "league": "AHL",
-    "feature": 0.355,
-    "peak": 39.9,
-    "tier": "below average",
-    "nhlGp": 128
    },
    {
     "name": "Jordan Weal",
     "year": 2010,
     "pick": 70,
     "league": "AHL",
-    "feature": 0.358,
+    "feature": 0.3067,
     "peak": 27.9,
     "tier": "below average",
     "nhlGp": 218
    },
    {
-    "name": "Max Reinhart",
-    "year": 2010,
-    "pick": 64,
+    "name": "Tomas Tatar",
+    "year": 2009,
+    "pick": 60,
     "league": "AHL",
-    "feature": 0.358,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 23
-   },
-   {
-    "name": "Robin Kov\u00e1cs",
-    "year": 2015,
-    "pick": 62,
-    "league": "SHL",
-    "feature": 0.359,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "feature": 0.321,
+    "peak": 90.1,
+    "tier": "elite",
+    "nhlGp": 927
    },
    {
     "name": "Taylor Beck",
     "year": 2009,
     "pick": 70,
     "league": "AHL",
-    "feature": 0.348,
+    "feature": 0.302,
     "peak": 25.0,
     "tier": "replacement level",
     "nhlGp": 92
    },
    {
-    "name": "Calle J\u00e4rnkrok",
-    "year": 2010,
-    "pick": 51,
+    "name": "Linden Vey",
+    "year": 2009,
+    "pick": 96,
     "league": "AHL",
-    "feature": 0.353,
-    "peak": 67.2,
-    "tier": "above average",
-    "nhlGp": 774
-   },
-   {
-    "name": "Jonah Gadjovich",
-    "year": 2017,
-    "pick": 55,
-    "league": "AHL",
-    "feature": 0.35,
-    "peak": 1.5,
-    "tier": "replacement level",
-    "nhlGp": 170
+    "feature": 0.31,
+    "peak": 29.7,
+    "tier": "below average",
+    "nhlGp": 138
    }
   ]
  },
@@ -461,8 +463,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 32.4,
-  "expected": 30.0,
+  "cohortExpected": 29.8,
+  "expected": 27.8,
   "tier": "below average"
  },
  "trajectory": {
@@ -486,8 +488,8 @@
   "gp": 23,
   "season": "2026-2027"
  },
- "rank": 7,
- "score": 30.0,
+ "rank": 8,
+ "score": 27.8,
  "rankStart": 9,
  "rankStartDate": "2026-10-06"
 }
