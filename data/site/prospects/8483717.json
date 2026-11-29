@@ -31,10 +31,10 @@
   {
    "league": "NCAA",
    "team": "Ferris State Univ.",
-   "gp": 13,
-   "g": 2,
+   "gp": 14,
+   "g": 3,
    "a": 3,
-   "pts": 5,
+   "pts": 6,
    "pm": -6,
    "pim": 6,
    "gaa": null,
@@ -72,10 +72,10 @@
     {
      "league": "NCAA",
      "team": "Ferris State Univ.",
-     "gp": 13,
-     "g": 2,
+     "gp": 14,
+     "g": 3,
      "a": 3,
-     "pts": 5,
+     "pts": 6,
      "pm": -6,
      "pim": 6,
      "gaa": null,
@@ -201,19 +201,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Ferris State Univ.",
-  "gp": 13,
-  "g": 2,
+  "gp": 14,
+  "g": 3,
   "a": 3,
-  "pts": 5,
-  "pgp": 0.385,
-  "lineGp": 13,
-  "nhle": 0.075,
-  "nhlePace": 6.3,
+  "pts": 6,
+  "pgp": 0.429,
+  "lineGp": 14,
+  "nhle": 0.083,
+  "nhlePace": 7.0,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0683,
-  "feature1": 0.075,
+  "feature": 0.0737,
+  "feature1": 0.083,
   "featureSeasons": 2
  },
  "league": {
@@ -239,10 +239,10 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 167,
-   "gp": 13,
-   "value": 0.3846,
-   "percentile": 44.9,
-   "percentileAllAges": 46.0,
+   "gp": 14,
+   "value": 0.4286,
+   "percentile": 48.5,
+   "percentileAllAges": 48.8,
    "allAgesN": 2233
   }
  },
@@ -263,10 +263,20 @@
   "tier": "replacement level",
   "pCeiling": 0.0,
   "featureBand": [
-   0.034,
-   0.106
+   0.037,
+   0.111
   ],
   "examples": [
+   {
+    "name": "Jack Becker",
+    "year": 2015,
+    "pick": 195,
+    "league": "NCAA",
+    "feature": 0.0757,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Patrick Shea",
     "year": 2015,
@@ -278,11 +288,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Brendan Collier",
+    "name": "Louis Nanne",
     "year": 2012,
-    "pick": 189,
+    "pick": 188,
     "league": "NCAA",
-    "feature": 0.065,
+    "feature": 0.078,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -298,51 +308,41 @@
     "nhlGp": 0
    },
    {
-    "name": "Jake Schmaltz",
+    "name": "Luke Loheit",
+    "year": 2018,
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.0813,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Eric Ciccolini",
     "year": 2019,
-    "pick": 192,
+    "pick": 205,
     "league": "NCAA",
-    "feature": 0.062,
+    "feature": 0.0837,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Jack Becker",
-    "year": 2015,
-    "pick": 195,
+    "name": "Brendan Collier",
+    "year": 2012,
+    "pick": 189,
     "league": "NCAA",
-    "feature": 0.0757,
+    "feature": 0.065,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Chris LeBlanc",
-    "year": 2013,
-    "pick": 161,
+    "name": "McKade Webster",
+    "year": 2019,
+    "pick": 213,
     "league": "NCAA",
-    "feature": 0.0653,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "J.D. Dudek",
-    "year": 2014,
-    "pick": 152,
-    "league": "NCAA",
-    "feature": 0.0693,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Dwyer Tschantz",
-    "year": 2014,
-    "pick": 202,
-    "league": "NCAA",
-    "feature": 0.0567,
+    "feature": 0.084,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -380,18 +380,18 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.075,
-   "gp": 13
+   "feature": 0.083,
+   "gp": 14
   },
-  "delta": 0.02
+  "delta": 0.028
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 13,
+  "gp": 14,
   "season": "2026-2027"
  },
- "rank": 35,
+ "rank": 34,
  "score": 0.9,
  "rankStart": 33,
  "rankStartDate": "2026-10-06"

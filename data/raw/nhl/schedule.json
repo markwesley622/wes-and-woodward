@@ -3003,7 +3003,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "America/Detroit",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -3037,7 +3037,7 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NSH/20262027/NSH-radio.m3u8"
+    "score": 3
    },
    "homeTeam": {
     "id": 17,
@@ -3055,15 +3055,37 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 2
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/080064EED7E77FEA?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM14&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM14",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED7E77FEA?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM14&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM14",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8481020,
+    "firstInitial": {
+     "default": "J."
+    },
+    "lastName": {
+     "default": "Annunen"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8476887,
+    "firstInitial": {
+     "default": "F."
+    },
+    "lastName": {
+     "default": "Forsberg"
+    }
+   },
+   "threeMinRecap": "/video/nsh-at-det-recap-6408996552112",
+   "threeMinRecapFr": "/fr/video/nsh-vs-det-28-11-2026-resume-6408997341112",
+   "condensedGame": "/video/nsh-at-det-condensed-game-6408996680112",
    "gameCenterLink": "/gamecenter/nsh-vs-det/2026/11/28/2026020417"
   },
   {
