@@ -31,12 +31,12 @@
   {
    "league": "NCAA",
    "team": "Univ. of Wisconsin",
-   "gp": 12,
+   "gp": 14,
    "g": 2,
-   "a": 1,
-   "pts": 3,
-   "pm": 13,
-   "pim": 2,
+   "a": 3,
+   "pts": 5,
+   "pm": 17,
+   "pim": 6,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 12,
+     "gp": 14,
      "g": 2,
-     "a": 1,
-     "pts": 3,
-     "pm": 13,
-     "pim": 2,
+     "a": 3,
+     "pts": 5,
+     "pm": 17,
+     "pim": 6,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Wisconsin",
-  "gp": 12,
+  "gp": 14,
   "g": 2,
-  "a": 1,
-  "pts": 3,
-  "pgp": 0.25,
-  "lineGp": 12,
-  "nhle": 0.049,
-  "nhlePace": 4.1,
+  "a": 3,
+  "pts": 5,
+  "pgp": 0.357,
+  "lineGp": 14,
+  "nhle": 0.069,
+  "nhlePace": 5.8,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0483,
-  "feature1": 0.049,
+  "feature": 0.0617,
+  "feature1": 0.069,
   "featureSeasons": 2
  },
  "league": {
@@ -200,10 +200,10 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 84,
-   "gp": 12,
-   "value": 0.25,
-   "percentile": 40.5,
-   "percentileAllAges": 39.5,
+   "gp": 14,
+   "value": 0.3571,
+   "percentile": 64.3,
+   "percentileAllAges": 66.3,
    "allAgesN": 1198
   }
  },
@@ -224,46 +224,36 @@
   "tier": "replacement level",
   "pCeiling": 0.06,
   "featureBand": [
-   0.028,
-   0.072
+   0.04,
+   0.08
   ],
   "examples": [
    {
-    "name": "Cam Clarke",
-    "year": 2016,
-    "pick": 136,
-    "league": "NCAA",
-    "feature": 0.0457,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Wiley Sherman",
-    "year": 2013,
-    "pick": 150,
-    "league": "NCAA",
-    "feature": 0.0493,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Matthew Berkovitz",
+    "name": "Tyler Nanne",
     "year": 2014,
-    "pick": 123,
+    "pick": 142,
     "league": "NCAA",
-    "feature": 0.05,
+    "feature": 0.0613,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Ryan Zuhlsdorf",
-    "year": 2015,
-    "pick": 150,
+    "name": "Michael Karow",
+    "year": 2017,
+    "pick": 126,
     "league": "NCAA",
-    "feature": 0.046,
+    "feature": 0.06,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Cliff Watson",
+    "year": 2012,
+    "pick": 168,
+    "league": "NCAA",
+    "feature": 0.0607,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -279,31 +269,41 @@
     "nhlGp": 457
    },
    {
-    "name": "Nikolas Koberstein",
-    "year": 2014,
-    "pick": 125,
+    "name": "Dane Birks",
+    "year": 2013,
+    "pick": 164,
     "league": "NCAA",
-    "feature": 0.053,
+    "feature": 0.066,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Luke Witkowski",
-    "year": 2008,
-    "pick": 160,
+    "name": "Case McCarthy",
+    "year": 2019,
+    "pick": 118,
     "league": "NCAA",
-    "feature": 0.0523,
+    "feature": 0.0563,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 132
+    "nhlGp": 0
    },
    {
-    "name": "Aaron Harstad",
-    "year": 2011,
-    "pick": 187,
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
     "league": "NCAA",
-    "feature": 0.049,
+    "feature": 0.068,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Benjamin Gallacher",
+    "year": 2010,
+    "pick": 93,
+    "league": "NCAA",
+    "feature": 0.0617,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -341,15 +341,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.049,
-   "gp": 12
+   "feature": 0.069,
+   "gp": 14
   },
-  "delta": 0.002
+  "delta": 0.022
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 12,
+  "gp": 14,
   "season": "2026-2027"
  },
  "rank": 29,

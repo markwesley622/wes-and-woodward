@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Wisconsin",
-   "gp": 12,
+   "gp": 13,
    "g": 4,
    "a": 0,
    "pts": 4,
-   "pm": 4,
+   "pm": 6,
    "pim": 19,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 12,
+     "gp": 13,
      "g": 4,
      "a": 0,
      "pts": 4,
-     "pm": 4,
+     "pm": 6,
      "pim": 19,
      "gaa": null,
      "svp": null,
@@ -118,19 +118,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Wisconsin",
-  "gp": 12,
+  "gp": 13,
   "g": 4,
   "a": 0,
   "pts": 4,
-  "pgp": 0.333,
-  "lineGp": 12,
-  "nhle": 0.065,
-  "nhlePace": 5.5,
+  "pgp": 0.308,
+  "lineGp": 13,
+  "nhle": 0.06,
+  "nhlePace": 5.0,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.09,
-  "feature1": 0.065,
+  "feature": 0.0867,
+  "feature1": 0.06,
   "featureSeasons": 2
  },
  "league": {
@@ -156,44 +156,34 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 56,
-   "gp": 12,
-   "value": 0.3333,
-   "percentile": 35.7,
-   "percentileAllAges": 36.3,
+   "gp": 13,
+   "value": 0.3077,
+   "percentile": 33.9,
+   "percentileAllAges": 36.1,
    "allAgesN": 2233
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 6.8,
+  "expected": 5.4,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 31.0,
-  "pRegular": 0.2,
+  "p90": 21.7,
+  "pRegular": 0.18,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.04,
+  "pAboveAvg": 0.02,
   "pElite": 0.02,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.2,
+  "pCeiling": 0.18,
   "featureBand": [
-   0.064,
+   0.063,
    0.11
   ],
   "examples": [
-   {
-    "name": "Aidan Muir",
-    "year": 2013,
-    "pick": 113,
-    "league": "NCAA",
-    "feature": 0.0903,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "David Pope",
     "year": 2013,
@@ -205,14 +195,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Austin Poganski",
-    "year": 2014,
-    "pick": 110,
+    "name": "Aidan Muir",
+    "year": 2013,
+    "pick": 113,
     "league": "NCAA",
-    "feature": 0.097,
+    "feature": 0.0903,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 22
+    "nhlGp": 0
    },
    {
     "name": "Brandon Duhaime",
@@ -235,24 +225,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Chris Wagner",
-    "year": 2010,
-    "pick": 122,
+    "name": "Austin Poganski",
+    "year": 2014,
+    "pick": 110,
     "league": "NCAA",
-    "feature": 0.0977,
-    "peak": 15.8,
-    "tier": "replacement level",
-    "nhlGp": 401
-   },
-   {
-    "name": "Adam Gilmour",
-    "year": 2012,
-    "pick": 98,
-    "league": "NCAA",
-    "feature": 0.0997,
+    "feature": 0.097,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 22
    },
    {
     "name": "Rhett Gardner",
@@ -263,6 +243,26 @@
     "peak": 0.3,
     "tier": "replacement level",
     "nhlGp": 41
+   },
+   {
+    "name": "Shane Eiserman",
+    "year": 2014,
+    "pick": 100,
+    "league": "NCAA",
+    "feature": 0.0783,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Shane Gersich",
+    "year": 2014,
+    "pick": 134,
+    "league": "NCAA",
+    "feature": 0.0837,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 3
    }
   ]
  },
@@ -283,8 +283,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 6.8,
-  "expected": 8.4,
+  "cohortExpected": 5.4,
+  "expected": 7.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -297,19 +297,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.065,
-   "gp": 12
+   "feature": 0.06,
+   "gp": 13
   },
-  "delta": -0.075
+  "delta": -0.08
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 12,
+  "gp": 13,
   "season": "2026-2027"
  },
  "rank": 17,
- "score": 8.4,
+ "score": 7.4,
  "rankStart": 14,
  "rankStartDate": "2026-10-06"
 }

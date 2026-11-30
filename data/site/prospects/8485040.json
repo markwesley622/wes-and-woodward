@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Minnesota",
-   "gp": 10,
+   "gp": 11,
    "g": 0,
-   "a": 1,
-   "pts": 1,
-   "pm": 7,
+   "a": 2,
+   "pts": 2,
+   "pm": 8,
    "pim": 6,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Minnesota",
-     "gp": 10,
+     "gp": 11,
      "g": 0,
-     "a": 1,
-     "pts": 1,
-     "pm": 7,
+     "a": 2,
+     "pts": 2,
+     "pm": 8,
      "pim": 6,
      "gaa": null,
      "svp": null,
@@ -140,19 +140,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Minnesota",
-  "gp": 10,
+  "gp": 11,
   "g": 0,
-  "a": 1,
-  "pts": 1,
-  "pgp": 0.1,
-  "lineGp": 10,
-  "nhle": 0.019,
-  "nhlePace": 1.6,
+  "a": 2,
+  "pts": 2,
+  "pgp": 0.182,
+  "lineGp": 11,
+  "nhle": 0.035,
+  "nhlePace": 2.9,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0163,
-  "feature1": 0.019,
+  "feature": 0.027,
+  "feature1": 0.035,
   "featureSeasons": 2
  },
  "league": {
@@ -178,10 +178,10 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 51,
-   "gp": 10,
-   "value": 0.1,
-   "percentile": 27.5,
-   "percentileAllAges": 32.2,
+   "gp": 11,
+   "value": 0.1818,
+   "percentile": 31.4,
+   "percentileAllAges": 36.2,
    "allAgesN": 1198
   }
  },
@@ -202,56 +202,76 @@
   "tier": "replacement level",
   "pCeiling": 0.04,
   "featureBand": [
-   0.012,
+   0.013,
    0.043
   ],
   "examples": [
    {
-    "name": "Steven Ruggiero",
+    "name": "Mike McKee",
+    "year": 2012,
+    "pick": 140,
+    "league": "NCAA",
+    "feature": 0.0297,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Eddie Wittchow",
+    "year": 2011,
+    "pick": 154,
+    "league": "NCAA",
+    "feature": 0.0313,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Doyle Somerby",
+    "year": 2012,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.031,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nikolas Koberstein",
+    "year": 2014,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.031,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nick Boka",
     "year": 2015,
-    "pick": 178,
+    "pick": 171,
     "league": "NCAA",
-    "feature": 0.016,
+    "feature": 0.031,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Mark Adams",
-    "year": 2009,
-    "pick": 134,
+    "name": "Cole Krygier",
+    "year": 2018,
+    "pick": 201,
     "league": "NCAA",
-    "feature": 0.0127,
+    "feature": 0.026,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Michael Karow",
-    "year": 2017,
-    "pick": 126,
+    "name": "Isaac MacLeod",
+    "year": 2010,
+    "pick": 136,
     "league": "NCAA",
-    "feature": 0.0187,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Dane Birks",
-    "year": 2013,
-    "pick": 164,
-    "league": "NCAA",
-    "feature": 0.019,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Drew Olson",
-    "year": 2008,
-    "pick": 118,
-    "league": "NCAA",
-    "feature": 0.019,
+    "feature": 0.034,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -265,26 +285,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 1
-   },
-   {
-    "name": "Vincent Desharnais",
-    "year": 2016,
-    "pick": 183,
-    "league": "NCAA",
-    "feature": 0.0187,
-    "peak": 8.7,
-    "tier": "replacement level",
-    "nhlGp": 220
-   },
-   {
-    "name": "Kevin Lind",
-    "year": 2010,
-    "pick": 177,
-    "league": "NCAA",
-    "feature": 0.021,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
    }
   ]
  },
@@ -319,15 +319,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.019,
-   "gp": 10
+   "feature": 0.035,
+   "gp": 11
   },
-  "delta": 0.008
+  "delta": 0.024
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 10,
+  "gp": 11,
   "season": "2026-2027"
  },
  "rank": 31,

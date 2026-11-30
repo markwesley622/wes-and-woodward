@@ -31,11 +31,11 @@
   {
    "league": "QMJHL",
    "team": "Cape Breton Eagles",
-   "gp": 12,
+   "gp": 13,
    "g": 0,
    "a": 3,
    "pts": 3,
-   "pm": 3,
+   "pm": 5,
    "pim": 16,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "QMJHL",
      "team": "Cape Breton Eagles",
-     "gp": 12,
+     "gp": 13,
      "g": 0,
      "a": 3,
      "pts": 3,
-     "pm": 3,
+     "pm": 5,
      "pim": 16,
      "gaa": null,
      "svp": null,
@@ -118,19 +118,19 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Cape Breton Eagles",
-  "gp": 12,
+  "gp": 13,
   "g": 0,
   "a": 3,
   "pts": 3,
-  "pgp": 0.25,
-  "lineGp": 12,
-  "nhle": 0.028,
-  "nhlePace": 2.4,
+  "pgp": 0.231,
+  "lineGp": 13,
+  "nhle": 0.026,
+  "nhlePace": 2.2,
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.0267,
-  "feature1": 0.028,
+  "feature": 0.0253,
+  "feature1": 0.026,
   "featureSeasons": 2
  },
  "league": {
@@ -171,7 +171,7 @@
   "pCeiling": 0.04,
   "featureBand": [
    0.008,
-   0.048
+   0.046
   ],
   "examples": [
    {
@@ -180,16 +180,6 @@
     "pick": 183,
     "league": "QMJHL",
     "feature": 0.017,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Reid McNeill",
-    "year": 2010,
-    "pick": 170,
-    "league": "OHL",
-    "feature": 0.0273,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -205,31 +195,11 @@
     "nhlGp": 6
    },
    {
-    "name": "Reilly Webb",
-    "year": 2017,
-    "pick": 164,
-    "league": "OHL",
-    "feature": 0.0263,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Mark Shoemaker",
     "year": 2016,
     "pick": 180,
     "league": "OHL",
     "feature": 0.026,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Michael Sdao",
-    "year": 2009,
-    "pick": 191,
-    "league": "USHL",
-    "feature": 0.0267,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -249,6 +219,36 @@
     "year": 2015,
     "pick": 178,
     "league": "USHL",
+    "feature": 0.0237,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Reid McNeill",
+    "year": 2010,
+    "pick": 170,
+    "league": "OHL",
+    "feature": 0.0273,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Reilly Webb",
+    "year": 2017,
+    "pick": 164,
+    "league": "OHL",
+    "feature": 0.0263,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mackenze Stewart",
+    "year": 2014,
+    "pick": 186,
+    "league": "WHL",
     "feature": 0.0237,
     "peak": null,
     "tier": "did not stick",
@@ -287,15 +287,15 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.028,
-   "gp": 12
+   "feature": 0.026,
+   "gp": 13
   },
-  "delta": 0.004
+  "delta": 0.002
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 12,
+  "gp": 13,
   "season": "2026-2027"
  },
  "rank": 30,

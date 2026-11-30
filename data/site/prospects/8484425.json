@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 14,
-   "g": 2,
+   "gp": 15,
+   "g": 3,
    "a": 2,
-   "pts": 4,
-   "pm": -2,
+   "pts": 5,
+   "pm": -1,
    "pim": 2,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 14,
-     "g": 2,
+     "gp": 15,
+     "g": 3,
      "a": 2,
-     "pts": 4,
-     "pm": -2,
+     "pts": 5,
+     "pm": -1,
      "pim": 2,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 14,
-  "g": 2,
+  "gp": 15,
+  "g": 3,
   "a": 2,
-  "pts": 4,
-  "pgp": 0.286,
-  "lineGp": 14,
-  "nhle": 0.111,
-  "nhlePace": 9.3,
+  "pts": 5,
+  "pgp": 0.333,
+  "lineGp": 15,
+  "nhle": 0.13,
+  "nhlePace": 10.9,
   "lines": [
    "AHL"
   ],
-  "feature": 0.13,
-  "feature1": 0.111,
+  "feature": 0.1427,
+  "feature1": 0.13,
   "featureSeasons": 2
  },
  "league": {
@@ -200,10 +200,10 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 14,
-   "value": 0.2857,
-   "percentile": 30.8,
-   "percentileAllAges": 38.0,
+   "gp": 15,
+   "value": 0.3333,
+   "percentile": 32.7,
+   "percentileAllAges": 39.1,
    "allAgesN": 642
   }
  },
@@ -224,10 +224,20 @@
   "tier": "replacement level",
   "pCeiling": 0.08,
   "featureBand": [
-   0.083,
-   0.176
+   0.09,
+   0.182
   ],
   "examples": [
+   {
+    "name": "Wade Megan",
+    "year": 2009,
+    "pick": 138,
+    "league": "AHL",
+    "feature": 0.1473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 15
+   },
    {
     "name": "Spencer Smallman",
     "year": 2015,
@@ -249,24 +259,14 @@
     "nhlGp": 7
    },
    {
-    "name": "Rhett Gardner",
-    "year": 2016,
-    "pick": 116,
+    "name": "Hugh McGing",
+    "year": 2018,
+    "pick": 138,
     "league": "AHL",
-    "feature": 0.1323,
-    "peak": 0.3,
-    "tier": "replacement level",
-    "nhlGp": 41
-   },
-   {
-    "name": "Joel Lowry",
-    "year": 2011,
-    "pick": 140,
-    "league": "AHL",
-    "feature": 0.1143,
+    "feature": 0.154,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 9
    },
    {
     "name": "Scott Timmins",
@@ -279,34 +279,34 @@
     "nhlGp": 24
    },
    {
-    "name": "Wade Megan",
+    "name": "Corey Cowick",
     "year": 2009,
-    "pick": 138,
+    "pick": 160,
     "league": "AHL",
-    "feature": 0.1473,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 15
-   },
-   {
-    "name": "Alexander F\u00e4llstr\u00f6m",
-    "year": 2009,
-    "pick": 116,
-    "league": "AHL",
-    "feature": 0.123,
+    "feature": 0.1537,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Hunter Drew",
-    "year": 2018,
-    "pick": 178,
+    "name": "Greg Meireles",
+    "year": 2019,
+    "pick": 168,
     "league": "AHL",
-    "feature": 0.122,
+    "feature": 0.1507,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 2
+    "nhlGp": 0
+   },
+   {
+    "name": "Garret Ross",
+    "year": 2012,
+    "pick": 139,
+    "league": "AHL",
+    "feature": 0.1607,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -341,15 +341,15 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.111,
-   "gp": 14
+   "feature": 0.13,
+   "gp": 15
   },
-  "delta": -0.057
+  "delta": -0.038
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 14,
+  "gp": 15,
   "season": "2026-2027"
  },
  "rank": 32,

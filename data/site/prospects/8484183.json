@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 23,
+   "gp": 24,
    "g": 10,
    "a": 11,
    "pts": 21,
-   "pm": 6,
+   "pm": 4,
    "pim": 11,
    "gaa": null,
    "svp": null,
@@ -89,11 +89,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 23,
+     "gp": 24,
      "g": 10,
      "a": 11,
      "pts": 21,
-     "pm": 6,
+     "pm": 4,
      "pim": 11,
      "gaa": null,
      "svp": null,
@@ -298,19 +298,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 23,
+  "gp": 24,
   "g": 10,
   "a": 11,
   "pts": 21,
-  "pgp": 0.913,
-  "lineGp": 23,
-  "nhle": 0.355,
-  "nhlePace": 29.8,
+  "pgp": 0.875,
+  "lineGp": 24,
+  "nhle": 0.34,
+  "nhlePace": 28.6,
   "lines": [
    "AHL"
   ],
-  "feature": 0.3133,
-  "feature1": 0.355,
+  "feature": 0.3033,
+  "feature1": 0.34,
   "featureSeasons": 2
  },
  "league": {
@@ -336,8 +336,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 23,
-   "value": 0.913,
+   "gp": 24,
+   "value": 0.875,
    "percentile": 82.9,
    "percentileAllAges": 85.7,
    "allAgesN": 642
@@ -345,14 +345,14 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 29.8,
+  "expected": 29.3,
   "median": 29.5,
-  "p75": 47.8,
-  "p90": 79.1,
-  "pRegular": 0.62,
+  "p75": 48.6,
+  "p90": 73.7,
+  "pRegular": 0.64,
   "pTopLine": 0.1,
   "pAboveAvg": 0.22,
-  "pElite": 0.04,
+  "pElite": 0.02,
   "poolN": 1122,
   "group": "F",
   "age": 21,
@@ -360,49 +360,19 @@
   "tier": "below average",
   "pCeiling": 0.54,
   "featureBand": [
-   0.269,
-   0.356
+   0.265,
+   0.327
   ],
   "examples": [
    {
-    "name": "Devin Shore",
-    "year": 2012,
-    "pick": 61,
+    "name": "Taylor Beck",
+    "year": 2009,
+    "pick": 70,
     "league": "AHL",
-    "feature": 0.3117,
-    "peak": 46.7,
-    "tier": "below average",
-    "nhlGp": 498
-   },
-   {
-    "name": "Joey Anderson",
-    "year": 2016,
-    "pick": 73,
-    "league": "AHL",
-    "feature": 0.31,
-    "peak": 26.8,
+    "feature": 0.302,
+    "peak": 25.0,
     "tier": "replacement level",
-    "nhlGp": 169
-   },
-   {
-    "name": "Pavel Dorofeyev",
-    "year": 2019,
-    "pick": 79,
-    "league": "AHL",
-    "feature": 0.3117,
-    "peak": 79.1,
-    "tier": "top-line",
-    "nhlGp": 235
-   },
-   {
-    "name": "Morgan Geekie",
-    "year": 2017,
-    "pick": 67,
-    "league": "AHL",
-    "feature": 0.3197,
-    "peak": 83.5,
-    "tier": "top-line",
-    "nhlGp": 418
+    "nhlGp": 92
    },
    {
     "name": "Jordan Weal",
@@ -415,34 +385,64 @@
     "nhlGp": 218
    },
    {
-    "name": "Tomas Tatar",
-    "year": 2009,
-    "pick": 60,
+    "name": "Jan Jen\u00edk",
+    "year": 2018,
+    "pick": 65,
     "league": "AHL",
-    "feature": 0.321,
-    "peak": 90.1,
-    "tier": "elite",
-    "nhlGp": 927
+    "feature": 0.2977,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 24
    },
    {
-    "name": "Taylor Beck",
-    "year": 2009,
-    "pick": 70,
-    "league": "AHL",
-    "feature": 0.302,
-    "peak": 25.0,
-    "tier": "replacement level",
-    "nhlGp": 92
-   },
-   {
-    "name": "Linden Vey",
-    "year": 2009,
-    "pick": 96,
+    "name": "Joey Anderson",
+    "year": 2016,
+    "pick": 73,
     "league": "AHL",
     "feature": 0.31,
-    "peak": 29.7,
+    "peak": 26.8,
+    "tier": "replacement level",
+    "nhlGp": 169
+   },
+   {
+    "name": "Richard P\u00e1nik",
+    "year": 2009,
+    "pick": 52,
+    "league": "AHL",
+    "feature": 0.3017,
+    "peak": 63.3,
+    "tier": "above average",
+    "nhlGp": 521
+   },
+   {
+    "name": "Devin Shore",
+    "year": 2012,
+    "pick": 61,
+    "league": "AHL",
+    "feature": 0.3117,
+    "peak": 46.7,
     "tier": "below average",
-    "nhlGp": 138
+    "nhlGp": 498
+   },
+   {
+    "name": "Lucas Wallmark",
+    "year": 2014,
+    "pick": 97,
+    "league": "AHL",
+    "feature": 0.3023,
+    "peak": 39.1,
+    "tier": "below average",
+    "nhlGp": 187
+   },
+   {
+    "name": "Oscar Lindberg",
+    "year": 2010,
+    "pick": 57,
+    "league": "AHL",
+    "feature": 0.296,
+    "peak": 47.3,
+    "tier": "below average",
+    "nhlGp": 252
    }
   ]
  },
@@ -463,8 +463,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 29.8,
-  "expected": 27.8,
+  "cohortExpected": 29.3,
+  "expected": 27.3,
   "tier": "below average"
  },
  "trajectory": {
@@ -477,19 +477,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.355,
-   "gp": 23
+   "feature": 0.34,
+   "gp": 24
   },
-  "delta": 0.125
+  "delta": 0.11
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 23,
+  "gp": 24,
   "season": "2026-2027"
  },
- "rank": 8,
- "score": 27.8,
+ "rank": 9,
+ "score": 27.3,
  "rankStart": 9,
  "rankStartDate": "2026-10-06"
 }
