@@ -27,7 +27,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 11,
+  "gp": 12,
   "goals": null,
   "assists": null,
   "points": null,
@@ -38,59 +38,59 @@
   "toiPerGame": null,
   "ppPoints": null,
   "wins": 4,
-  "losses": 4,
+  "losses": 5,
   "otLosses": 2,
-  "gaa": 1.883934,
-  "savePct": 0.930403,
+  "gaa": 1.898686,
+  "savePct": 0.927336,
   "shutouts": 2
  },
  "score": {
-  "value": 83.7,
-  "low": 63.5,
-  "high": 93.8,
-  "gsax": 11.5,
-  "xGoals": 30.5,
-  "goals": 19.0,
-  "minutes": 605,
+  "value": 82.8,
+  "low": 62.4,
+  "high": 93.3,
+  "gsax": 10.9,
+  "xGoals": 31.9,
+  "goals": 21.0,
+  "minutes": 664,
   "pool": 48,
   "rank": 5,
   "percentile": 89.6,
-  "reliability": 0.29,
+  "reliability": 0.31,
   "group": "goalies",
   "neighbors": [
    {
     "rank": 3,
-    "name": "Ilya Sorokin",
+    "name": "Jacob Fowler",
     "value": 85.1,
-    "gsax": 12.2,
+    "gsax": 12.0,
     "isMe": false
    },
    {
     "rank": 4,
-    "name": "Jacob Fowler",
-    "value": 84.6,
-    "gsax": 12.0,
+    "name": "Linus Ullmark",
+    "value": 83.6,
+    "gsax": 11.3,
     "isMe": false
    },
    {
     "rank": 5,
     "name": "Daniil Tarasov",
-    "value": 83.7,
-    "gsax": 11.5,
+    "value": 82.8,
+    "gsax": 10.9,
     "isMe": true
    },
    {
     "rank": 6,
-    "name": "Linus Ullmark",
-    "value": 83.1,
-    "gsax": 11.3,
+    "name": "Joel Hofer",
+    "value": 82.7,
+    "gsax": 10.9,
     "isMe": false
    },
    {
     "rank": 7,
-    "name": "Joel Hofer",
-    "value": 82.2,
-    "gsax": 10.9,
+    "name": "Ilya Sorokin",
+    "value": 79.3,
+    "gsax": 9.5,
     "isMe": false
    }
   ],
@@ -100,15 +100,15 @@
   "playerId": 8480193,
   "name": "Daniil Tarasov",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480193.png",
-  "gamesPlayed": 11,
-  "gamesStarted": 9,
+  "gamesPlayed": 12,
+  "gamesStarted": 10,
   "wins": 4,
-  "losses": 4,
+  "losses": 5,
   "otLosses": 2,
-  "savePct": 0.930403,
-  "gaa": 1.883934,
+  "savePct": 0.927336,
+  "gaa": 1.898686,
   "shutouts": 2,
-  "gsax": 11.53,
+  "gsax": 10.92,
   "pctl_gsax": 89.6,
   "qualifiesForPercentiles": true
  },
@@ -255,6 +255,19 @@
    "savePct": 0.961538,
    "shutout": 0,
    "toi": 59.7
+  },
+  {
+   "gameId": 2026020436,
+   "date": "2026-12-01",
+   "opponent": "CGY",
+   "home": true,
+   "started": 1,
+   "decision": "L",
+   "shotsAgainst": 16,
+   "goalsAgainst": 2,
+   "savePct": 0.875,
+   "shutout": 0,
+   "toi": 58.5
   }
  ],
  "gameScore": null,
@@ -265,7 +278,7 @@
  "myComponents": null,
  "hsc": {},
  "note": null,
- "detGames": 11,
+ "detGames": 12,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -278,5 +291,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-01T05:20:46-08:00"
+ "updatedAt": "2026-12-02T05:10:27-08:00"
 }
