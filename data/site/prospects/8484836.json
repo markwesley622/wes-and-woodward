@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 24,
+   "gp": 25,
    "g": 3,
-   "a": 11,
-   "pts": 14,
-   "pm": 1,
+   "a": 12,
+   "pts": 15,
+   "pm": 0,
    "pim": 10,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 3,
-     "a": 11,
-     "pts": 14,
-     "pm": 1,
+     "a": 12,
+     "pts": 15,
+     "pm": 0,
      "pim": 10,
      "gaa": null,
      "svp": null,
@@ -140,19 +140,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 24,
+  "gp": 25,
   "g": 3,
-  "a": 11,
-  "pts": 14,
-  "pgp": 0.583,
-  "lineGp": 24,
-  "nhle": 0.227,
-  "nhlePace": 19.1,
+  "a": 12,
+  "pts": 15,
+  "pgp": 0.6,
+  "lineGp": 25,
+  "nhle": 0.233,
+  "nhlePace": 19.6,
   "lines": [
    "AHL"
   ],
-  "feature": 0.212,
-  "feature1": 0.227,
+  "feature": 0.216,
+  "feature1": 0.233,
   "featureSeasons": 2
  },
  "league": {
@@ -178,8 +178,8 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 44,
-   "gp": 24,
-   "value": 0.5833,
+   "gp": 25,
+   "value": 0.6,
    "percentile": 56.8,
    "percentileAllAges": 62.5,
    "allAgesN": 642
@@ -187,9 +187,9 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 15.2,
+  "expected": 14.2,
   "median": 0.0,
-  "p75": 27.9,
+  "p75": 16.0,
   "p90": 61.1,
   "pRegular": 0.4,
   "pTopLine": 0.06,
@@ -199,53 +199,13 @@
   "group": "F",
   "age": 22,
   "pickWeight": 0.25,
-  "tier": "below average",
-  "pCeiling": 0.26,
+  "tier": "replacement level",
+  "pCeiling": 0.4,
   "featureBand": [
-   0.188,
-   0.235
+   0.192,
+   0.239
   ],
   "examples": [
-   {
-    "name": "William Bitten",
-    "year": 2016,
-    "pick": 70,
-    "league": "AHL",
-    "feature": 0.212,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 4
-   },
-   {
-    "name": "Adam Brooks",
-    "year": 2016,
-    "pick": 92,
-    "league": "AHL",
-    "feature": 0.2133,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 43
-   },
-   {
-    "name": "John Farinacci",
-    "year": 2019,
-    "pick": 76,
-    "league": "AHL",
-    "feature": 0.2067,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
-    "name": "Nate Schnarr",
-    "year": 2017,
-    "pick": 75,
-    "league": "AHL",
-    "feature": 0.207,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Oskar Sundqvist",
     "year": 2012,
@@ -277,14 +237,54 @@
     "nhlGp": 47
    },
    {
-    "name": "Mikhail Vorobyov",
-    "year": 2015,
-    "pick": 104,
+    "name": "Adam Brooks",
+    "year": 2016,
+    "pick": 92,
     "league": "AHL",
-    "feature": 0.2137,
+    "feature": 0.2133,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 35
+    "nhlGp": 43
+   },
+   {
+    "name": "Rem Pitlick",
+    "year": 2016,
+    "pick": 76,
+    "league": "AHL",
+    "feature": 0.2227,
+    "peak": 61.1,
+    "tier": "above average",
+    "nhlGp": 132
+   },
+   {
+    "name": "William Bitten",
+    "year": 2016,
+    "pick": 70,
+    "league": "AHL",
+    "feature": 0.212,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 4
+   },
+   {
+    "name": "John Farinacci",
+    "year": 2019,
+    "pick": 76,
+    "league": "AHL",
+    "feature": 0.2067,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Nate Schnarr",
+    "year": 2017,
+    "pick": 75,
+    "league": "AHL",
+    "feature": 0.207,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -305,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 15.2,
-  "expected": 15.0,
+  "cohortExpected": 14.2,
+  "expected": 14.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -319,19 +319,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.227,
-   "gp": 24
+   "feature": 0.233,
+   "gp": 25
   },
-  "delta": 0.045
+  "delta": 0.051
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 24,
+  "gp": 25,
   "season": "2026-2027"
  },
- "rank": 12,
- "score": 15.0,
+ "rank": 13,
+ "score": 14.1,
  "rankStart": 16,
  "rankStartDate": "2026-10-06"
 }

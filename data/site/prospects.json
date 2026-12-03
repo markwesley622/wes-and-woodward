@@ -1,7 +1,7 @@
 {
  "season": "20262027",
  "seasonGames": 84,
- "built": "2026-12-02",
+ "built": "2026-12-03",
  "cohort": {
   "years": [
    2008,
@@ -49,11 +49,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 22,
+     "gp": 23,
      "g": 7,
      "a": 16,
      "pts": 23,
-     "pm": 8,
+     "pm": 7,
      "pim": 16,
      "gaa": null,
      "svp": null,
@@ -107,11 +107,11 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 22,
+       "gp": 23,
        "g": 7,
        "a": 16,
        "pts": 23,
-       "pm": 8,
+       "pm": 7,
        "pim": 16,
        "gaa": null,
        "svp": null,
@@ -170,19 +170,19 @@
     "table": "AHL",
     "coef": 0.389,
     "team": "Grand Rapids Griffins",
-    "gp": 22,
+    "gp": 23,
     "g": 7,
     "a": 16,
     "pts": 23,
-    "pgp": 1.045,
-    "lineGp": 22,
-    "nhle": 0.407,
-    "nhlePace": 34.2,
+    "pgp": 1.0,
+    "lineGp": 23,
+    "nhle": 0.389,
+    "nhlePace": 32.7,
     "lines": [
      "AHL"
     ],
-    "feature": 0.337,
-    "feature1": 0.407,
+    "feature": 0.325,
+    "feature1": 0.389,
     "featureSeasons": 2
    },
    "league": {
@@ -208,22 +208,22 @@
      "season": "2026-2027",
      "ageBucket": "U21",
      "cohortN": 30,
-     "gp": 22,
-     "value": 1.0455,
-     "percentile": 93.3,
-     "percentileAllAges": 90.5,
+     "gp": 23,
+     "value": 1.0,
+     "percentile": 90.0,
+     "percentileAllAges": 84.9,
      "allAgesN": 642
     }
    },
    "ceiling": {
     "n": 50,
-    "expected": 54.1,
+    "expected": 55.2,
     "median": 62.1,
     "p75": 83.5,
     "p90": 95.7,
-    "pRegular": 0.8,
+    "pRegular": 0.82,
     "pTopLine": 0.42,
-    "pAboveAvg": 0.6,
+    "pAboveAvg": 0.62,
     "pElite": 0.22,
     "poolN": 1305,
     "group": "F",
@@ -237,6 +237,16 @@
     ],
     "examples": [
      {
+      "name": "Kyle Connor",
+      "year": 2015,
+      "pick": 17,
+      "league": "AHL",
+      "feature": 0.3253,
+      "peak": 98.0,
+      "tier": "elite",
+      "nhlGp": 698
+     },
+     {
       "name": "Martin Ne\u010das",
       "year": 2017,
       "pick": 12,
@@ -245,6 +255,16 @@
       "peak": 98.3,
       "tier": "elite",
       "nhlGp": 521
+     },
+     {
+      "name": "Joel Armia",
+      "year": 2011,
+      "pick": 16,
+      "league": "SM-liiga",
+      "feature": 0.3253,
+      "peak": 56.8,
+      "tier": "above average",
+      "nhlGp": 655
      },
      {
       "name": "Jakub Vr\u00e1na",
@@ -257,6 +277,16 @@
       "nhlGp": 406
      },
      {
+      "name": "Filip Forsberg",
+      "year": 2012,
+      "pick": 11,
+      "league": "AHL",
+      "feature": 0.308,
+      "peak": 95.8,
+      "tier": "elite",
+      "nhlGp": 864
+     },
+     {
       "name": "Sven B\u00e4rtschi",
       "year": 2011,
       "pick": 13,
@@ -265,16 +295,6 @@
       "peak": 62.1,
       "tier": "above average",
       "nhlGp": 292
-     },
-     {
-      "name": "Kyle Connor",
-      "year": 2015,
-      "pick": 17,
-      "league": "AHL",
-      "feature": 0.3253,
-      "peak": 98.0,
-      "tier": "elite",
-      "nhlGp": 698
      },
      {
       "name": "Nazem Kadri",
@@ -295,26 +315,6 @@
       "peak": 49.2,
       "tier": "below average",
       "nhlGp": 218
-     },
-     {
-      "name": "Joel Armia",
-      "year": 2011,
-      "pick": 16,
-      "league": "SM-liiga",
-      "feature": 0.3253,
-      "peak": 56.8,
-      "tier": "above average",
-      "nhlGp": 655
-     },
-     {
-      "name": "Colin Wilson",
-      "year": 2008,
-      "pick": 7,
-      "league": "AHL",
-      "feature": 0.3397,
-      "peak": 85.7,
-      "tier": "top-line",
-      "nhlGp": 632
      }
     ]
    },
@@ -335,8 +335,8 @@
     "w": 0.25,
     "sinceDraft": 1,
     "pedigreeExpected": 65.9,
-    "cohortExpected": 54.1,
-    "expected": 57.1,
+    "cohortExpected": 55.2,
+    "expected": 57.9,
     "tier": "above average"
    },
    "trajectory": {
@@ -349,19 +349,19 @@
     "to": {
      "season": "2026-2027",
      "league": "AHL",
-     "feature": 0.407,
-     "gp": 22
+     "feature": 0.389,
+     "gp": 23
     },
-    "delta": 0.21
+    "delta": 0.192
    },
    "nhlSample": null,
    "nhlUsage": null,
    "availability": {
-    "gp": 22,
+    "gp": 23,
     "season": "2026-2027"
    },
    "rank": 1,
-   "score": 57.1,
+   "score": 57.9,
    "rankStart": 1,
    "rankStartDate": "2026-10-06"
   },
@@ -2320,6 +2320,501 @@
    "rankStartDate": "2026-10-06"
   },
   {
+   "epId": "734492",
+   "nhlId": 8484183,
+   "name": "Jesse Kiiskinen",
+   "slug": "jesse-kiiskinen",
+   "group": "F",
+   "position": "RW",
+   "birthDate": "2005-08-23",
+   "age": 21,
+   "height": "6'1\"",
+   "weight": 190,
+   "shoots": "R",
+   "catches": null,
+   "contract": "27/28",
+   "rights": "signed",
+   "draft": {
+    "year": 2023,
+    "overall": 68,
+    "round": 3
+   },
+   "status": {
+    "prospect": true,
+    "rookieEligible": true,
+    "inWindow": true,
+    "window": "draft+3",
+    "draftYear": 2023,
+    "onNhlRoster": false
+   },
+   "scouting": "Father: Ville Kiiskinen",
+   "currentLines": [
+    {
+     "league": "AHL",
+     "team": "Grand Rapids Griffins",
+     "gp": 25,
+     "g": 10,
+     "a": 11,
+     "pts": 21,
+     "pm": 3,
+     "pim": 11,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.389,
+     "status": "rostered"
+    }
+   ],
+   "lastLines": [
+    {
+     "league": "Liiga",
+     "team": "HPK",
+     "gp": 54,
+     "g": 17,
+     "a": 11,
+     "pts": 28,
+     "pm": -4,
+     "pim": 13,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.441,
+     "status": "rostered"
+    },
+    {
+     "league": "AHL",
+     "team": "Grand Rapids Griffins",
+     "gp": 3,
+     "g": 1,
+     "a": 1,
+     "pts": 2,
+     "pm": 1,
+     "pim": 2,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.389,
+     "status": "rostered"
+    }
+   ],
+   "seasons": [
+    {
+     "season": "2026-2027",
+     "lines": [
+      {
+       "league": "AHL",
+       "team": "Grand Rapids Griffins",
+       "gp": 25,
+       "g": 10,
+       "a": 11,
+       "pts": 21,
+       "pm": 3,
+       "pim": 11,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.389,
+       "status": "rostered"
+      }
+     ]
+    },
+    {
+     "season": "2025-2026",
+     "lines": [
+      {
+       "league": "Liiga",
+       "team": "HPK",
+       "gp": 54,
+       "g": 17,
+       "a": 11,
+       "pts": 28,
+       "pm": -4,
+       "pim": 13,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.441,
+       "status": "rostered"
+      },
+      {
+       "league": "AHL",
+       "team": "Grand Rapids Griffins",
+       "gp": 3,
+       "g": 1,
+       "a": 1,
+       "pts": 2,
+       "pm": 1,
+       "pim": 2,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.389,
+       "status": "rostered"
+      }
+     ]
+    },
+    {
+     "season": "2024-2025",
+     "lines": [
+      {
+       "league": "Liiga",
+       "team": "HPK",
+       "gp": 46,
+       "g": 14,
+       "a": 30,
+       "pts": 44,
+       "pm": 6,
+       "pim": 30,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.441,
+       "status": "rostered"
+      },
+      {
+       "league": "International-Jr",
+       "team": "Finland U20 (all)",
+       "gp": 10,
+       "g": 5,
+       "a": 4,
+       "pts": 9,
+       "pm": 0,
+       "pim": 28,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": null,
+       "status": "rostered"
+      },
+      {
+       "league": "International",
+       "team": "Finland (all)",
+       "gp": 9,
+       "g": 0,
+       "a": 1,
+       "pts": 1,
+       "pm": -1,
+       "pim": 4,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": null,
+       "status": "rostered"
+      },
+      {
+       "league": "WJC-20",
+       "team": "Finland U20",
+       "gp": 7,
+       "g": 6,
+       "a": 1,
+       "pts": 7,
+       "pm": -1,
+       "pim": 0,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.269,
+       "status": "rostered"
+      }
+     ]
+    },
+    {
+     "season": "2023-2024",
+     "lines": [
+      {
+       "league": "Liiga",
+       "team": "Pelicans",
+       "gp": 38,
+       "g": 4,
+       "a": 6,
+       "pts": 10,
+       "pm": -1,
+       "pim": 8,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.441,
+       "status": "rostered"
+      },
+      {
+       "league": "U20 SM-sarja",
+       "team": "Pelicans U20",
+       "gp": 8,
+       "g": 14,
+       "a": 7,
+       "pts": 21,
+       "pm": 13,
+       "pim": 6,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.083,
+       "status": "rostered"
+      },
+      {
+       "league": "International-Jr",
+       "team": "Finland U20 (all)",
+       "gp": 8,
+       "g": 2,
+       "a": 2,
+       "pts": 4,
+       "pm": null,
+       "pim": 4,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": null,
+       "status": "rostered"
+      },
+      {
+       "league": "International-Jr",
+       "team": "Finland U19 (all)",
+       "gp": 7,
+       "g": 5,
+       "a": 11,
+       "pts": 16,
+       "pm": null,
+       "pim": 0,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": null,
+       "status": "rostered"
+      }
+     ]
+    }
+   ],
+   "anchor": {
+    "season": "2026-2027",
+    "league": "AHL",
+    "leagueSlug": "ahl",
+    "table": "AHL",
+    "coef": 0.389,
+    "team": "Grand Rapids Griffins",
+    "gp": 25,
+    "g": 10,
+    "a": 11,
+    "pts": 21,
+    "pgp": 0.84,
+    "lineGp": 25,
+    "nhle": 0.327,
+    "nhlePace": 27.5,
+    "lines": [
+     "AHL"
+    ],
+    "feature": 0.2947,
+    "feature1": 0.327,
+    "featureSeasons": 2
+   },
+   "league": {
+    "name": "AHL",
+    "table": "AHL",
+    "coef": 0.389,
+    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
+   },
+   "performance": {
+    "last": {
+     "league": "liiga",
+     "season": "2025-2026",
+     "ageBucket": "U21",
+     "cohortN": 20,
+     "gp": 54,
+     "value": 0.5185,
+     "percentile": 85.0,
+     "percentileAllAges": 83.7,
+     "allAgesN": 442
+    },
+    "current": {
+     "league": "ahl",
+     "season": "2026-2027",
+     "ageBucket": "U22",
+     "cohortN": 41,
+     "gp": 25,
+     "value": 0.84,
+     "percentile": 82.9,
+     "percentileAllAges": 85.2,
+     "allAgesN": 642
+    }
+   },
+   "ceiling": {
+    "n": 50,
+    "expected": 31.0,
+    "median": 29.5,
+    "p75": 52.3,
+    "p90": 83.5,
+    "pRegular": 0.64,
+    "pTopLine": 0.14,
+    "pAboveAvg": 0.26,
+    "pElite": 0.06,
+    "poolN": 1122,
+    "group": "F",
+    "age": 21,
+    "pickWeight": 0.25,
+    "tier": "above average",
+    "pCeiling": 0.26,
+    "featureBand": [
+     0.258,
+     0.327
+    ],
+    "examples": [
+     {
+      "name": "Jan Jen\u00edk",
+      "year": 2018,
+      "pick": 65,
+      "league": "AHL",
+      "feature": 0.2977,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 24
+     },
+     {
+      "name": "Oscar Lindberg",
+      "year": 2010,
+      "pick": 57,
+      "league": "AHL",
+      "feature": 0.296,
+      "peak": 47.3,
+      "tier": "below average",
+      "nhlGp": 252
+     },
+     {
+      "name": "Taylor Beck",
+      "year": 2009,
+      "pick": 70,
+      "league": "AHL",
+      "feature": 0.302,
+      "peak": 25.0,
+      "tier": "replacement level",
+      "nhlGp": 92
+     },
+     {
+      "name": "Jonah Gadjovich",
+      "year": 2017,
+      "pick": 55,
+      "league": "AHL",
+      "feature": 0.2913,
+      "peak": 1.5,
+      "tier": "replacement level",
+      "nhlGp": 170
+     },
+     {
+      "name": "Max Reinhart",
+      "year": 2010,
+      "pick": 64,
+      "league": "AHL",
+      "feature": 0.2863,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 23
+     },
+     {
+      "name": "Carl Grundstr\u00f6m",
+      "year": 2016,
+      "pick": 57,
+      "league": "AHL",
+      "feature": 0.288,
+      "peak": 30.5,
+      "tier": "below average",
+      "nhlGp": 343
+     },
+     {
+      "name": "Nick Shore",
+      "year": 2011,
+      "pick": 82,
+      "league": "AHL",
+      "feature": 0.2883,
+      "peak": 28.7,
+      "tier": "below average",
+      "nhlGp": 299
+     },
+     {
+      "name": "Jordan Weal",
+      "year": 2010,
+      "pick": 70,
+      "league": "AHL",
+      "feature": 0.3067,
+      "peak": 27.9,
+      "tier": "below average",
+      "nhlGp": 218
+     }
+    ]
+   },
+   "pedigree": {
+    "n": 371,
+    "expected": 13.4,
+    "median": 0.0,
+    "p75": 10.8,
+    "p90": 54.8,
+    "pRegular": 0.29,
+    "pTopLine": 0.07,
+    "pAboveAvg": 0.13,
+    "pElite": 0.02,
+    "band": "65-120",
+    "group": "F"
+   },
+   "blend": {
+    "w": 0.125,
+    "sinceDraft": 3,
+    "pedigreeExpected": 13.4,
+    "cohortExpected": 31.0,
+    "expected": 28.8,
+    "tier": "below average"
+   },
+   "trajectory": {
+    "from": {
+     "season": "2025-2026",
+     "league": "Liiga",
+     "feature": 0.23,
+     "gp": 54
+    },
+    "to": {
+     "season": "2026-2027",
+     "league": "AHL",
+     "feature": 0.327,
+     "gp": 25
+    },
+    "delta": 0.097
+   },
+   "nhlSample": null,
+   "nhlUsage": null,
+   "availability": {
+    "gp": 25,
+    "season": "2026-2027"
+   },
+   "rank": 7,
+   "score": 28.8,
+   "rankStart": 9,
+   "rankStartDate": "2026-10-06"
+  },
+  {
    "epId": "874040",
    "nhlId": 8485568,
    "name": "Michal Pradel",
@@ -2672,7 +3167,7 @@
     "gp": 38,
     "season": "2025-2026"
    },
-   "rank": 7,
+   "rank": 8,
    "score": 28.6,
    "rankStart": 7,
    "rankStartDate": "2026-10-06"
@@ -3008,504 +3503,9 @@
     "gp": 36,
     "season": "2025-2026"
    },
-   "rank": 8,
+   "rank": 9,
    "score": 27.7,
    "rankStart": 8,
-   "rankStartDate": "2026-10-06"
-  },
-  {
-   "epId": "734492",
-   "nhlId": 8484183,
-   "name": "Jesse Kiiskinen",
-   "slug": "jesse-kiiskinen",
-   "group": "F",
-   "position": "RW",
-   "birthDate": "2005-08-23",
-   "age": 21,
-   "height": "6'1\"",
-   "weight": 190,
-   "shoots": "R",
-   "catches": null,
-   "contract": "27/28",
-   "rights": "signed",
-   "draft": {
-    "year": 2023,
-    "overall": 68,
-    "round": 3
-   },
-   "status": {
-    "prospect": true,
-    "rookieEligible": true,
-    "inWindow": true,
-    "window": "draft+3",
-    "draftYear": 2023,
-    "onNhlRoster": false
-   },
-   "scouting": "Father: Ville Kiiskinen",
-   "currentLines": [
-    {
-     "league": "AHL",
-     "team": "Grand Rapids Griffins",
-     "gp": 24,
-     "g": 10,
-     "a": 11,
-     "pts": 21,
-     "pm": 4,
-     "pim": 11,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.389,
-     "status": "rostered"
-    }
-   ],
-   "lastLines": [
-    {
-     "league": "Liiga",
-     "team": "HPK",
-     "gp": 54,
-     "g": 17,
-     "a": 11,
-     "pts": 28,
-     "pm": -4,
-     "pim": 13,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.441,
-     "status": "rostered"
-    },
-    {
-     "league": "AHL",
-     "team": "Grand Rapids Griffins",
-     "gp": 3,
-     "g": 1,
-     "a": 1,
-     "pts": 2,
-     "pm": 1,
-     "pim": 2,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.389,
-     "status": "rostered"
-    }
-   ],
-   "seasons": [
-    {
-     "season": "2026-2027",
-     "lines": [
-      {
-       "league": "AHL",
-       "team": "Grand Rapids Griffins",
-       "gp": 24,
-       "g": 10,
-       "a": 11,
-       "pts": 21,
-       "pm": 4,
-       "pim": 11,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.389,
-       "status": "rostered"
-      }
-     ]
-    },
-    {
-     "season": "2025-2026",
-     "lines": [
-      {
-       "league": "Liiga",
-       "team": "HPK",
-       "gp": 54,
-       "g": 17,
-       "a": 11,
-       "pts": 28,
-       "pm": -4,
-       "pim": 13,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.441,
-       "status": "rostered"
-      },
-      {
-       "league": "AHL",
-       "team": "Grand Rapids Griffins",
-       "gp": 3,
-       "g": 1,
-       "a": 1,
-       "pts": 2,
-       "pm": 1,
-       "pim": 2,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.389,
-       "status": "rostered"
-      }
-     ]
-    },
-    {
-     "season": "2024-2025",
-     "lines": [
-      {
-       "league": "Liiga",
-       "team": "HPK",
-       "gp": 46,
-       "g": 14,
-       "a": 30,
-       "pts": 44,
-       "pm": 6,
-       "pim": 30,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.441,
-       "status": "rostered"
-      },
-      {
-       "league": "International-Jr",
-       "team": "Finland U20 (all)",
-       "gp": 10,
-       "g": 5,
-       "a": 4,
-       "pts": 9,
-       "pm": 0,
-       "pim": 28,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": null,
-       "status": "rostered"
-      },
-      {
-       "league": "International",
-       "team": "Finland (all)",
-       "gp": 9,
-       "g": 0,
-       "a": 1,
-       "pts": 1,
-       "pm": -1,
-       "pim": 4,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": null,
-       "status": "rostered"
-      },
-      {
-       "league": "WJC-20",
-       "team": "Finland U20",
-       "gp": 7,
-       "g": 6,
-       "a": 1,
-       "pts": 7,
-       "pm": -1,
-       "pim": 0,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.269,
-       "status": "rostered"
-      }
-     ]
-    },
-    {
-     "season": "2023-2024",
-     "lines": [
-      {
-       "league": "Liiga",
-       "team": "Pelicans",
-       "gp": 38,
-       "g": 4,
-       "a": 6,
-       "pts": 10,
-       "pm": -1,
-       "pim": 8,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.441,
-       "status": "rostered"
-      },
-      {
-       "league": "U20 SM-sarja",
-       "team": "Pelicans U20",
-       "gp": 8,
-       "g": 14,
-       "a": 7,
-       "pts": 21,
-       "pm": 13,
-       "pim": 6,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.083,
-       "status": "rostered"
-      },
-      {
-       "league": "International-Jr",
-       "team": "Finland U20 (all)",
-       "gp": 8,
-       "g": 2,
-       "a": 2,
-       "pts": 4,
-       "pm": null,
-       "pim": 4,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": null,
-       "status": "rostered"
-      },
-      {
-       "league": "International-Jr",
-       "team": "Finland U19 (all)",
-       "gp": 7,
-       "g": 5,
-       "a": 11,
-       "pts": 16,
-       "pm": null,
-       "pim": 0,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": null,
-       "status": "rostered"
-      }
-     ]
-    }
-   ],
-   "anchor": {
-    "season": "2026-2027",
-    "league": "AHL",
-    "leagueSlug": "ahl",
-    "table": "AHL",
-    "coef": 0.389,
-    "team": "Grand Rapids Griffins",
-    "gp": 24,
-    "g": 10,
-    "a": 11,
-    "pts": 21,
-    "pgp": 0.875,
-    "lineGp": 24,
-    "nhle": 0.34,
-    "nhlePace": 28.6,
-    "lines": [
-     "AHL"
-    ],
-    "feature": 0.3033,
-    "feature1": 0.34,
-    "featureSeasons": 2
-   },
-   "league": {
-    "name": "AHL",
-    "table": "AHL",
-    "coef": 0.389,
-    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
-   },
-   "performance": {
-    "last": {
-     "league": "liiga",
-     "season": "2025-2026",
-     "ageBucket": "U21",
-     "cohortN": 20,
-     "gp": 54,
-     "value": 0.5185,
-     "percentile": 85.0,
-     "percentileAllAges": 83.7,
-     "allAgesN": 442
-    },
-    "current": {
-     "league": "ahl",
-     "season": "2026-2027",
-     "ageBucket": "U22",
-     "cohortN": 41,
-     "gp": 24,
-     "value": 0.875,
-     "percentile": 82.9,
-     "percentileAllAges": 85.7,
-     "allAgesN": 642
-    }
-   },
-   "ceiling": {
-    "n": 50,
-    "expected": 29.3,
-    "median": 29.5,
-    "p75": 48.6,
-    "p90": 73.7,
-    "pRegular": 0.64,
-    "pTopLine": 0.1,
-    "pAboveAvg": 0.22,
-    "pElite": 0.02,
-    "poolN": 1122,
-    "group": "F",
-    "age": 21,
-    "pickWeight": 0.25,
-    "tier": "below average",
-    "pCeiling": 0.54,
-    "featureBand": [
-     0.265,
-     0.327
-    ],
-    "examples": [
-     {
-      "name": "Taylor Beck",
-      "year": 2009,
-      "pick": 70,
-      "league": "AHL",
-      "feature": 0.302,
-      "peak": 25.0,
-      "tier": "replacement level",
-      "nhlGp": 92
-     },
-     {
-      "name": "Jordan Weal",
-      "year": 2010,
-      "pick": 70,
-      "league": "AHL",
-      "feature": 0.3067,
-      "peak": 27.9,
-      "tier": "below average",
-      "nhlGp": 218
-     },
-     {
-      "name": "Jan Jen\u00edk",
-      "year": 2018,
-      "pick": 65,
-      "league": "AHL",
-      "feature": 0.2977,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 24
-     },
-     {
-      "name": "Joey Anderson",
-      "year": 2016,
-      "pick": 73,
-      "league": "AHL",
-      "feature": 0.31,
-      "peak": 26.8,
-      "tier": "replacement level",
-      "nhlGp": 169
-     },
-     {
-      "name": "Richard P\u00e1nik",
-      "year": 2009,
-      "pick": 52,
-      "league": "AHL",
-      "feature": 0.3017,
-      "peak": 63.3,
-      "tier": "above average",
-      "nhlGp": 521
-     },
-     {
-      "name": "Devin Shore",
-      "year": 2012,
-      "pick": 61,
-      "league": "AHL",
-      "feature": 0.3117,
-      "peak": 46.7,
-      "tier": "below average",
-      "nhlGp": 498
-     },
-     {
-      "name": "Lucas Wallmark",
-      "year": 2014,
-      "pick": 97,
-      "league": "AHL",
-      "feature": 0.3023,
-      "peak": 39.1,
-      "tier": "below average",
-      "nhlGp": 187
-     },
-     {
-      "name": "Oscar Lindberg",
-      "year": 2010,
-      "pick": 57,
-      "league": "AHL",
-      "feature": 0.296,
-      "peak": 47.3,
-      "tier": "below average",
-      "nhlGp": 252
-     }
-    ]
-   },
-   "pedigree": {
-    "n": 371,
-    "expected": 13.4,
-    "median": 0.0,
-    "p75": 10.8,
-    "p90": 54.8,
-    "pRegular": 0.29,
-    "pTopLine": 0.07,
-    "pAboveAvg": 0.13,
-    "pElite": 0.02,
-    "band": "65-120",
-    "group": "F"
-   },
-   "blend": {
-    "w": 0.125,
-    "sinceDraft": 3,
-    "pedigreeExpected": 13.4,
-    "cohortExpected": 29.3,
-    "expected": 27.3,
-    "tier": "below average"
-   },
-   "trajectory": {
-    "from": {
-     "season": "2025-2026",
-     "league": "Liiga",
-     "feature": 0.23,
-     "gp": 54
-    },
-    "to": {
-     "season": "2026-2027",
-     "league": "AHL",
-     "feature": 0.34,
-     "gp": 24
-    },
-    "delta": 0.11
-   },
-   "nhlSample": null,
-   "nhlUsage": null,
-   "availability": {
-    "gp": 24,
-    "season": "2026-2027"
-   },
-   "rank": 9,
-   "score": 27.3,
-   "rankStart": 9,
    "rankStartDate": "2026-10-06"
   },
   {
@@ -4119,343 +4119,6 @@
    "rankStartDate": "2026-10-06"
   },
   {
-   "epId": "593187",
-   "nhlId": 8484836,
-   "name": "Ond\u0159ej Becher",
-   "slug": "ondrej-becher",
-   "group": "F",
-   "position": "C/W",
-   "birthDate": "2004-02-22",
-   "age": 22,
-   "height": "6'1\"",
-   "weight": 187,
-   "shoots": "L",
-   "catches": null,
-   "contract": "26/27",
-   "rights": "signed",
-   "draft": {
-    "year": 2024,
-    "overall": 80,
-    "round": 3
-   },
-   "status": {
-    "prospect": true,
-    "rookieEligible": true,
-    "inWindow": true,
-    "window": "draft+2",
-    "draftYear": 2024,
-    "onNhlRoster": false
-   },
-   "scouting": "With a combination of dynamic transition skills and off-puck details, Becher is a consistent contributor. In transition, he works give-and-gos, attacks on angles, uses the trailer, and delays as defenders close. -EliteProspects 2024 NHL Draft Guide",
-   "currentLines": [
-    {
-     "league": "AHL",
-     "team": "Grand Rapids Griffins",
-     "gp": 24,
-     "g": 3,
-     "a": 11,
-     "pts": 14,
-     "pm": 1,
-     "pim": 10,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.389,
-     "status": "rostered"
-    }
-   ],
-   "lastLines": [
-    {
-     "league": "AHL",
-     "team": "Grand Rapids Griffins",
-     "gp": 60,
-     "g": 9,
-     "a": 19,
-     "pts": 28,
-     "pm": 5,
-     "pim": 42,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.389,
-     "status": "rostered"
-    }
-   ],
-   "seasons": [
-    {
-     "season": "2026-2027",
-     "lines": [
-      {
-       "league": "AHL",
-       "team": "Grand Rapids Griffins",
-       "gp": 24,
-       "g": 3,
-       "a": 11,
-       "pts": 14,
-       "pm": 1,
-       "pim": 10,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.389,
-       "status": "rostered"
-      }
-     ]
-    },
-    {
-     "season": "2025-2026",
-     "lines": [
-      {
-       "league": "AHL",
-       "team": "Grand Rapids Griffins",
-       "gp": 60,
-       "g": 9,
-       "a": 19,
-       "pts": 28,
-       "pm": 5,
-       "pim": 42,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.389,
-       "status": "rostered"
-      }
-     ]
-    },
-    {
-     "season": "2024-2025",
-     "lines": [
-      {
-       "league": "AHL",
-       "team": "Grand Rapids Griffins",
-       "gp": 59,
-       "g": 10,
-       "a": 10,
-       "pts": 20,
-       "pm": -15,
-       "pim": 8,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.389,
-       "status": "rostered"
-      }
-     ]
-    }
-   ],
-   "anchor": {
-    "season": "2026-2027",
-    "league": "AHL",
-    "leagueSlug": "ahl",
-    "table": "AHL",
-    "coef": 0.389,
-    "team": "Grand Rapids Griffins",
-    "gp": 24,
-    "g": 3,
-    "a": 11,
-    "pts": 14,
-    "pgp": 0.583,
-    "lineGp": 24,
-    "nhle": 0.227,
-    "nhlePace": 19.1,
-    "lines": [
-     "AHL"
-    ],
-    "feature": 0.212,
-    "feature1": 0.227,
-    "featureSeasons": 2
-   },
-   "league": {
-    "name": "AHL",
-    "table": "AHL",
-    "coef": 0.389,
-    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
-   },
-   "performance": {
-    "last": {
-     "league": "ahl",
-     "season": "2025-2026",
-     "ageBucket": "U22",
-     "cohortN": 57,
-     "gp": 60,
-     "value": 0.4667,
-     "percentile": 54.4,
-     "percentileAllAges": 53.6,
-     "allAgesN": 944
-    },
-    "current": {
-     "league": "ahl",
-     "season": "2026-2027",
-     "ageBucket": "U23",
-     "cohortN": 44,
-     "gp": 24,
-     "value": 0.5833,
-     "percentile": 56.8,
-     "percentileAllAges": 62.5,
-     "allAgesN": 642
-    }
-   },
-   "ceiling": {
-    "n": 50,
-    "expected": 15.2,
-    "median": 0.0,
-    "p75": 27.9,
-    "p90": 61.1,
-    "pRegular": 0.4,
-    "pTopLine": 0.06,
-    "pAboveAvg": 0.1,
-    "pElite": 0.02,
-    "poolN": 1006,
-    "group": "F",
-    "age": 22,
-    "pickWeight": 0.25,
-    "tier": "below average",
-    "pCeiling": 0.26,
-    "featureBand": [
-     0.188,
-     0.235
-    ],
-    "examples": [
-     {
-      "name": "William Bitten",
-      "year": 2016,
-      "pick": 70,
-      "league": "AHL",
-      "feature": 0.212,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 4
-     },
-     {
-      "name": "Adam Brooks",
-      "year": 2016,
-      "pick": 92,
-      "league": "AHL",
-      "feature": 0.2133,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 43
-     },
-     {
-      "name": "John Farinacci",
-      "year": 2019,
-      "pick": 76,
-      "league": "AHL",
-      "feature": 0.2067,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 1
-     },
-     {
-      "name": "Nate Schnarr",
-      "year": 2017,
-      "pick": 75,
-      "league": "AHL",
-      "feature": 0.207,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Oskar Sundqvist",
-      "year": 2012,
-      "pick": 81,
-      "league": "AHL",
-      "feature": 0.2193,
-      "peak": 47.4,
-      "tier": "below average",
-      "nhlGp": 545
-     },
-     {
-      "name": "Tommy Novak",
-      "year": 2015,
-      "pick": 85,
-      "league": "AHL",
-      "feature": 0.2177,
-      "peak": 82.8,
-      "tier": "top-line",
-      "nhlGp": 288
-     },
-     {
-      "name": "Nicholas Baptiste",
-      "year": 2013,
-      "pick": 69,
-      "league": "AHL",
-      "feature": 0.2163,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 47
-     },
-     {
-      "name": "Mikhail Vorobyov",
-      "year": 2015,
-      "pick": 104,
-      "league": "AHL",
-      "feature": 0.2137,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 35
-     }
-    ]
-   },
-   "pedigree": {
-    "n": 371,
-    "expected": 13.4,
-    "median": 0.0,
-    "p75": 10.8,
-    "p90": 54.8,
-    "pRegular": 0.29,
-    "pTopLine": 0.07,
-    "pAboveAvg": 0.13,
-    "pElite": 0.02,
-    "band": "65-120",
-    "group": "F"
-   },
-   "blend": {
-    "w": 0.125,
-    "sinceDraft": 2,
-    "pedigreeExpected": 13.4,
-    "cohortExpected": 15.2,
-    "expected": 15.0,
-    "tier": "replacement level"
-   },
-   "trajectory": {
-    "from": {
-     "season": "2025-2026",
-     "league": "AHL",
-     "feature": 0.182,
-     "gp": 60
-    },
-    "to": {
-     "season": "2026-2027",
-     "league": "AHL",
-     "feature": 0.227,
-     "gp": 24
-    },
-    "delta": 0.045
-   },
-   "nhlSample": null,
-   "nhlUsage": null,
-   "availability": {
-    "gp": 24,
-    "season": "2026-2027"
-   },
-   "rank": 12,
-   "score": 15.0,
-   "rankStart": 16,
-   "rankStartDate": "2026-10-06"
-  },
-  {
    "epId": "506333",
    "nhlId": 8483459,
    "name": "Dylan James",
@@ -4488,11 +4151,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 6,
      "a": 8,
      "pts": 14,
-     "pm": 3,
+     "pm": 4,
      "pim": 15,
      "gaa": null,
      "svp": null,
@@ -4546,11 +4209,11 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 24,
+       "gp": 25,
        "g": 6,
        "a": 8,
        "pts": 14,
-       "pm": 3,
+       "pm": 4,
        "pim": 15,
        "gaa": null,
        "svp": null,
@@ -4675,19 +4338,19 @@
     "table": "AHL",
     "coef": 0.389,
     "team": "Grand Rapids Griffins",
-    "gp": 24,
+    "gp": 25,
     "g": 6,
     "a": 8,
     "pts": 14,
-    "pgp": 0.583,
-    "lineGp": 24,
-    "nhle": 0.227,
-    "nhlePace": 19.1,
+    "pgp": 0.56,
+    "lineGp": 25,
+    "nhle": 0.218,
+    "nhlePace": 18.3,
     "lines": [
      "AHL"
     ],
-    "feature": 0.2067,
-    "feature1": 0.227,
+    "feature": 0.2007,
+    "feature1": 0.218,
     "featureSeasons": 2
    },
    "league": {
@@ -4713,34 +4376,54 @@
      "season": "2026-2027",
      "ageBucket": "U24",
      "cohortN": 52,
-     "gp": 24,
-     "value": 0.5833,
+     "gp": 25,
+     "value": 0.56,
      "percentile": 59.6,
-     "percentileAllAges": 62.6,
+     "percentileAllAges": 61.4,
      "allAgesN": 642
     }
    },
    "ceiling": {
     "n": 50,
-    "expected": 13.2,
+    "expected": 12.8,
     "median": 0.0,
-    "p75": 21.8,
-    "p90": 48.2,
-    "pRegular": 0.4,
-    "pTopLine": 0.02,
-    "pAboveAvg": 0.08,
-    "pElite": 0.0,
+    "p75": 15.7,
+    "p90": 51.7,
+    "pRegular": 0.38,
+    "pTopLine": 0.04,
+    "pAboveAvg": 0.1,
+    "pElite": 0.02,
     "poolN": 1006,
     "group": "F",
     "age": 22,
     "pickWeight": 0.25,
     "tier": "replacement level",
-    "pCeiling": 0.4,
+    "pCeiling": 0.38,
     "featureBand": [
-     0.178,
-     0.239
+     0.175,
+     0.222
     ],
     "examples": [
+     {
+      "name": "Akil Thomas",
+      "year": 2018,
+      "pick": 51,
+      "league": "AHL",
+      "feature": 0.2013,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 32
+     },
+     {
+      "name": "Maxime Sauv\u00e9",
+      "year": 2008,
+      "pick": 47,
+      "league": "AHL",
+      "feature": 0.197,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 1
+     },
      {
       "name": "Nicolas Aub\u00e9-Kubel",
       "year": 2014,
@@ -4750,6 +4433,26 @@
       "peak": 44.5,
       "tier": "below average",
       "nhlGp": 310
+     },
+     {
+      "name": "Lucas Lessio",
+      "year": 2011,
+      "pick": 56,
+      "league": "AHL",
+      "feature": 0.201,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 41
+     },
+     {
+      "name": "Connor Brickley",
+      "year": 2010,
+      "pick": 50,
+      "league": "AHL",
+      "feature": 0.1953,
+      "peak": 21.8,
+      "tier": "replacement level",
+      "nhlGp": 81
      },
      {
       "name": "Justin Bailey",
@@ -4762,64 +4465,24 @@
       "nhlGp": 141
      },
      {
-      "name": "Nic Kerdiles",
-      "year": 2012,
-      "pick": 36,
+      "name": "Nicklas Jensen",
+      "year": 2011,
+      "pick": 29,
       "league": "AHL",
-      "feature": 0.2163,
+      "feature": 0.198,
       "peak": null,
       "tier": "did not stick",
-      "nhlGp": 3
+      "nhlGp": 31
      },
      {
-      "name": "Laurent Dauphin",
-      "year": 2013,
-      "pick": 39,
+      "name": "Isaac Ratcliffe",
+      "year": 2017,
+      "pick": 35,
       "league": "AHL",
-      "feature": 0.2193,
+      "feature": 0.191,
       "peak": null,
       "tier": "did not stick",
-      "nhlGp": 94
-     },
-     {
-      "name": "Luke Adam",
-      "year": 2008,
-      "pick": 44,
-      "league": "AHL",
-      "feature": 0.217,
-      "peak": 43.3,
-      "tier": "below average",
-      "nhlGp": 90
-     },
-     {
-      "name": "Akil Thomas",
-      "year": 2018,
-      "pick": 51,
-      "league": "AHL",
-      "feature": 0.2013,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 32
-     },
-     {
-      "name": "Carl Klingberg",
-      "year": 2009,
-      "pick": 34,
-      "league": "AHL",
-      "feature": 0.2153,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 12
-     },
-     {
-      "name": "Maxime Sauv\u00e9",
-      "year": 2008,
-      "pick": 47,
-      "league": "AHL",
-      "feature": 0.197,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 1
+      "nhlGp": 10
      }
     ]
    },
@@ -4840,8 +4503,8 @@
     "w": 0.125,
     "sinceDraft": 4,
     "pedigreeExpected": 23.7,
-    "cohortExpected": 13.2,
-    "expected": 14.5,
+    "cohortExpected": 12.8,
+    "expected": 14.2,
     "tier": "replacement level"
    },
    "trajectory": {
@@ -4854,20 +4517,357 @@
     "to": {
      "season": "2026-2027",
      "league": "AHL",
-     "feature": 0.227,
-     "gp": 24
+     "feature": 0.218,
+     "gp": 25
     },
-    "delta": 0.061
+    "delta": 0.052
    },
    "nhlSample": null,
    "nhlUsage": null,
    "availability": {
-    "gp": 24,
+    "gp": 25,
+    "season": "2026-2027"
+   },
+   "rank": 12,
+   "score": 14.2,
+   "rankStart": 20,
+   "rankStartDate": "2026-10-06"
+  },
+  {
+   "epId": "593187",
+   "nhlId": 8484836,
+   "name": "Ond\u0159ej Becher",
+   "slug": "ondrej-becher",
+   "group": "F",
+   "position": "C/W",
+   "birthDate": "2004-02-22",
+   "age": 22,
+   "height": "6'1\"",
+   "weight": 187,
+   "shoots": "L",
+   "catches": null,
+   "contract": "26/27",
+   "rights": "signed",
+   "draft": {
+    "year": 2024,
+    "overall": 80,
+    "round": 3
+   },
+   "status": {
+    "prospect": true,
+    "rookieEligible": true,
+    "inWindow": true,
+    "window": "draft+2",
+    "draftYear": 2024,
+    "onNhlRoster": false
+   },
+   "scouting": "With a combination of dynamic transition skills and off-puck details, Becher is a consistent contributor. In transition, he works give-and-gos, attacks on angles, uses the trailer, and delays as defenders close. -EliteProspects 2024 NHL Draft Guide",
+   "currentLines": [
+    {
+     "league": "AHL",
+     "team": "Grand Rapids Griffins",
+     "gp": 25,
+     "g": 3,
+     "a": 12,
+     "pts": 15,
+     "pm": 0,
+     "pim": 10,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.389,
+     "status": "rostered"
+    }
+   ],
+   "lastLines": [
+    {
+     "league": "AHL",
+     "team": "Grand Rapids Griffins",
+     "gp": 60,
+     "g": 9,
+     "a": 19,
+     "pts": 28,
+     "pm": 5,
+     "pim": 42,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.389,
+     "status": "rostered"
+    }
+   ],
+   "seasons": [
+    {
+     "season": "2026-2027",
+     "lines": [
+      {
+       "league": "AHL",
+       "team": "Grand Rapids Griffins",
+       "gp": 25,
+       "g": 3,
+       "a": 12,
+       "pts": 15,
+       "pm": 0,
+       "pim": 10,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.389,
+       "status": "rostered"
+      }
+     ]
+    },
+    {
+     "season": "2025-2026",
+     "lines": [
+      {
+       "league": "AHL",
+       "team": "Grand Rapids Griffins",
+       "gp": 60,
+       "g": 9,
+       "a": 19,
+       "pts": 28,
+       "pm": 5,
+       "pim": 42,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.389,
+       "status": "rostered"
+      }
+     ]
+    },
+    {
+     "season": "2024-2025",
+     "lines": [
+      {
+       "league": "AHL",
+       "team": "Grand Rapids Griffins",
+       "gp": 59,
+       "g": 10,
+       "a": 10,
+       "pts": 20,
+       "pm": -15,
+       "pim": 8,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.389,
+       "status": "rostered"
+      }
+     ]
+    }
+   ],
+   "anchor": {
+    "season": "2026-2027",
+    "league": "AHL",
+    "leagueSlug": "ahl",
+    "table": "AHL",
+    "coef": 0.389,
+    "team": "Grand Rapids Griffins",
+    "gp": 25,
+    "g": 3,
+    "a": 12,
+    "pts": 15,
+    "pgp": 0.6,
+    "lineGp": 25,
+    "nhle": 0.233,
+    "nhlePace": 19.6,
+    "lines": [
+     "AHL"
+    ],
+    "feature": 0.216,
+    "feature1": 0.233,
+    "featureSeasons": 2
+   },
+   "league": {
+    "name": "AHL",
+    "table": "AHL",
+    "coef": 0.389,
+    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
+   },
+   "performance": {
+    "last": {
+     "league": "ahl",
+     "season": "2025-2026",
+     "ageBucket": "U22",
+     "cohortN": 57,
+     "gp": 60,
+     "value": 0.4667,
+     "percentile": 54.4,
+     "percentileAllAges": 53.6,
+     "allAgesN": 944
+    },
+    "current": {
+     "league": "ahl",
+     "season": "2026-2027",
+     "ageBucket": "U23",
+     "cohortN": 44,
+     "gp": 25,
+     "value": 0.6,
+     "percentile": 56.8,
+     "percentileAllAges": 62.5,
+     "allAgesN": 642
+    }
+   },
+   "ceiling": {
+    "n": 50,
+    "expected": 14.2,
+    "median": 0.0,
+    "p75": 16.0,
+    "p90": 61.1,
+    "pRegular": 0.4,
+    "pTopLine": 0.06,
+    "pAboveAvg": 0.1,
+    "pElite": 0.02,
+    "poolN": 1006,
+    "group": "F",
+    "age": 22,
+    "pickWeight": 0.25,
+    "tier": "replacement level",
+    "pCeiling": 0.4,
+    "featureBand": [
+     0.192,
+     0.239
+    ],
+    "examples": [
+     {
+      "name": "Oskar Sundqvist",
+      "year": 2012,
+      "pick": 81,
+      "league": "AHL",
+      "feature": 0.2193,
+      "peak": 47.4,
+      "tier": "below average",
+      "nhlGp": 545
+     },
+     {
+      "name": "Tommy Novak",
+      "year": 2015,
+      "pick": 85,
+      "league": "AHL",
+      "feature": 0.2177,
+      "peak": 82.8,
+      "tier": "top-line",
+      "nhlGp": 288
+     },
+     {
+      "name": "Nicholas Baptiste",
+      "year": 2013,
+      "pick": 69,
+      "league": "AHL",
+      "feature": 0.2163,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 47
+     },
+     {
+      "name": "Adam Brooks",
+      "year": 2016,
+      "pick": 92,
+      "league": "AHL",
+      "feature": 0.2133,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 43
+     },
+     {
+      "name": "Rem Pitlick",
+      "year": 2016,
+      "pick": 76,
+      "league": "AHL",
+      "feature": 0.2227,
+      "peak": 61.1,
+      "tier": "above average",
+      "nhlGp": 132
+     },
+     {
+      "name": "William Bitten",
+      "year": 2016,
+      "pick": 70,
+      "league": "AHL",
+      "feature": 0.212,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 4
+     },
+     {
+      "name": "John Farinacci",
+      "year": 2019,
+      "pick": 76,
+      "league": "AHL",
+      "feature": 0.2067,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 1
+     },
+     {
+      "name": "Nate Schnarr",
+      "year": 2017,
+      "pick": 75,
+      "league": "AHL",
+      "feature": 0.207,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     }
+    ]
+   },
+   "pedigree": {
+    "n": 371,
+    "expected": 13.4,
+    "median": 0.0,
+    "p75": 10.8,
+    "p90": 54.8,
+    "pRegular": 0.29,
+    "pTopLine": 0.07,
+    "pAboveAvg": 0.13,
+    "pElite": 0.02,
+    "band": "65-120",
+    "group": "F"
+   },
+   "blend": {
+    "w": 0.125,
+    "sinceDraft": 2,
+    "pedigreeExpected": 13.4,
+    "cohortExpected": 14.2,
+    "expected": 14.1,
+    "tier": "replacement level"
+   },
+   "trajectory": {
+    "from": {
+     "season": "2025-2026",
+     "league": "AHL",
+     "feature": 0.182,
+     "gp": 60
+    },
+    "to": {
+     "season": "2026-2027",
+     "league": "AHL",
+     "feature": 0.233,
+     "gp": 25
+    },
+    "delta": 0.051
+   },
+   "nhlSample": null,
+   "nhlUsage": null,
+   "availability": {
+    "gp": 25,
     "season": "2026-2027"
    },
    "rank": 13,
-   "score": 14.5,
-   "rankStart": 20,
+   "score": 14.1,
+   "rankStart": 16,
    "rankStartDate": "2026-10-06"
   },
   {
@@ -5266,7 +5266,7 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 4,
      "a": 4,
      "pts": 8,
@@ -5307,7 +5307,7 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 24,
+       "gp": 25,
        "g": 4,
        "a": 4,
        "pts": 8,
@@ -5465,19 +5465,19 @@
     "table": "AHL",
     "coef": 0.389,
     "team": "Grand Rapids Griffins",
-    "gp": 24,
+    "gp": 25,
     "g": 4,
     "a": 4,
     "pts": 8,
-    "pgp": 0.333,
-    "lineGp": 24,
-    "nhle": 0.13,
-    "nhlePace": 10.9,
+    "pgp": 0.32,
+    "lineGp": 25,
+    "nhle": 0.124,
+    "nhlePace": 10.4,
     "lines": [
      "AHL"
     ],
-    "feature": 0.1497,
-    "feature1": 0.13,
+    "feature": 0.1457,
+    "feature1": 0.124,
     "featureSeasons": 2
    },
    "league": {
@@ -5503,8 +5503,8 @@
      "season": "2026-2027",
      "ageBucket": "U22",
      "cohortN": 41,
-     "gp": 24,
-     "value": 0.3333,
+     "gp": 25,
+     "value": 0.32,
      "percentile": 48.8,
      "percentileAllAges": 39.1,
      "allAgesN": 642
@@ -5512,7 +5512,7 @@
    },
    "ceiling": {
     "n": 50,
-    "expected": 9.4,
+    "expected": 9.1,
     "median": 0.0,
     "p75": 8.4,
     "p90": 37.9,
@@ -5527,8 +5527,8 @@
     "tier": "replacement level",
     "pCeiling": 0.34,
     "featureBand": [
-     0.131,
-     0.175
+     0.123,
+     0.169
     ],
     "examples": [
      {
@@ -5562,14 +5562,34 @@
       "nhlGp": 188
      },
      {
-      "name": "Juho Lammikko",
-      "year": 2014,
-      "pick": 65,
+      "name": "Oskar B\u00e4ck",
+      "year": 2018,
+      "pick": 75,
       "league": "AHL",
-      "feature": 0.1537,
-      "peak": 7.9,
+      "feature": 0.142,
+      "peak": 12.9,
       "tier": "replacement level",
-      "nhlGp": 183
+      "nhlGp": 148
+     },
+     {
+      "name": "Yevgeni Grachyov",
+      "year": 2008,
+      "pick": 75,
+      "league": "AHL",
+      "feature": 0.1413,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 34
+     },
+     {
+      "name": "Dominic Turgeon",
+      "year": 2014,
+      "pick": 63,
+      "league": "AHL",
+      "feature": 0.145,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 9
      },
      {
       "name": "Ryan Martindale",
@@ -5582,34 +5602,14 @@
       "nhlGp": 0
      },
      {
-      "name": "Oskar B\u00e4ck",
+      "name": "Sampo Ranta",
       "year": 2018,
-      "pick": 75,
+      "pick": 78,
       "league": "AHL",
-      "feature": 0.142,
-      "peak": 12.9,
-      "tier": "replacement level",
-      "nhlGp": 148
-     },
-     {
-      "name": "Jonathan Gruden",
-      "year": 2018,
-      "pick": 95,
-      "league": "AHL",
-      "feature": 0.15,
+      "feature": 0.14,
       "peak": null,
       "tier": "did not stick",
       "nhlGp": 16
-     },
-     {
-      "name": "Yevgeni Grachyov",
-      "year": 2008,
-      "pick": 75,
-      "league": "AHL",
-      "feature": 0.1413,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 34
      }
     ]
    },
@@ -5630,8 +5630,8 @@
     "w": 0.125,
     "sinceDraft": 3,
     "pedigreeExpected": 13.4,
-    "cohortExpected": 9.4,
-    "expected": 9.9,
+    "cohortExpected": 9.1,
+    "expected": 9.6,
     "tier": "replacement level"
    },
    "trajectory": {
@@ -5644,19 +5644,19 @@
     "to": {
      "season": "2026-2027",
      "league": "AHL",
-     "feature": 0.13,
-     "gp": 24
+     "feature": 0.124,
+     "gp": 25
     },
-    "delta": -0.059
+    "delta": -0.065
    },
    "nhlSample": null,
    "nhlUsage": null,
    "availability": {
-    "gp": 24,
+    "gp": 25,
     "season": "2026-2027"
    },
    "rank": 15,
-   "score": 9.9,
+   "score": 9.6,
    "rankStart": 12,
    "rankStartDate": "2026-10-06"
   },
@@ -5998,6 +5998,429 @@
    "rankStartDate": "2026-10-06"
   },
   {
+   "epId": "741439",
+   "nhlId": 8485079,
+   "name": "Charlie Forslund",
+   "slug": "charlie-forslund",
+   "group": "F",
+   "position": "LW/RW",
+   "birthDate": "2006-05-04",
+   "age": 20,
+   "height": "6'4\"",
+   "weight": 218,
+   "shoots": "L",
+   "catches": null,
+   "contract": "27/28+1",
+   "rights": "unsigned",
+   "draft": {
+    "year": 2024,
+    "overall": 176,
+    "round": 6
+   },
+   "status": {
+    "prospect": true,
+    "rookieEligible": true,
+    "inWindow": true,
+    "window": "draft+2",
+    "draftYear": 2024,
+    "onNhlRoster": false
+   },
+   "scouting": "Forslund\u2019s got some credibility as a dual-threat scorer, but it\u2019s his shot that really stands out as his most potent weapon. He pairs that wicked release with a knack for popping into soft ice and creating opportunities to use it away from the puck. -EliteProspects 2024 NHL Draft Guide",
+   "currentLines": [
+    {
+     "league": "HockeyAllsvenskan",
+     "team": "Almtuna IS",
+     "gp": 25,
+     "g": 5,
+     "a": 8,
+     "pts": 13,
+     "pm": -13,
+     "pim": 10,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.351,
+     "status": "rostered"
+    },
+    {
+     "league": "SHL",
+     "team": "Bryn\u00e4s IF",
+     "gp": 5,
+     "g": 0,
+     "a": 1,
+     "pts": 1,
+     "pm": 1,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.566,
+     "status": "not-active-on-team"
+    }
+   ],
+   "lastLines": [
+    {
+     "league": "HockeyAllsvenskan",
+     "team": "Almtuna IS",
+     "gp": 28,
+     "g": 5,
+     "a": 4,
+     "pts": 9,
+     "pm": 1,
+     "pim": 12,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.351,
+     "status": "rostered"
+    },
+    {
+     "league": "U20 Nationell",
+     "team": "Mora IK U20",
+     "gp": 12,
+     "g": 3,
+     "a": 4,
+     "pts": 7,
+     "pm": -4,
+     "pim": 6,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.091,
+     "status": "rostered"
+    }
+   ],
+   "seasons": [
+    {
+     "season": "2026-2027",
+     "lines": [
+      {
+       "league": "HockeyAllsvenskan",
+       "team": "Almtuna IS",
+       "gp": 25,
+       "g": 5,
+       "a": 8,
+       "pts": 13,
+       "pm": -13,
+       "pim": 10,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.351,
+       "status": "rostered"
+      },
+      {
+       "league": "SHL",
+       "team": "Bryn\u00e4s IF",
+       "gp": 5,
+       "g": 0,
+       "a": 1,
+       "pts": 1,
+       "pm": 1,
+       "pim": 0,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.566,
+       "status": "not-active-on-team"
+      }
+     ]
+    },
+    {
+     "season": "2025-2026",
+     "lines": [
+      {
+       "league": "HockeyAllsvenskan",
+       "team": "Almtuna IS",
+       "gp": 28,
+       "g": 5,
+       "a": 4,
+       "pts": 9,
+       "pm": 1,
+       "pim": 12,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.351,
+       "status": "rostered"
+      },
+      {
+       "league": "U20 Nationell",
+       "team": "Mora IK U20",
+       "gp": 12,
+       "g": 3,
+       "a": 4,
+       "pts": 7,
+       "pm": -4,
+       "pim": 6,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.091,
+       "status": "rostered"
+      }
+     ]
+    },
+    {
+     "season": "2024-2025",
+     "lines": [
+      {
+       "league": "J20 Nationell",
+       "team": "Mora IK J20",
+       "gp": 44,
+       "g": 9,
+       "a": 14,
+       "pts": 23,
+       "pm": 7,
+       "pim": 8,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.091,
+       "status": "rostered"
+      },
+      {
+       "league": "HockeyAllsvenskan",
+       "team": "Mora IK",
+       "gp": 6,
+       "g": 0,
+       "a": 1,
+       "pts": 1,
+       "pm": 2,
+       "pim": 0,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.351,
+       "status": "rostered"
+      }
+     ]
+    }
+   ],
+   "anchor": {
+    "season": "2026-2027",
+    "league": "HockeyAllsvenskan",
+    "leagueSlug": "hockeyallsvenskan",
+    "table": "Allsvenskan",
+    "coef": 0.351,
+    "team": "Almtuna IS",
+    "gp": 30,
+    "g": 5,
+    "a": 8,
+    "pts": 13,
+    "pgp": 0.52,
+    "lineGp": 25,
+    "nhle": 0.171,
+    "nhlePace": 14.4,
+    "lines": [
+     "SHL",
+     "HockeyAllsvenskan"
+    ],
+    "feature": 0.1457,
+    "feature1": 0.171,
+    "featureSeasons": 2
+   },
+   "league": {
+    "name": "HockeyAllsvenskan",
+    "table": "Allsvenskan",
+    "coef": 0.351,
+    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
+   },
+   "performance": {
+    "last": {
+     "league": "hockeyallsvenskan",
+     "season": "2025-2026",
+     "ageBucket": "U20",
+     "cohortN": 13,
+     "gp": 28,
+     "value": 0.3214,
+     "percentile": 61.5,
+     "percentileAllAges": 59.9,
+     "allAgesN": 377
+    },
+    "current": {
+     "league": "hockeyallsvenskan",
+     "season": "2026-2027",
+     "ageBucket": "U21",
+     "cohortN": 11,
+     "gp": 25,
+     "value": 0.52,
+     "percentile": 36.4,
+     "percentileAllAges": 68.1,
+     "allAgesN": 357
+    }
+   },
+   "ceiling": {
+    "n": 50,
+    "expected": 8.3,
+    "median": 0.0,
+    "p75": 0.0,
+    "p90": 33.4,
+    "pRegular": 0.16,
+    "pTopLine": 0.08,
+    "pAboveAvg": 0.08,
+    "pElite": 0.02,
+    "poolN": 1236,
+    "group": "F",
+    "age": 20,
+    "pickWeight": 0.25,
+    "tier": "replacement level",
+    "pCeiling": 0.16,
+    "featureBand": [
+     0.118,
+     0.167
+    ],
+    "examples": [
+     {
+      "name": "Pathrik Westerholm",
+      "year": 2011,
+      "pick": 180,
+      "league": "HockeyAllsvenskan",
+      "feature": 0.1463,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Yegor Serdyuk",
+      "year": 2019,
+      "pick": 165,
+      "league": "VHL",
+      "feature": 0.143,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Nikola Pasic",
+      "year": 2019,
+      "pick": 189,
+      "league": "HockeyAllsvenskan",
+      "feature": 0.1377,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Matej Stransky",
+      "year": 2011,
+      "pick": 165,
+      "league": "AHL",
+      "feature": 0.1473,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Michael Schumacher",
+      "year": 2011,
+      "pick": 200,
+      "league": "AHL",
+      "feature": 0.1463,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Skyler McKenzie",
+      "year": 2017,
+      "pick": 198,
+      "league": "AHL",
+      "feature": 0.1447,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Daniel Audette",
+      "year": 2014,
+      "pick": 147,
+      "league": "AHL",
+      "feature": 0.1437,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Calvin Th\u00fcrkauf",
+      "year": 2016,
+      "pick": 185,
+      "league": "AHL",
+      "feature": 0.1397,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 3
+     }
+    ]
+   },
+   "pedigree": {
+    "n": 586,
+    "expected": 7.5,
+    "median": 0.0,
+    "p75": 0.0,
+    "p90": 31.0,
+    "pRegular": 0.16,
+    "pTopLine": 0.04,
+    "pAboveAvg": 0.07,
+    "pElite": 0.02,
+    "band": "121-300",
+    "group": "F"
+   },
+   "blend": {
+    "w": 0.125,
+    "sinceDraft": 2,
+    "pedigreeExpected": 7.5,
+    "cohortExpected": 8.3,
+    "expected": 8.2,
+    "tier": "replacement level"
+   },
+   "trajectory": {
+    "from": {
+     "season": "2025-2026",
+     "league": "HockeyAllsvenskan",
+     "feature": 0.095,
+     "gp": 28
+    },
+    "to": {
+     "season": "2026-2027",
+     "league": "HockeyAllsvenskan",
+     "feature": 0.171,
+     "gp": 25
+    },
+    "delta": 0.076
+   },
+   "nhlSample": null,
+   "nhlUsage": null,
+   "availability": {
+    "gp": 25,
+    "season": "2026-2027"
+   },
+   "rank": 17,
+   "score": 8.2,
+   "rankStart": 27,
+   "rankStartDate": "2026-10-06"
+  },
+  {
    "epId": "785522",
    "nhlId": 8485604,
    "name": "Brent Solomon",
@@ -6307,7 +6730,7 @@
     "gp": 13,
     "season": "2026-2027"
    },
-   "rank": 17,
+   "rank": 18,
    "score": 7.4,
    "rankStart": 14,
    "rankStartDate": "2026-10-06"
@@ -6658,432 +7081,9 @@
     "gp": 26,
     "season": "2026-2027"
    },
-   "rank": 18,
+   "rank": 19,
    "score": 7.3,
    "rankStart": 22,
-   "rankStartDate": "2026-10-06"
-  },
-  {
-   "epId": "741439",
-   "nhlId": 8485079,
-   "name": "Charlie Forslund",
-   "slug": "charlie-forslund",
-   "group": "F",
-   "position": "LW/RW",
-   "birthDate": "2006-05-04",
-   "age": 20,
-   "height": "6'4\"",
-   "weight": 218,
-   "shoots": "L",
-   "catches": null,
-   "contract": "27/28+1",
-   "rights": "unsigned",
-   "draft": {
-    "year": 2024,
-    "overall": 176,
-    "round": 6
-   },
-   "status": {
-    "prospect": true,
-    "rookieEligible": true,
-    "inWindow": true,
-    "window": "draft+2",
-    "draftYear": 2024,
-    "onNhlRoster": false
-   },
-   "scouting": "Forslund\u2019s got some credibility as a dual-threat scorer, but it\u2019s his shot that really stands out as his most potent weapon. He pairs that wicked release with a knack for popping into soft ice and creating opportunities to use it away from the puck. -EliteProspects 2024 NHL Draft Guide",
-   "currentLines": [
-    {
-     "league": "HockeyAllsvenskan",
-     "team": "Almtuna IS",
-     "gp": 24,
-     "g": 4,
-     "a": 8,
-     "pts": 12,
-     "pm": -13,
-     "pim": 10,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.351,
-     "status": "rostered"
-    },
-    {
-     "league": "SHL",
-     "team": "Bryn\u00e4s IF",
-     "gp": 5,
-     "g": 0,
-     "a": 1,
-     "pts": 1,
-     "pm": 1,
-     "pim": 0,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.566,
-     "status": "not-active-on-team"
-    }
-   ],
-   "lastLines": [
-    {
-     "league": "HockeyAllsvenskan",
-     "team": "Almtuna IS",
-     "gp": 28,
-     "g": 5,
-     "a": 4,
-     "pts": 9,
-     "pm": 1,
-     "pim": 12,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.351,
-     "status": "rostered"
-    },
-    {
-     "league": "U20 Nationell",
-     "team": "Mora IK U20",
-     "gp": 12,
-     "g": 3,
-     "a": 4,
-     "pts": 7,
-     "pm": -4,
-     "pim": 6,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.091,
-     "status": "rostered"
-    }
-   ],
-   "seasons": [
-    {
-     "season": "2026-2027",
-     "lines": [
-      {
-       "league": "HockeyAllsvenskan",
-       "team": "Almtuna IS",
-       "gp": 24,
-       "g": 4,
-       "a": 8,
-       "pts": 12,
-       "pm": -13,
-       "pim": 10,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.351,
-       "status": "rostered"
-      },
-      {
-       "league": "SHL",
-       "team": "Bryn\u00e4s IF",
-       "gp": 5,
-       "g": 0,
-       "a": 1,
-       "pts": 1,
-       "pm": 1,
-       "pim": 0,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.566,
-       "status": "not-active-on-team"
-      }
-     ]
-    },
-    {
-     "season": "2025-2026",
-     "lines": [
-      {
-       "league": "HockeyAllsvenskan",
-       "team": "Almtuna IS",
-       "gp": 28,
-       "g": 5,
-       "a": 4,
-       "pts": 9,
-       "pm": 1,
-       "pim": 12,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.351,
-       "status": "rostered"
-      },
-      {
-       "league": "U20 Nationell",
-       "team": "Mora IK U20",
-       "gp": 12,
-       "g": 3,
-       "a": 4,
-       "pts": 7,
-       "pm": -4,
-       "pim": 6,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.091,
-       "status": "rostered"
-      }
-     ]
-    },
-    {
-     "season": "2024-2025",
-     "lines": [
-      {
-       "league": "J20 Nationell",
-       "team": "Mora IK J20",
-       "gp": 44,
-       "g": 9,
-       "a": 14,
-       "pts": 23,
-       "pm": 7,
-       "pim": 8,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.091,
-       "status": "rostered"
-      },
-      {
-       "league": "HockeyAllsvenskan",
-       "team": "Mora IK",
-       "gp": 6,
-       "g": 0,
-       "a": 1,
-       "pts": 1,
-       "pm": 2,
-       "pim": 0,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.351,
-       "status": "rostered"
-      }
-     ]
-    }
-   ],
-   "anchor": {
-    "season": "2026-2027",
-    "league": "HockeyAllsvenskan",
-    "leagueSlug": "hockeyallsvenskan",
-    "table": "Allsvenskan",
-    "coef": 0.351,
-    "team": "Almtuna IS",
-    "gp": 29,
-    "g": 4,
-    "a": 8,
-    "pts": 12,
-    "pgp": 0.5,
-    "lineGp": 24,
-    "nhle": 0.165,
-    "nhlePace": 13.9,
-    "lines": [
-     "SHL",
-     "HockeyAllsvenskan"
-    ],
-    "feature": 0.1417,
-    "feature1": 0.165,
-    "featureSeasons": 2
-   },
-   "league": {
-    "name": "HockeyAllsvenskan",
-    "table": "Allsvenskan",
-    "coef": 0.351,
-    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
-   },
-   "performance": {
-    "last": {
-     "league": "hockeyallsvenskan",
-     "season": "2025-2026",
-     "ageBucket": "U20",
-     "cohortN": 13,
-     "gp": 28,
-     "value": 0.3214,
-     "percentile": 61.5,
-     "percentileAllAges": 59.9,
-     "allAgesN": 377
-    },
-    "current": {
-     "league": "hockeyallsvenskan",
-     "season": "2026-2027",
-     "ageBucket": "U21",
-     "cohortN": 11,
-     "gp": 24,
-     "value": 0.5,
-     "percentile": 36.4,
-     "percentileAllAges": 63.6,
-     "allAgesN": 357
-    }
-   },
-   "ceiling": {
-    "n": 50,
-    "expected": 7.0,
-    "median": 0.0,
-    "p75": 0.0,
-    "p90": 30.0,
-    "pRegular": 0.14,
-    "pTopLine": 0.06,
-    "pAboveAvg": 0.06,
-    "pElite": 0.02,
-    "poolN": 1236,
-    "group": "F",
-    "age": 20,
-    "pickWeight": 0.25,
-    "tier": "replacement level",
-    "pCeiling": 0.14,
-    "featureBand": [
-     0.118,
-     0.167
-    ],
-    "examples": [
-     {
-      "name": "Pathrik Westerholm",
-      "year": 2011,
-      "pick": 180,
-      "league": "HockeyAllsvenskan",
-      "feature": 0.1463,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Nikola Pasic",
-      "year": 2019,
-      "pick": 189,
-      "league": "HockeyAllsvenskan",
-      "feature": 0.1377,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Yegor Serdyuk",
-      "year": 2019,
-      "pick": 165,
-      "league": "VHL",
-      "feature": 0.143,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Calvin Th\u00fcrkauf",
-      "year": 2016,
-      "pick": 185,
-      "league": "AHL",
-      "feature": 0.1397,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 3
-     },
-     {
-      "name": "Skyler McKenzie",
-      "year": 2017,
-      "pick": 198,
-      "league": "AHL",
-      "feature": 0.1447,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Daniel Audette",
-      "year": 2014,
-      "pick": 147,
-      "league": "AHL",
-      "feature": 0.1437,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Matej Stransky",
-      "year": 2011,
-      "pick": 165,
-      "league": "AHL",
-      "feature": 0.1473,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Henrik Bj\u00f6rklund",
-      "year": 2009,
-      "pick": 111,
-      "league": "HockeyAllsvenskan",
-      "feature": 0.1387,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     }
-    ]
-   },
-   "pedigree": {
-    "n": 586,
-    "expected": 7.5,
-    "median": 0.0,
-    "p75": 0.0,
-    "p90": 31.0,
-    "pRegular": 0.16,
-    "pTopLine": 0.04,
-    "pAboveAvg": 0.07,
-    "pElite": 0.02,
-    "band": "121-300",
-    "group": "F"
-   },
-   "blend": {
-    "w": 0.125,
-    "sinceDraft": 2,
-    "pedigreeExpected": 7.5,
-    "cohortExpected": 7.0,
-    "expected": 7.1,
-    "tier": "replacement level"
-   },
-   "trajectory": {
-    "from": {
-     "season": "2025-2026",
-     "league": "HockeyAllsvenskan",
-     "feature": 0.095,
-     "gp": 28
-    },
-    "to": {
-     "season": "2026-2027",
-     "league": "HockeyAllsvenskan",
-     "feature": 0.165,
-     "gp": 24
-    },
-    "delta": 0.07
-   },
-   "nhlSample": null,
-   "nhlUsage": null,
-   "availability": {
-    "gp": 24,
-    "season": "2026-2027"
-   },
-   "rank": 19,
-   "score": 7.1,
-   "rankStart": 27,
    "rankStartDate": "2026-10-06"
   },
   {
@@ -11408,12 +11408,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 15,
+     "gp": 16,
      "g": 3,
-     "a": 2,
-     "pts": 5,
-     "pm": -1,
-     "pim": 2,
+     "a": 3,
+     "pts": 6,
+     "pm": 0,
+     "pim": 4,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -11449,12 +11449,12 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 15,
+       "gp": 16,
        "g": 3,
-       "a": 2,
-       "pts": 5,
-       "pm": -1,
-       "pim": 2,
+       "a": 3,
+       "pts": 6,
+       "pm": 0,
+       "pim": 4,
        "gaa": null,
        "svp": null,
        "w": null,
@@ -11539,19 +11539,19 @@
     "table": "AHL",
     "coef": 0.389,
     "team": "Grand Rapids Griffins",
-    "gp": 15,
+    "gp": 16,
     "g": 3,
-    "a": 2,
-    "pts": 5,
-    "pgp": 0.333,
-    "lineGp": 15,
-    "nhle": 0.13,
-    "nhlePace": 10.9,
+    "a": 3,
+    "pts": 6,
+    "pgp": 0.375,
+    "lineGp": 16,
+    "nhle": 0.146,
+    "nhlePace": 12.3,
     "lines": [
      "AHL"
     ],
-    "feature": 0.1427,
-    "feature1": 0.13,
+    "feature": 0.1533,
+    "feature1": 0.146,
     "featureSeasons": 2
    },
    "league": {
@@ -11577,10 +11577,10 @@
      "season": "2026-2027",
      "ageBucket": "U24",
      "cohortN": 52,
-     "gp": 15,
-     "value": 0.3333,
-     "percentile": 32.7,
-     "percentileAllAges": 39.1,
+     "gp": 16,
+     "value": 0.375,
+     "percentile": 44.2,
+     "percentileAllAges": 49.4,
      "allAgesN": 642
     }
    },
@@ -11601,40 +11601,10 @@
     "tier": "replacement level",
     "pCeiling": 0.08,
     "featureBand": [
-     0.09,
-     0.182
+     0.101,
+     0.203
     ],
     "examples": [
-     {
-      "name": "Wade Megan",
-      "year": 2009,
-      "pick": 138,
-      "league": "AHL",
-      "feature": 0.1473,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 15
-     },
-     {
-      "name": "Spencer Smallman",
-      "year": 2015,
-      "pick": 138,
-      "league": "AHL",
-      "feature": 0.1363,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Brendan Woods",
-      "year": 2012,
-      "pick": 129,
-      "league": "AHL",
-      "feature": 0.137,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 7
-     },
      {
       "name": "Hugh McGing",
       "year": 2018,
@@ -11646,21 +11616,31 @@
       "nhlGp": 9
      },
      {
-      "name": "Scott Timmins",
-      "year": 2009,
-      "pick": 165,
-      "league": "AHL",
-      "feature": 0.1387,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 24
-     },
-     {
       "name": "Corey Cowick",
       "year": 2009,
       "pick": 160,
       "league": "AHL",
       "feature": 0.1537,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Wade Megan",
+      "year": 2009,
+      "pick": 138,
+      "league": "AHL",
+      "feature": 0.1473,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 15
+     },
+     {
+      "name": "Garret Ross",
+      "year": 2012,
+      "pick": 139,
+      "league": "AHL",
+      "feature": 0.1607,
       "peak": null,
       "tier": "did not stick",
       "nhlGp": 0
@@ -11676,14 +11656,34 @@
       "nhlGp": 0
      },
      {
-      "name": "Garret Ross",
-      "year": 2012,
-      "pick": 139,
+      "name": "Michael Eyssimont",
+      "year": 2016,
+      "pick": 142,
       "league": "AHL",
-      "feature": 0.1607,
+      "feature": 0.1703,
+      "peak": 27.8,
+      "tier": "below average",
+      "nhlGp": 269
+     },
+     {
+      "name": "Spencer Smallman",
+      "year": 2015,
+      "pick": 138,
+      "league": "AHL",
+      "feature": 0.1363,
       "peak": null,
       "tier": "did not stick",
       "nhlGp": 0
+     },
+     {
+      "name": "Aidan McDonough",
+      "year": 2019,
+      "pick": 195,
+      "league": "AHL",
+      "feature": 0.1543,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 6
      }
     ]
    },
@@ -11718,15 +11718,15 @@
     "to": {
      "season": "2026-2027",
      "league": "AHL",
-     "feature": 0.13,
-     "gp": 15
+     "feature": 0.146,
+     "gp": 16
     },
-    "delta": -0.038
+    "delta": -0.022
    },
    "nhlSample": null,
    "nhlUsage": null,
    "availability": {
-    "gp": 15,
+    "gp": 16,
     "season": "2026-2027"
    },
    "rank": 32,
@@ -12622,12 +12622,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 11,
      "a": 16,
      "pts": 27,
-     "pm": 6,
-     "pim": 16,
+     "pm": 5,
+     "pim": 18,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -12680,12 +12680,12 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 24,
+       "gp": 25,
        "g": 11,
        "a": 16,
        "pts": 27,
-       "pm": 6,
-       "pim": 16,
+       "pm": 5,
+       "pim": 18,
        "gaa": null,
        "svp": null,
        "w": null,
@@ -12810,11 +12810,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 16,
+     "gp": 17,
      "g": 19,
      "a": 7,
      "pts": 26,
-     "pm": 3,
+     "pm": 1,
      "pim": 4,
      "gaa": null,
      "svp": null,
@@ -12885,11 +12885,11 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 16,
+       "gp": 17,
        "g": 19,
        "a": 7,
        "pts": 26,
-       "pm": 3,
+       "pm": 1,
        "pim": 4,
        "gaa": null,
        "svp": null,
@@ -13574,12 +13574,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 5,
      "a": 7,
      "pts": 12,
-     "pm": 11,
-     "pim": 10,
+     "pm": 10,
+     "pim": 12,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -13615,12 +13615,12 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 24,
+       "gp": 25,
        "g": 5,
        "a": 7,
        "pts": 12,
-       "pm": 11,
-       "pim": 10,
+       "pm": 10,
+       "pim": 12,
        "gaa": null,
        "svp": null,
        "w": null,
@@ -14131,10 +14131,10 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
-     "g": 3,
+     "gp": 25,
+     "g": 4,
      "a": 8,
-     "pts": 11,
+     "pts": 12,
      "pm": 4,
      "pim": 39,
      "gaa": null,
@@ -14189,10 +14189,10 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 24,
-       "g": 3,
+       "gp": 25,
+       "g": 4,
        "a": 8,
-       "pts": 11,
+       "pts": 12,
        "pm": 4,
        "pim": 39,
        "gaa": null,
@@ -14302,12 +14302,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 1,
-     "a": 10,
-     "pts": 11,
-     "pm": 2,
-     "pim": 4,
+     "a": 12,
+     "pts": 13,
+     "pm": 3,
+     "pim": 6,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -14343,12 +14343,12 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 24,
+       "gp": 25,
        "g": 1,
-       "a": 10,
-       "pts": 11,
-       "pm": 2,
-       "pim": 4,
+       "a": 12,
+       "pts": 13,
+       "pm": 3,
+       "pim": 6,
        "gaa": null,
        "svp": null,
        "w": null,
@@ -14535,11 +14535,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 7,
+     "gp": 8,
      "g": 7,
      "a": 3,
      "pts": 10,
-     "pm": 4,
+     "pm": 3,
      "pim": 8,
      "gaa": null,
      "svp": null,
@@ -14610,11 +14610,11 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 7,
+       "gp": 8,
        "g": 7,
        "a": 3,
        "pts": 10,
-       "pm": 4,
+       "pm": 3,
        "pim": 8,
        "gaa": null,
        "svp": null,
@@ -14719,11 +14719,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 21,
+     "gp": 22,
      "g": 4,
      "a": 1,
      "pts": 5,
-     "pm": 3,
+     "pm": 4,
      "pim": 60,
      "gaa": null,
      "svp": null,
@@ -14777,11 +14777,11 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 21,
+       "gp": 22,
        "g": 4,
        "a": 1,
        "pts": 5,
-       "pm": 3,
+       "pm": 4,
        "pim": 60,
        "gaa": null,
        "svp": null,
@@ -15672,11 +15672,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 4,
-     "g": 0,
+     "gp": 5,
+     "g": 1,
      "a": 0,
-     "pts": 0,
-     "pm": 0,
+     "pts": 1,
+     "pm": 1,
      "pim": 4,
      "gaa": null,
      "svp": null,
@@ -15730,11 +15730,11 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 4,
-       "g": 0,
+       "gp": 5,
+       "g": 1,
        "a": 0,
-       "pts": 0,
-       "pm": 0,
+       "pts": 1,
+       "pm": 1,
        "pim": 4,
        "gaa": null,
        "svp": null,
@@ -16422,16 +16422,16 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 10,
+     "gp": 11,
      "g": null,
      "a": null,
      "pts": null,
      "pm": null,
      "pim": null,
-     "gaa": "1.90",
-     "svp": ".930",
+     "gaa": "2.01",
+     "svp": ".929",
      "w": 9,
-     "l": 1,
+     "l": 2,
      "so": 1,
      "coef": 0.389,
      "status": "rostered"
@@ -16497,16 +16497,16 @@
       {
        "league": "AHL",
        "team": "Grand Rapids Griffins",
-       "gp": 10,
+       "gp": 11,
        "g": null,
        "a": null,
        "pts": null,
        "pm": null,
        "pim": null,
-       "gaa": "1.90",
-       "svp": ".930",
+       "gaa": "2.01",
+       "svp": ".929",
        "w": 9,
-       "l": 1,
+       "l": 2,
        "so": 1,
        "coef": 0.389,
        "status": "rostered"

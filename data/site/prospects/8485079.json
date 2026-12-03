@@ -31,10 +31,10 @@
   {
    "league": "HockeyAllsvenskan",
    "team": "Almtuna IS",
-   "gp": 24,
-   "g": 4,
+   "gp": 25,
+   "g": 5,
    "a": 8,
-   "pts": 12,
+   "pts": 13,
    "pm": -13,
    "pim": 10,
    "gaa": null,
@@ -106,10 +106,10 @@
     {
      "league": "HockeyAllsvenskan",
      "team": "Almtuna IS",
-     "gp": 24,
-     "g": 4,
+     "gp": 25,
+     "g": 5,
      "a": 8,
-     "pts": 12,
+     "pts": 13,
      "pm": -13,
      "pim": 10,
      "gaa": null,
@@ -225,20 +225,20 @@
   "table": "Allsvenskan",
   "coef": 0.351,
   "team": "Almtuna IS",
-  "gp": 29,
-  "g": 4,
+  "gp": 30,
+  "g": 5,
   "a": 8,
-  "pts": 12,
-  "pgp": 0.5,
-  "lineGp": 24,
-  "nhle": 0.165,
-  "nhlePace": 13.9,
+  "pts": 13,
+  "pgp": 0.52,
+  "lineGp": 25,
+  "nhle": 0.171,
+  "nhlePace": 14.4,
   "lines": [
    "SHL",
    "HockeyAllsvenskan"
   ],
-  "feature": 0.1417,
-  "feature1": 0.165,
+  "feature": 0.1457,
+  "feature1": 0.171,
   "featureSeasons": 2
  },
  "league": {
@@ -264,29 +264,29 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 11,
-   "gp": 24,
-   "value": 0.5,
+   "gp": 25,
+   "value": 0.52,
    "percentile": 36.4,
-   "percentileAllAges": 63.6,
+   "percentileAllAges": 68.1,
    "allAgesN": 357
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 7.0,
+  "expected": 8.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 30.0,
-  "pRegular": 0.14,
-  "pTopLine": 0.06,
-  "pAboveAvg": 0.06,
+  "p90": 33.4,
+  "pRegular": 0.16,
+  "pTopLine": 0.08,
+  "pAboveAvg": 0.08,
   "pElite": 0.02,
   "poolN": 1236,
   "group": "F",
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.14,
+  "pCeiling": 0.16,
   "featureBand": [
    0.118,
    0.167
@@ -303,16 +303,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Nikola Pasic",
-    "year": 2019,
-    "pick": 189,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.1377,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Yegor Serdyuk",
     "year": 2019,
     "pick": 165,
@@ -323,14 +313,34 @@
     "nhlGp": 0
    },
    {
-    "name": "Calvin Th\u00fcrkauf",
-    "year": 2016,
-    "pick": 185,
-    "league": "AHL",
-    "feature": 0.1397,
+    "name": "Nikola Pasic",
+    "year": 2019,
+    "pick": 189,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.1377,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 3
+    "nhlGp": 0
+   },
+   {
+    "name": "Matej Stransky",
+    "year": 2011,
+    "pick": 165,
+    "league": "AHL",
+    "feature": 0.1473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Michael Schumacher",
+    "year": 2011,
+    "pick": 200,
+    "league": "AHL",
+    "feature": 0.1463,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
     "name": "Skyler McKenzie",
@@ -353,24 +363,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Matej Stransky",
-    "year": 2011,
-    "pick": 165,
+    "name": "Calvin Th\u00fcrkauf",
+    "year": 2016,
+    "pick": 185,
     "league": "AHL",
-    "feature": 0.1473,
+    "feature": 0.1397,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Henrik Bj\u00f6rklund",
-    "year": 2009,
-    "pick": 111,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.1387,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 3
    }
   ]
  },
@@ -391,8 +391,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 7.0,
-  "expected": 7.1,
+  "cohortExpected": 8.3,
+  "expected": 8.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -405,19 +405,19 @@
   "to": {
    "season": "2026-2027",
    "league": "HockeyAllsvenskan",
-   "feature": 0.165,
-   "gp": 24
+   "feature": 0.171,
+   "gp": 25
   },
-  "delta": 0.07
+  "delta": 0.076
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 24,
+  "gp": 25,
   "season": "2026-2027"
  },
- "rank": 19,
- "score": 7.1,
+ "rank": 17,
+ "score": 8.2,
  "rankStart": 27,
  "rankStartDate": "2026-10-06"
 }

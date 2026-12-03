@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 24,
+   "gp": 25,
    "g": 10,
    "a": 11,
    "pts": 21,
-   "pm": 4,
+   "pm": 3,
    "pim": 11,
    "gaa": null,
    "svp": null,
@@ -89,11 +89,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 24,
+     "gp": 25,
      "g": 10,
      "a": 11,
      "pts": 21,
-     "pm": 4,
+     "pm": 3,
      "pim": 11,
      "gaa": null,
      "svp": null,
@@ -298,19 +298,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 24,
+  "gp": 25,
   "g": 10,
   "a": 11,
   "pts": 21,
-  "pgp": 0.875,
-  "lineGp": 24,
-  "nhle": 0.34,
-  "nhlePace": 28.6,
+  "pgp": 0.84,
+  "lineGp": 25,
+  "nhle": 0.327,
+  "nhlePace": 27.5,
   "lines": [
    "AHL"
   ],
-  "feature": 0.3033,
-  "feature1": 0.34,
+  "feature": 0.2947,
+  "feature1": 0.327,
   "featureSeasons": 2
  },
  "league": {
@@ -336,54 +336,34 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 24,
-   "value": 0.875,
+   "gp": 25,
+   "value": 0.84,
    "percentile": 82.9,
-   "percentileAllAges": 85.7,
+   "percentileAllAges": 85.2,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 29.3,
+  "expected": 31.0,
   "median": 29.5,
-  "p75": 48.6,
-  "p90": 73.7,
+  "p75": 52.3,
+  "p90": 83.5,
   "pRegular": 0.64,
-  "pTopLine": 0.1,
-  "pAboveAvg": 0.22,
-  "pElite": 0.02,
+  "pTopLine": 0.14,
+  "pAboveAvg": 0.26,
+  "pElite": 0.06,
   "poolN": 1122,
   "group": "F",
   "age": 21,
   "pickWeight": 0.25,
-  "tier": "below average",
-  "pCeiling": 0.54,
+  "tier": "above average",
+  "pCeiling": 0.26,
   "featureBand": [
-   0.265,
+   0.258,
    0.327
   ],
   "examples": [
-   {
-    "name": "Taylor Beck",
-    "year": 2009,
-    "pick": 70,
-    "league": "AHL",
-    "feature": 0.302,
-    "peak": 25.0,
-    "tier": "replacement level",
-    "nhlGp": 92
-   },
-   {
-    "name": "Jordan Weal",
-    "year": 2010,
-    "pick": 70,
-    "league": "AHL",
-    "feature": 0.3067,
-    "peak": 27.9,
-    "tier": "below average",
-    "nhlGp": 218
-   },
    {
     "name": "Jan Jen\u00edk",
     "year": 2018,
@@ -395,46 +375,6 @@
     "nhlGp": 24
    },
    {
-    "name": "Joey Anderson",
-    "year": 2016,
-    "pick": 73,
-    "league": "AHL",
-    "feature": 0.31,
-    "peak": 26.8,
-    "tier": "replacement level",
-    "nhlGp": 169
-   },
-   {
-    "name": "Richard P\u00e1nik",
-    "year": 2009,
-    "pick": 52,
-    "league": "AHL",
-    "feature": 0.3017,
-    "peak": 63.3,
-    "tier": "above average",
-    "nhlGp": 521
-   },
-   {
-    "name": "Devin Shore",
-    "year": 2012,
-    "pick": 61,
-    "league": "AHL",
-    "feature": 0.3117,
-    "peak": 46.7,
-    "tier": "below average",
-    "nhlGp": 498
-   },
-   {
-    "name": "Lucas Wallmark",
-    "year": 2014,
-    "pick": 97,
-    "league": "AHL",
-    "feature": 0.3023,
-    "peak": 39.1,
-    "tier": "below average",
-    "nhlGp": 187
-   },
-   {
     "name": "Oscar Lindberg",
     "year": 2010,
     "pick": 57,
@@ -443,6 +383,66 @@
     "peak": 47.3,
     "tier": "below average",
     "nhlGp": 252
+   },
+   {
+    "name": "Taylor Beck",
+    "year": 2009,
+    "pick": 70,
+    "league": "AHL",
+    "feature": 0.302,
+    "peak": 25.0,
+    "tier": "replacement level",
+    "nhlGp": 92
+   },
+   {
+    "name": "Jonah Gadjovich",
+    "year": 2017,
+    "pick": 55,
+    "league": "AHL",
+    "feature": 0.2913,
+    "peak": 1.5,
+    "tier": "replacement level",
+    "nhlGp": 170
+   },
+   {
+    "name": "Max Reinhart",
+    "year": 2010,
+    "pick": 64,
+    "league": "AHL",
+    "feature": 0.2863,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 23
+   },
+   {
+    "name": "Carl Grundstr\u00f6m",
+    "year": 2016,
+    "pick": 57,
+    "league": "AHL",
+    "feature": 0.288,
+    "peak": 30.5,
+    "tier": "below average",
+    "nhlGp": 343
+   },
+   {
+    "name": "Nick Shore",
+    "year": 2011,
+    "pick": 82,
+    "league": "AHL",
+    "feature": 0.2883,
+    "peak": 28.7,
+    "tier": "below average",
+    "nhlGp": 299
+   },
+   {
+    "name": "Jordan Weal",
+    "year": 2010,
+    "pick": 70,
+    "league": "AHL",
+    "feature": 0.3067,
+    "peak": 27.9,
+    "tier": "below average",
+    "nhlGp": 218
    }
   ]
  },
@@ -463,8 +463,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 29.3,
-  "expected": 27.3,
+  "cohortExpected": 31.0,
+  "expected": 28.8,
   "tier": "below average"
  },
  "trajectory": {
@@ -477,19 +477,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.34,
-   "gp": 24
+   "feature": 0.327,
+   "gp": 25
   },
-  "delta": 0.11
+  "delta": 0.097
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 24,
+  "gp": 25,
   "season": "2026-2027"
  },
- "rank": 9,
- "score": 27.3,
+ "rank": 7,
+ "score": 28.8,
  "rankStart": 9,
  "rankStartDate": "2026-10-06"
 }
