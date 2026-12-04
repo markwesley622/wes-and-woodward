@@ -31,11 +31,11 @@
   {
    "league": "OHL",
    "team": "Erie Otters",
-   "gp": 22,
-   "g": 8,
+   "gp": 23,
+   "g": 9,
    "a": 5,
-   "pts": 13,
-   "pm": -6,
+   "pts": 14,
+   "pm": -5,
    "pim": 4,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "OHL",
      "team": "Erie Otters",
-     "gp": 22,
-     "g": 8,
+     "gp": 23,
+     "g": 9,
      "a": 5,
-     "pts": 13,
-     "pm": -6,
+     "pts": 14,
+     "pm": -5,
      "pim": 4,
      "gaa": null,
      "svp": null,
@@ -164,19 +164,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Erie Otters",
-  "gp": 22,
-  "g": 8,
+  "gp": 23,
+  "g": 9,
   "a": 5,
-  "pts": 13,
-  "pgp": 0.591,
-  "lineGp": 22,
-  "nhle": 0.085,
-  "nhlePace": 7.1,
+  "pts": 14,
+  "pgp": 0.609,
+  "lineGp": 23,
+  "nhle": 0.088,
+  "nhlePace": 7.4,
   "lines": [
    "OHL"
   ],
-  "feature": 0.074,
-  "feature1": 0.085,
+  "feature": 0.076,
+  "feature1": 0.088,
   "featureSeasons": 2
  },
  "league": {
@@ -192,16 +192,16 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 22,
-   "value": 0.5909,
-   "percentile": 59.3,
-   "percentileAllAges": 61.5,
+   "gp": 23,
+   "value": 0.6087,
+   "percentile": 61.6,
+   "percentileAllAges": 62.7,
    "allAgesN": 1875
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 6.1,
+  "expected": 6.0,
   "median": 0.0,
   "p75": 0.0,
   "p90": 26.5,
@@ -221,6 +221,16 @@
   ],
   "examples": [
    {
+    "name": "Mitchell Hoelscher",
+    "year": 2018,
+    "pick": 172,
+    "league": "OHL",
+    "feature": 0.0767,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Mason Appleton",
     "year": 2015,
     "pick": 168,
@@ -231,11 +241,31 @@
     "nhlGp": 467
    },
    {
-    "name": "Mitchell Hoelscher",
-    "year": 2018,
+    "name": "David Cotton",
+    "year": 2015,
+    "pick": 169,
+    "league": "USHL",
+    "feature": 0.079,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mitch Callahan",
+    "year": 2009,
+    "pick": 180,
+    "league": "WHL",
+    "feature": 0.0793,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 5
+   },
+   {
+    "name": "Ryan McGregor",
+    "year": 2017,
     "pick": 172,
     "league": "OHL",
-    "feature": 0.0767,
+    "feature": 0.0813,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -251,6 +281,16 @@
     "nhlGp": 0
    },
    {
+    "name": "Max McCormick",
+    "year": 2011,
+    "pick": 171,
+    "league": "USHL",
+    "feature": 0.0807,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 94
+   },
+   {
     "name": "Austin Carroll",
     "year": 2014,
     "pick": 184,
@@ -259,46 +299,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Steven Lorentz",
-    "year": 2015,
-    "pick": 186,
-    "league": "OHL",
-    "feature": 0.0733,
-    "peak": 18.0,
-    "tier": "replacement level",
-    "nhlGp": 381
-   },
-   {
-    "name": "Tommy Wingels",
-    "year": 2008,
-    "pick": 177,
-    "league": "USHL",
-    "feature": 0.069,
-    "peak": 58.2,
-    "tier": "above average",
-    "nhlGp": 448
-   },
-   {
-    "name": "Dominik Kubal\u00edk",
-    "year": 2013,
-    "pick": 191,
-    "league": "OHL",
-    "feature": 0.073,
-    "peak": 76.8,
-    "tier": "top-line",
-    "nhlGp": 357
-   },
-   {
-    "name": "Tyler Randell",
-    "year": 2009,
-    "pick": 176,
-    "league": "OHL",
-    "feature": 0.067,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 27
    }
   ]
  },
@@ -319,7 +319,7 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 6.1,
+  "cohortExpected": 6.0,
   "expected": 6.8,
   "tier": "replacement level"
  },
@@ -333,15 +333,15 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.085,
-   "gp": 22
+   "feature": 0.088,
+   "gp": 23
   },
-  "delta": 0.033
+  "delta": 0.036
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 22,
+  "gp": 23,
   "season": "2026-2027"
  },
  "rank": 20,

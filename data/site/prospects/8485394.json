@@ -31,11 +31,11 @@
   {
    "league": "SHL",
    "team": "Timr\u00e5 IK",
-   "gp": 20,
+   "gp": 21,
    "g": 8,
    "a": 9,
    "pts": 17,
-   "pm": 3,
+   "pm": 2,
    "pim": 16,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "SHL",
      "team": "Timr\u00e5 IK",
-     "gp": 20,
+     "gp": 21,
      "g": 8,
      "a": 9,
      "pts": 17,
-     "pm": 3,
+     "pm": 2,
      "pim": 16,
      "gaa": null,
      "svp": null,
@@ -220,19 +220,19 @@
   "table": "SHL",
   "coef": 0.566,
   "team": "Timr\u00e5 IK",
-  "gp": 20,
+  "gp": 21,
   "g": 8,
   "a": 9,
   "pts": 17,
-  "pgp": 0.85,
-  "lineGp": 20,
-  "nhle": 0.481,
-  "nhlePace": 40.4,
+  "pgp": 0.81,
+  "lineGp": 21,
+  "nhle": 0.458,
+  "nhlePace": 38.5,
   "lines": [
    "SHL"
   ],
-  "feature": 0.416,
-  "feature1": 0.481,
+  "feature": 0.4007,
+  "feature1": 0.458,
   "featureSeasons": 2
  },
  "league": {
@@ -258,8 +258,8 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 15,
-   "gp": 20,
-   "value": 0.85,
+   "gp": 21,
+   "value": 0.8095,
    "percentile": 93.3,
    "percentileAllAges": 94.4,
    "allAgesN": 234
@@ -267,14 +267,14 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 47.1,
+  "expected": 46.9,
   "median": 52.0,
   "p75": 75.6,
-  "p90": 94.3,
+  "p90": 94.0,
   "pRegular": 0.76,
   "pTopLine": 0.3,
   "pAboveAvg": 0.52,
-  "pElite": 0.18,
+  "pElite": 0.16,
   "poolN": 1305,
   "group": "F",
   "age": 19,
@@ -283,7 +283,7 @@
   "pCeiling": 0.3,
   "featureBand": [
    0.246,
-   0.472
+   0.462
   ],
   "examples": [
    {
@@ -305,16 +305,6 @@
     "peak": 94.3,
     "tier": "elite",
     "nhlGp": 676
-   },
-   {
-    "name": "Nikolai Prokhorkin",
-    "year": 2012,
-    "pick": 121,
-    "league": "KHL",
-    "feature": 0.4157,
-    "peak": 29.4,
-    "tier": "below average",
-    "nhlGp": 43
    },
    {
     "name": "Carl Grundstr\u00f6m",
@@ -347,14 +337,14 @@
     "nhlGp": 387
    },
    {
-    "name": "Martin R\u00e9way",
-    "year": 2013,
-    "pick": 116,
-    "league": "Czechia",
-    "feature": 0.4573,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "name": "Nikolai Prokhorkin",
+    "year": 2012,
+    "pick": 121,
+    "league": "KHL",
+    "feature": 0.4157,
+    "peak": 29.4,
+    "tier": "below average",
+    "nhlGp": 43
    },
    {
     "name": "Jonathan Dahl\u00e9n",
@@ -365,6 +355,16 @@
     "peak": 35.6,
     "tier": "below average",
     "nhlGp": 61
+   },
+   {
+    "name": "Tyler Ennis",
+    "year": 2008,
+    "pick": 26,
+    "league": "AHL",
+    "feature": 0.3583,
+    "peak": 77.2,
+    "tier": "top-line",
+    "nhlGp": 700
    }
   ]
  },
@@ -385,8 +385,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 47.1,
-  "expected": 41.2,
+  "cohortExpected": 46.9,
+  "expected": 41.1,
   "tier": "below average"
  },
  "trajectory": {
@@ -399,19 +399,19 @@
   "to": {
    "season": "2026-2027",
    "league": "SHL",
-   "feature": 0.481,
-   "gp": 20
+   "feature": 0.458,
+   "gp": 21
   },
-  "delta": 0.195
+  "delta": 0.172
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 20,
+  "gp": 21,
   "season": "2026-2027"
  },
- "rank": 3,
- "score": 41.2,
+ "rank": 4,
+ "score": 41.1,
  "rankStart": 5,
  "rankStartDate": "2026-10-06"
 }
