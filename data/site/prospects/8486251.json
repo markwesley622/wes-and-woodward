@@ -31,11 +31,11 @@
   {
    "league": "OHL",
    "team": "Peterborough Petes",
-   "gp": 24,
+   "gp": 25,
    "g": 12,
-   "a": 16,
-   "pts": 28,
-   "pm": 6,
+   "a": 19,
+   "pts": 31,
+   "pm": 8,
    "pim": 26,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 24,
+     "gp": 25,
      "g": 12,
-     "a": 16,
-     "pts": 28,
-     "pm": 6,
+     "a": 19,
+     "pts": 31,
+     "pm": 8,
      "pim": 26,
      "gaa": null,
      "svp": null,
@@ -96,19 +96,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Peterborough Petes",
-  "gp": 24,
+  "gp": 25,
   "g": 12,
-  "a": 16,
-  "pts": 28,
-  "pgp": 1.167,
-  "lineGp": 24,
-  "nhle": 0.168,
-  "nhlePace": 14.1,
+  "a": 19,
+  "pts": 31,
+  "pgp": 1.24,
+  "lineGp": 25,
+  "nhle": 0.179,
+  "nhlePace": 15.0,
   "lines": [
    "OHL"
   ],
-  "feature": 0.1473,
-  "feature1": 0.168,
+  "feature": 0.1547,
+  "feature1": 0.179,
   "featureSeasons": 2
  },
  "league": {
@@ -134,43 +134,73 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 24,
-   "value": 1.1667,
-   "percentile": 89.5,
-   "percentileAllAges": 89.3,
+   "gp": 25,
+   "value": 1.24,
+   "percentile": 93.0,
+   "percentileAllAges": 91.9,
    "allAgesN": 1875
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 16.5,
+  "expected": 16.8,
   "median": 0.0,
-  "p75": 36.1,
-  "p90": 75.1,
-  "pRegular": 0.3,
-  "pTopLine": 0.12,
-  "pAboveAvg": 0.16,
+  "p75": 37.0,
+  "p90": 62.4,
+  "pRegular": 0.32,
+  "pTopLine": 0.08,
+  "pAboveAvg": 0.18,
   "pElite": 0.02,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "below average",
-  "pCeiling": 0.28,
+  "pCeiling": 0.3,
   "featureBand": [
-   0.123,
-   0.167
+   0.132,
+   0.172
   ],
   "examples": [
    {
-    "name": "Tom K\u00fchnhackl",
-    "year": 2010,
-    "pick": 110,
-    "league": "OHL",
-    "feature": 0.146,
-    "peak": 38.9,
+    "name": "Noah Gregor",
+    "year": 2016,
+    "pick": 111,
+    "league": "WHL",
+    "feature": 0.1557,
+    "peak": 36.1,
     "tier": "below average",
-    "nhlGp": 232
+    "nhlGp": 330
+   },
+   {
+    "name": "Maxim Shalunov",
+    "year": 2011,
+    "pick": 109,
+    "league": "MHL",
+    "feature": 0.1607,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Allan McShane",
+    "year": 2018,
+    "pick": 97,
+    "league": "OHL",
+    "feature": 0.1537,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Marek Tvrdon",
+    "year": 2011,
+    "pick": 115,
+    "league": "WHL",
+    "feature": 0.159,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    },
    {
     "name": "Michal Tepl\u00fd",
@@ -183,6 +213,16 @@
     "nhlGp": 0
    },
    {
+    "name": "Tom K\u00fchnhackl",
+    "year": 2010,
+    "pick": 110,
+    "league": "OHL",
+    "feature": 0.146,
+    "peak": 38.9,
+    "tier": "below average",
+    "nhlGp": 232
+   },
+   {
     "name": "Matthew Strome",
     "year": 2017,
     "pick": 106,
@@ -193,51 +233,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Zach Stepan",
-    "year": 2012,
-    "pick": 112,
-    "league": "USHL",
-    "feature": 0.1447,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Adam Ruzicka",
-    "year": 2017,
-    "pick": 109,
-    "league": "OHL",
-    "feature": 0.1423,
-    "peak": 47.3,
-    "tier": "below average",
-    "nhlGp": 117
-   },
-   {
-    "name": "Michael Spacek",
-    "year": 2015,
-    "pick": 108,
-    "league": "WHL",
-    "feature": 0.142,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Colin Long",
     "year": 2008,
     "pick": 99,
     "league": "WHL",
     "feature": 0.1497,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Josh Shalla",
-    "year": 2011,
-    "pick": 94,
-    "league": "OHL",
-    "feature": 0.1473,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -261,8 +261,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 16.5,
-  "expected": 14.9,
+  "cohortExpected": 16.8,
+  "expected": 15.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -275,19 +275,19 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.168,
-   "gp": 24
+   "feature": 0.179,
+   "gp": 25
   },
-  "delta": 0.062
+  "delta": 0.073
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 24,
+  "gp": 25,
   "season": "2026-2027"
  },
  "rank": 11,
- "score": 14.9,
+ "score": 15.1,
  "rankStart": 18,
  "rankStartDate": "2026-10-06"
 }

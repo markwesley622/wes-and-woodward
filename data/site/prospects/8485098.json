@@ -31,12 +31,12 @@
   {
    "league": "NCAA",
    "team": "Miami Univ. (Ohio)",
-   "gp": 16,
+   "gp": 17,
    "g": 2,
-   "a": 1,
-   "pts": 3,
+   "a": 2,
+   "pts": 4,
    "pm": -1,
-   "pim": 2,
+   "pim": 4,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "NCAA",
      "team": "Miami Univ. (Ohio)",
-     "gp": 16,
+     "gp": 17,
      "g": 2,
-     "a": 1,
-     "pts": 3,
+     "a": 2,
+     "pts": 4,
      "pm": -1,
-     "pim": 2,
+     "pim": 4,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -140,19 +140,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Miami Univ. (Ohio)",
-  "gp": 16,
+  "gp": 17,
   "g": 2,
-  "a": 1,
-  "pts": 3,
-  "pgp": 0.188,
-  "lineGp": 16,
-  "nhle": 0.036,
-  "nhlePace": 3.0,
+  "a": 2,
+  "pts": 4,
+  "pgp": 0.235,
+  "lineGp": 17,
+  "nhle": 0.046,
+  "nhlePace": 3.9,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0287,
-  "feature1": 0.036,
+  "feature": 0.0353,
+  "feature1": 0.046,
   "featureSeasons": 2
  },
  "league": {
@@ -178,10 +178,10 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 120,
-   "gp": 16,
-   "value": 0.1875,
-   "percentile": 24.2,
-   "percentileAllAges": 21.7,
+   "gp": 17,
+   "value": 0.2353,
+   "percentile": 28.3,
+   "percentileAllAges": 24.1,
    "allAgesN": 2233
   }
  },
@@ -206,36 +206,6 @@
    0.071
   ],
   "examples": [
-   {
-    "name": "Maxwell Tardy",
-    "year": 2009,
-    "pick": 202,
-    "league": "NCAA",
-    "feature": 0.0293,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brad Navin",
-    "year": 2011,
-    "pick": 197,
-    "league": "NCAA",
-    "feature": 0.026,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jared Fiegl",
-    "year": 2014,
-    "pick": 191,
-    "league": "NCAA",
-    "feature": 0.0263,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Matthew Beattie",
     "year": 2012,
@@ -285,6 +255,36 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Maxwell Tardy",
+    "year": 2009,
+    "pick": 202,
+    "league": "NCAA",
+    "feature": 0.0293,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brad Navin",
+    "year": 2011,
+    "pick": 197,
+    "league": "NCAA",
+    "feature": 0.026,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jared Fiegl",
+    "year": 2014,
+    "pick": 191,
+    "league": "NCAA",
+    "feature": 0.0263,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -319,15 +319,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.036,
-   "gp": 16
+   "feature": 0.046,
+   "gp": 17
   },
-  "delta": 0.022
+  "delta": 0.032
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 16,
+  "gp": 17,
   "season": "2026-2027"
  },
  "rank": 28,

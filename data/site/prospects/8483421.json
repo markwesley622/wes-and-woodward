@@ -31,12 +31,12 @@
   {
    "league": "NCAA",
    "team": "Univ. of Notre Dame",
-   "gp": 12,
+   "gp": 13,
    "g": 3,
-   "a": 5,
-   "pts": 8,
-   "pm": 6,
-   "pim": 33,
+   "a": 6,
+   "pts": 9,
+   "pm": 8,
+   "pim": 35,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "NCAA",
      "team": "Univ. of Notre Dame",
-     "gp": 12,
+     "gp": 13,
      "g": 3,
-     "a": 5,
-     "pts": 8,
-     "pm": 6,
-     "pim": 33,
+     "a": 6,
+     "pts": 9,
+     "pm": 8,
+     "pim": 35,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -184,19 +184,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Notre Dame",
-  "gp": 12,
+  "gp": 13,
   "g": 3,
-  "a": 5,
-  "pts": 8,
-  "pgp": 0.667,
-  "lineGp": 12,
-  "nhle": 0.129,
-  "nhlePace": 10.8,
+  "a": 6,
+  "pts": 9,
+  "pgp": 0.692,
+  "lineGp": 13,
+  "nhle": 0.134,
+  "nhlePace": 11.3,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.1137,
-  "feature1": 0.129,
+  "feature": 0.117,
+  "feature1": 0.134,
   "featureSeasons": 2
  },
  "league": {
@@ -237,29 +237,9 @@
   "pCeiling": 0.08,
   "featureBand": [
    0.084,
-   0.146
+   0.15
   ],
   "examples": [
-   {
-    "name": "Nikita Pavlychev",
-    "year": 2015,
-    "pick": 197,
-    "league": "NCAA",
-    "feature": 0.1153,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jake Jackson",
-    "year": 2013,
-    "pick": 201,
-    "league": "NCAA",
-    "feature": 0.1113,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Nikolaj Krag Christensen",
     "year": 2016,
@@ -271,11 +251,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Liam Gorman",
-    "year": 2018,
-    "pick": 177,
+    "name": "Nikita Pavlychev",
+    "year": 2015,
+    "pick": 197,
     "league": "NCAA",
-    "feature": 0.1113,
+    "feature": 0.1153,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -291,16 +271,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Jack Malone",
-    "year": 2019,
-    "pick": 180,
-    "league": "NCAA",
-    "feature": 0.109,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Nicholas Tremblay",
     "year": 2008,
     "pick": 173,
@@ -311,11 +281,41 @@
     "nhlGp": 0
    },
    {
-    "name": "Wade Murphy",
+    "name": "Jake Jackson",
     "year": 2013,
-    "pick": 185,
+    "pick": 201,
     "league": "NCAA",
-    "feature": 0.106,
+    "feature": 0.1113,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Colin Blackwell",
+    "year": 2011,
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.1233,
+    "peak": 55.5,
+    "tier": "above average",
+    "nhlGp": 369
+   },
+   {
+    "name": "Denis Smirnov",
+    "year": 2017,
+    "pick": 156,
+    "league": "NCAA",
+    "feature": 0.1177,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Liam Gorman",
+    "year": 2018,
+    "pick": 177,
+    "league": "NCAA",
+    "feature": 0.1113,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -353,15 +353,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.129,
-   "gp": 12
+   "feature": 0.134,
+   "gp": 13
   },
-  "delta": 0.046
+  "delta": 0.051
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 12,
+  "gp": 13,
   "season": "2026-2027"
  },
  "rank": 27,

@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Massachusetts",
-   "gp": 15,
+   "gp": 16,
    "g": 3,
    "a": 0,
    "pts": 3,
-   "pm": 0,
+   "pm": -2,
    "pim": 12,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Massachusetts",
-     "gp": 15,
+     "gp": 16,
      "g": 3,
      "a": 0,
      "pts": 3,
-     "pm": 0,
+     "pm": -2,
      "pim": 12,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Massachusetts",
-  "gp": 15,
+  "gp": 16,
   "g": 3,
   "a": 0,
   "pts": 3,
-  "pgp": 0.2,
-  "lineGp": 15,
-  "nhle": 0.039,
-  "nhlePace": 3.3,
+  "pgp": 0.188,
+  "lineGp": 16,
+  "nhle": 0.036,
+  "nhlePace": 3.0,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.06,
-  "feature1": 0.039,
+  "feature": 0.058,
+  "feature1": 0.036,
   "featureSeasons": 2
  },
  "league": {
@@ -200,8 +200,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 75,
-   "gp": 15,
-   "value": 0.2,
+   "gp": 16,
+   "value": 0.1875,
    "percentile": 36.0,
    "percentileAllAges": 36.3,
    "allAgesN": 1198
@@ -209,12 +209,12 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 5.9,
+  "expected": 5.7,
   "median": 0.0,
   "p75": 0.0,
   "p90": 19.0,
   "pRegular": 0.1,
-  "pTopLine": 0.04,
+  "pTopLine": 0.02,
   "pAboveAvg": 0.08,
   "pElite": 0.0,
   "poolN": 694,
@@ -224,20 +224,10 @@
   "tier": "replacement level",
   "pCeiling": 0.1,
   "featureBand": [
-   0.045,
-   0.079
+   0.042,
+   0.078
   ],
   "examples": [
-   {
-    "name": "Ryan Jones",
-    "year": 2016,
-    "pick": 121,
-    "league": "NCAA",
-    "feature": 0.0603,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Patrick Wey",
     "year": 2009,
@@ -249,21 +239,11 @@
     "nhlGp": 9
    },
    {
-    "name": "Sean Lorenz",
-    "year": 2008,
-    "pick": 115,
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
     "league": "NCAA",
-    "feature": 0.0633,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Eric Knodel",
-    "year": 2009,
-    "pick": 128,
-    "league": "NCAA",
-    "feature": 0.063,
+    "feature": 0.0603,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -307,6 +287,26 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Doyle Somerby",
+    "year": 2012,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.055,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Sean Lorenz",
+    "year": 2008,
+    "pick": 115,
+    "league": "NCAA",
+    "feature": 0.0633,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -327,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 5.9,
-  "expected": 6.7,
+  "cohortExpected": 5.7,
+  "expected": 6.5,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -341,19 +341,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.039,
-   "gp": 15
+   "feature": 0.036,
+   "gp": 16
   },
-  "delta": -0.063
+  "delta": -0.066
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 15,
+  "gp": 16,
   "season": "2026-2027"
  },
- "rank": 21,
- "score": 6.7,
+ "rank": 22,
+ "score": 6.5,
  "rankStart": 13,
  "rankStartDate": "2026-10-06"
 }

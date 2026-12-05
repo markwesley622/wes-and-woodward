@@ -31,10 +31,10 @@
   {
    "league": "NCAA",
    "team": "Colorado College",
-   "gp": 16,
+   "gp": 17,
    "g": 0,
-   "a": 7,
-   "pts": 7,
+   "a": 8,
+   "pts": 8,
    "pm": 5,
    "pim": 4,
    "gaa": null,
@@ -72,10 +72,10 @@
     {
      "league": "NCAA",
      "team": "Colorado College",
-     "gp": 16,
+     "gp": 17,
      "g": 0,
-     "a": 7,
-     "pts": 7,
+     "a": 8,
+     "pts": 8,
      "pm": 5,
      "pim": 4,
      "gaa": null,
@@ -140,19 +140,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Colorado College",
-  "gp": 16,
+  "gp": 17,
   "g": 0,
-  "a": 7,
-  "pts": 7,
-  "pgp": 0.438,
-  "lineGp": 16,
-  "nhle": 0.085,
-  "nhlePace": 7.1,
+  "a": 8,
+  "pts": 8,
+  "pgp": 0.471,
+  "lineGp": 17,
+  "nhle": 0.091,
+  "nhlePace": 7.6,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0817,
-  "feature1": 0.085,
+  "feature": 0.0857,
+  "feature1": 0.091,
   "featureSeasons": 2
  },
  "league": {
@@ -178,8 +178,8 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 84,
-   "gp": 16,
-   "value": 0.4375,
+   "gp": 17,
+   "value": 0.4706,
    "percentile": 65.5,
    "percentileAllAges": 68.9,
    "allAgesN": 1198
@@ -187,25 +187,35 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 9.2,
+  "expected": 11.6,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 52.7,
-  "pRegular": 0.2,
+  "p90": 57.5,
+  "pRegular": 0.24,
   "pTopLine": 0.04,
-  "pAboveAvg": 0.12,
+  "pAboveAvg": 0.16,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.2,
+  "pCeiling": 0.24,
   "featureBand": [
-   0.059,
-   0.105
+   0.067,
+   0.11
   ],
   "examples": [
+   {
+    "name": "Curtis Gedig",
+    "year": 2009,
+    "pick": 204,
+    "league": "NCAA",
+    "feature": 0.0873,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Matt Hellickson",
     "year": 2017,
@@ -217,41 +227,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Jake Bischoff",
-    "year": 2012,
-    "pick": 185,
-    "league": "NCAA",
-    "feature": 0.0823,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 4
-   },
-   {
     "name": "Dean Stewart",
     "year": 2016,
     "pick": 188,
     "league": "NCAA",
     "feature": 0.083,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "John Gilmour",
-    "year": 2013,
-    "pick": 198,
-    "league": "NCAA",
-    "feature": 0.0773,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 37
-   },
-   {
-    "name": "Curtis Gedig",
-    "year": 2009,
-    "pick": 204,
-    "league": "NCAA",
-    "feature": 0.0873,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -267,16 +247,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Jack Sadek",
-    "year": 2015,
-    "pick": 204,
-    "league": "NCAA",
-    "feature": 0.0733,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Ben Marshall",
     "year": 2010,
     "pick": 201,
@@ -285,6 +255,36 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Jake Bischoff",
+    "year": 2012,
+    "pick": 185,
+    "league": "NCAA",
+    "feature": 0.0823,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 4
+   },
+   {
+    "name": "Marshall Warren",
+    "year": 2019,
+    "pick": 166,
+    "league": "NCAA",
+    "feature": 0.0867,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 8
+   },
+   {
+    "name": "Matt Bartkowski",
+    "year": 2008,
+    "pick": 190,
+    "league": "NCAA",
+    "feature": 0.0917,
+    "peak": 52.6,
+    "tier": "above average",
+    "nhlGp": 256
    }
   ]
  },
@@ -305,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 9.2,
-  "expected": 8.9,
+  "cohortExpected": 11.6,
+  "expected": 11.0,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -319,19 +319,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.085,
-   "gp": 16
+   "feature": 0.091,
+   "gp": 17
   },
-  "delta": 0.01
+  "delta": 0.016
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 16,
+  "gp": 17,
   "season": "2026-2027"
  },
- "rank": 16,
- "score": 8.9,
+ "rank": 15,
+ "score": 11.0,
  "rankStart": 28,
  "rankStartDate": "2026-10-06"
 }

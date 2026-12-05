@@ -31,11 +31,11 @@
   {
    "league": "HockeyAllsvenskan",
    "team": "Almtuna IS",
-   "gp": 25,
+   "gp": 26,
    "g": 5,
    "a": 8,
    "pts": 13,
-   "pm": -13,
+   "pm": -15,
    "pim": 10,
    "gaa": null,
    "svp": null,
@@ -106,11 +106,11 @@
     {
      "league": "HockeyAllsvenskan",
      "team": "Almtuna IS",
-     "gp": 25,
+     "gp": 26,
      "g": 5,
      "a": 8,
      "pts": 13,
-     "pm": -13,
+     "pm": -15,
      "pim": 10,
      "gaa": null,
      "svp": null,
@@ -225,20 +225,20 @@
   "table": "Allsvenskan",
   "coef": 0.351,
   "team": "Almtuna IS",
-  "gp": 30,
+  "gp": 31,
   "g": 5,
   "a": 8,
   "pts": 13,
-  "pgp": 0.52,
-  "lineGp": 25,
-  "nhle": 0.171,
-  "nhlePace": 14.4,
+  "pgp": 0.5,
+  "lineGp": 26,
+  "nhle": 0.165,
+  "nhlePace": 13.9,
   "lines": [
    "SHL",
    "HockeyAllsvenskan"
   ],
-  "feature": 0.1457,
-  "feature1": 0.171,
+  "feature": 0.1417,
+  "feature1": 0.165,
   "featureSeasons": 2
  },
  "league": {
@@ -264,29 +264,29 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 11,
-   "gp": 25,
-   "value": 0.52,
+   "gp": 26,
+   "value": 0.5,
    "percentile": 36.4,
-   "percentileAllAges": 68.1,
+   "percentileAllAges": 63.6,
    "allAgesN": 357
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 8.3,
+  "expected": 7.0,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 33.4,
-  "pRegular": 0.16,
-  "pTopLine": 0.08,
-  "pAboveAvg": 0.08,
+  "p90": 30.0,
+  "pRegular": 0.14,
+  "pTopLine": 0.06,
+  "pAboveAvg": 0.06,
   "pElite": 0.02,
   "poolN": 1236,
   "group": "F",
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.16,
+  "pCeiling": 0.14,
   "featureBand": [
    0.118,
    0.167
@@ -303,16 +303,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Yegor Serdyuk",
-    "year": 2019,
-    "pick": 165,
-    "league": "VHL",
-    "feature": 0.143,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Nikola Pasic",
     "year": 2019,
     "pick": 189,
@@ -323,24 +313,24 @@
     "nhlGp": 0
    },
    {
-    "name": "Matej Stransky",
-    "year": 2011,
+    "name": "Yegor Serdyuk",
+    "year": 2019,
     "pick": 165,
-    "league": "AHL",
-    "feature": 0.1473,
+    "league": "VHL",
+    "feature": 0.143,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Michael Schumacher",
-    "year": 2011,
-    "pick": 200,
+    "name": "Calvin Th\u00fcrkauf",
+    "year": 2016,
+    "pick": 185,
     "league": "AHL",
-    "feature": 0.1463,
+    "feature": 0.1397,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 3
    },
    {
     "name": "Skyler McKenzie",
@@ -363,14 +353,24 @@
     "nhlGp": 0
    },
    {
-    "name": "Calvin Th\u00fcrkauf",
-    "year": 2016,
-    "pick": 185,
+    "name": "Matej Stransky",
+    "year": 2011,
+    "pick": 165,
     "league": "AHL",
-    "feature": 0.1397,
+    "feature": 0.1473,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 3
+    "nhlGp": 0
+   },
+   {
+    "name": "Henrik Bj\u00f6rklund",
+    "year": 2009,
+    "pick": 111,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.1387,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -391,8 +391,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 8.3,
-  "expected": 8.2,
+  "cohortExpected": 7.0,
+  "expected": 7.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -405,19 +405,19 @@
   "to": {
    "season": "2026-2027",
    "league": "HockeyAllsvenskan",
-   "feature": 0.171,
-   "gp": 25
+   "feature": 0.165,
+   "gp": 26
   },
-  "delta": 0.076
+  "delta": 0.07
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 25,
+  "gp": 26,
   "season": "2026-2027"
  },
- "rank": 17,
- "score": 8.2,
+ "rank": 18,
+ "score": 7.1,
  "rankStart": 27,
  "rankStartDate": "2026-10-06"
 }

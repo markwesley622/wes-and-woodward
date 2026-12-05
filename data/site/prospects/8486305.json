@@ -31,11 +31,11 @@
   {
    "league": "OHL",
    "team": "Erie Otters",
-   "gp": 23,
+   "gp": 24,
    "g": 9,
    "a": 5,
    "pts": 14,
-   "pm": -5,
+   "pm": -7,
    "pim": 4,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "OHL",
      "team": "Erie Otters",
-     "gp": 23,
+     "gp": 24,
      "g": 9,
      "a": 5,
      "pts": 14,
-     "pm": -5,
+     "pm": -7,
      "pim": 4,
      "gaa": null,
      "svp": null,
@@ -164,19 +164,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Erie Otters",
-  "gp": 23,
+  "gp": 24,
   "g": 9,
   "a": 5,
   "pts": 14,
-  "pgp": 0.609,
-  "lineGp": 23,
-  "nhle": 0.088,
-  "nhlePace": 7.4,
+  "pgp": 0.583,
+  "lineGp": 24,
+  "nhle": 0.084,
+  "nhlePace": 7.1,
   "lines": [
    "OHL"
   ],
-  "feature": 0.076,
-  "feature1": 0.088,
+  "feature": 0.0733,
+  "feature1": 0.084,
   "featureSeasons": 2
  },
  "league": {
@@ -192,16 +192,16 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 23,
-   "value": 0.6087,
-   "percentile": 61.6,
-   "percentileAllAges": 62.7,
+   "gp": 24,
+   "value": 0.5833,
+   "percentile": 59.3,
+   "percentileAllAges": 60.5,
    "allAgesN": 1875
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 6.0,
+  "expected": 6.1,
   "median": 0.0,
   "p75": 0.0,
   "p90": 26.5,
@@ -221,14 +221,24 @@
   ],
   "examples": [
    {
-    "name": "Mitchell Hoelscher",
-    "year": 2018,
-    "pick": 172,
-    "league": "OHL",
-    "feature": 0.0767,
+    "name": "Avery Peterson",
+    "year": 2013,
+    "pick": 167,
+    "league": "USHL",
+    "feature": 0.073,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Steven Lorentz",
+    "year": 2015,
+    "pick": 186,
+    "league": "OHL",
+    "feature": 0.0733,
+    "peak": 18.0,
+    "tier": "replacement level",
+    "nhlGp": 381
    },
    {
     "name": "Mason Appleton",
@@ -241,54 +251,14 @@
     "nhlGp": 467
    },
    {
-    "name": "David Cotton",
-    "year": 2015,
-    "pick": 169,
-    "league": "USHL",
-    "feature": 0.079,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Mitch Callahan",
-    "year": 2009,
-    "pick": 180,
-    "league": "WHL",
-    "feature": 0.0793,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 5
-   },
-   {
-    "name": "Ryan McGregor",
-    "year": 2017,
+    "name": "Mitchell Hoelscher",
+    "year": 2018,
     "pick": 172,
     "league": "OHL",
-    "feature": 0.0813,
+    "feature": 0.0767,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Avery Peterson",
-    "year": 2013,
-    "pick": 167,
-    "league": "USHL",
-    "feature": 0.073,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Max McCormick",
-    "year": 2011,
-    "pick": 171,
-    "league": "USHL",
-    "feature": 0.0807,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 94
    },
    {
     "name": "Austin Carroll",
@@ -299,6 +269,36 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Tommy Wingels",
+    "year": 2008,
+    "pick": 177,
+    "league": "USHL",
+    "feature": 0.069,
+    "peak": 58.2,
+    "tier": "above average",
+    "nhlGp": 448
+   },
+   {
+    "name": "Dominik Kubal\u00edk",
+    "year": 2013,
+    "pick": 191,
+    "league": "OHL",
+    "feature": 0.073,
+    "peak": 76.8,
+    "tier": "top-line",
+    "nhlGp": 357
+   },
+   {
+    "name": "Tyler Randell",
+    "year": 2009,
+    "pick": 176,
+    "league": "OHL",
+    "feature": 0.067,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 27
    }
   ]
  },
@@ -319,7 +319,7 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 6.0,
+  "cohortExpected": 6.1,
   "expected": 6.8,
   "tier": "replacement level"
  },
@@ -333,18 +333,18 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.088,
-   "gp": 23
+   "feature": 0.084,
+   "gp": 24
   },
-  "delta": 0.036
+  "delta": 0.032
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 23,
+  "gp": 24,
   "season": "2026-2027"
  },
- "rank": 20,
+ "rank": 19,
  "score": 6.8,
  "rankStart": 21,
  "rankStartDate": "2026-10-06"

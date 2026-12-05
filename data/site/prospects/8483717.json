@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Ferris State Univ.",
-   "gp": 14,
-   "g": 3,
+   "gp": 15,
+   "g": 5,
    "a": 3,
-   "pts": 6,
-   "pm": -6,
+   "pts": 8,
+   "pm": -4,
    "pim": 6,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Ferris State Univ.",
-     "gp": 14,
-     "g": 3,
+     "gp": 15,
+     "g": 5,
      "a": 3,
-     "pts": 6,
-     "pm": -6,
+     "pts": 8,
+     "pm": -4,
      "pim": 6,
      "gaa": null,
      "svp": null,
@@ -201,19 +201,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Ferris State Univ.",
-  "gp": 14,
-  "g": 3,
+  "gp": 15,
+  "g": 5,
   "a": 3,
-  "pts": 6,
-  "pgp": 0.429,
-  "lineGp": 14,
-  "nhle": 0.083,
-  "nhlePace": 7.0,
+  "pts": 8,
+  "pgp": 0.533,
+  "lineGp": 15,
+  "nhle": 0.103,
+  "nhlePace": 8.7,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0737,
-  "feature1": 0.083,
+  "feature": 0.087,
+  "feature1": 0.103,
   "featureSeasons": 2
  },
  "league": {
@@ -239,10 +239,10 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 167,
-   "gp": 14,
-   "value": 0.4286,
-   "percentile": 48.5,
-   "percentileAllAges": 48.8,
+   "gp": 15,
+   "value": 0.5333,
+   "percentile": 60.5,
+   "percentileAllAges": 63.7,
    "allAgesN": 2233
   }
  },
@@ -263,26 +263,66 @@
   "tier": "replacement level",
   "pCeiling": 0.0,
   "featureBand": [
-   0.037,
-   0.111
+   0.057,
+   0.118
   ],
   "examples": [
    {
-    "name": "Jack Becker",
-    "year": 2015,
-    "pick": 195,
+    "name": "Eric Ciccolini",
+    "year": 2019,
+    "pick": 205,
     "league": "NCAA",
-    "feature": 0.0757,
+    "feature": 0.0837,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Patrick Shea",
-    "year": 2015,
-    "pick": 192,
+    "name": "McKade Webster",
+    "year": 2019,
+    "pick": 213,
     "league": "NCAA",
-    "feature": 0.0707,
+    "feature": 0.084,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Skyler Brind'Amour",
+    "year": 2017,
+    "pick": 177,
+    "league": "NCAA",
+    "feature": 0.088,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 6
+   },
+   {
+    "name": "Luke Loheit",
+    "year": 2018,
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.0813,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Michael Cichy",
+    "year": 2009,
+    "pick": 199,
+    "league": "NCAA",
+    "feature": 0.094,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Avery Peterson",
+    "year": 2013,
+    "pick": 167,
+    "league": "NCAA",
+    "feature": 0.086,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -298,51 +338,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Greg Burke",
-    "year": 2008,
-    "pick": 174,
+    "name": "Christopher Brown",
+    "year": 2014,
+    "pick": 151,
     "league": "NCAA",
-    "feature": 0.071,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Luke Loheit",
-    "year": 2018,
-    "pick": 194,
-    "league": "NCAA",
-    "feature": 0.0813,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Eric Ciccolini",
-    "year": 2019,
-    "pick": 205,
-    "league": "NCAA",
-    "feature": 0.0837,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brendan Collier",
-    "year": 2012,
-    "pick": 189,
-    "league": "NCAA",
-    "feature": 0.065,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "McKade Webster",
-    "year": 2019,
-    "pick": 213,
-    "league": "NCAA",
-    "feature": 0.084,
+    "feature": 0.0887,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -380,15 +380,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.083,
-   "gp": 14
+   "feature": 0.103,
+   "gp": 15
   },
-  "delta": 0.028
+  "delta": 0.048
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 14,
+  "gp": 15,
   "season": "2026-2027"
  },
  "rank": 34,
