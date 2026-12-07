@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Miami Univ. (Ohio)",
-   "gp": 17,
-   "g": 2,
+   "gp": 18,
+   "g": 3,
    "a": 2,
-   "pts": 4,
-   "pm": -1,
+   "pts": 5,
+   "pm": 0,
    "pim": 4,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Miami Univ. (Ohio)",
-     "gp": 17,
-     "g": 2,
+     "gp": 18,
+     "g": 3,
      "a": 2,
-     "pts": 4,
-     "pm": -1,
+     "pts": 5,
+     "pm": 0,
      "pim": 4,
      "gaa": null,
      "svp": null,
@@ -140,19 +140,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Miami Univ. (Ohio)",
-  "gp": 17,
-  "g": 2,
+  "gp": 18,
+  "g": 3,
   "a": 2,
-  "pts": 4,
-  "pgp": 0.235,
-  "lineGp": 17,
-  "nhle": 0.046,
-  "nhlePace": 3.9,
+  "pts": 5,
+  "pgp": 0.278,
+  "lineGp": 18,
+  "nhle": 0.054,
+  "nhlePace": 4.5,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0353,
-  "feature1": 0.046,
+  "feature": 0.0407,
+  "feature1": 0.054,
   "featureSeasons": 2
  },
  "league": {
@@ -178,10 +178,10 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 120,
-   "gp": 17,
-   "value": 0.2353,
-   "percentile": 28.3,
-   "percentileAllAges": 24.1,
+   "gp": 18,
+   "value": 0.2778,
+   "percentile": 35.0,
+   "percentileAllAges": 35.8,
    "allAgesN": 2233
   }
  },
@@ -207,6 +207,46 @@
   ],
   "examples": [
    {
+    "name": "Jake Jackson",
+    "year": 2013,
+    "pick": 201,
+    "league": "NCAA",
+    "feature": 0.0397,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Patrick Johnson",
+    "year": 2008,
+    "pick": 206,
+    "league": "NCAA",
+    "feature": 0.0377,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brendan Collier",
+    "year": 2012,
+    "pick": 189,
+    "league": "NCAA",
+    "feature": 0.0387,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Greg Burke",
+    "year": 2008,
+    "pick": 174,
+    "league": "NCAA",
+    "feature": 0.0417,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Matthew Beattie",
     "year": 2012,
     "pick": 207,
@@ -227,61 +267,21 @@
     "nhlGp": 0
    },
    {
-    "name": "Patrick Johnson",
-    "year": 2008,
-    "pick": 206,
-    "league": "NCAA",
-    "feature": 0.0377,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jake Jackson",
-    "year": 2013,
-    "pick": 201,
-    "league": "NCAA",
-    "feature": 0.0397,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Brendan Collier",
-    "year": 2012,
-    "pick": 189,
-    "league": "NCAA",
-    "feature": 0.0387,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Maxwell Tardy",
+    "name": "Michael Cichy",
     "year": 2009,
-    "pick": 202,
+    "pick": 199,
     "league": "NCAA",
-    "feature": 0.0293,
+    "feature": 0.0473,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Brad Navin",
-    "year": 2011,
-    "pick": 197,
+    "name": "Jedd Soleway",
+    "year": 2013,
+    "pick": 193,
     "league": "NCAA",
-    "feature": 0.026,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jared Fiegl",
-    "year": 2014,
-    "pick": 191,
-    "league": "NCAA",
-    "feature": 0.0263,
+    "feature": 0.048,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -319,15 +319,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.046,
-   "gp": 17
+   "feature": 0.054,
+   "gp": 18
   },
-  "delta": 0.032
+  "delta": 0.04
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 17,
+  "gp": 18,
   "season": "2026-2027"
  },
  "rank": 28,

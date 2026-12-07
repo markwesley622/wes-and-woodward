@@ -31,12 +31,12 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 25,
+   "gp": 26,
    "g": 10,
-   "a": 11,
-   "pts": 21,
-   "pm": 3,
-   "pim": 11,
+   "a": 12,
+   "pts": 22,
+   "pm": 2,
+   "pim": 13,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -89,12 +89,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 25,
+     "gp": 26,
      "g": 10,
-     "a": 11,
-     "pts": 21,
-     "pm": 3,
-     "pim": 11,
+     "a": 12,
+     "pts": 22,
+     "pm": 2,
+     "pim": 13,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -298,19 +298,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 25,
+  "gp": 26,
   "g": 10,
-  "a": 11,
-  "pts": 21,
-  "pgp": 0.84,
-  "lineGp": 25,
-  "nhle": 0.327,
-  "nhlePace": 27.5,
+  "a": 12,
+  "pts": 22,
+  "pgp": 0.846,
+  "lineGp": 26,
+  "nhle": 0.329,
+  "nhlePace": 27.6,
   "lines": [
    "AHL"
   ],
-  "feature": 0.2947,
-  "feature1": 0.327,
+  "feature": 0.296,
+  "feature1": 0.329,
   "featureSeasons": 2
  },
  "league": {
@@ -336,8 +336,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 25,
-   "value": 0.84,
+   "gp": 26,
+   "value": 0.8462,
    "percentile": 82.9,
    "percentileAllAges": 85.2,
    "allAgesN": 642
@@ -405,6 +405,16 @@
     "nhlGp": 170
    },
    {
+    "name": "Jordan Weal",
+    "year": 2010,
+    "pick": 70,
+    "league": "AHL",
+    "feature": 0.3067,
+    "peak": 27.9,
+    "tier": "below average",
+    "nhlGp": 218
+   },
+   {
     "name": "Max Reinhart",
     "year": 2010,
     "pick": 64,
@@ -433,16 +443,6 @@
     "peak": 28.7,
     "tier": "below average",
     "nhlGp": 299
-   },
-   {
-    "name": "Jordan Weal",
-    "year": 2010,
-    "pick": 70,
-    "league": "AHL",
-    "feature": 0.3067,
-    "peak": 27.9,
-    "tier": "below average",
-    "nhlGp": 218
    }
   ]
  },
@@ -477,15 +477,15 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.327,
-   "gp": 25
+   "feature": 0.329,
+   "gp": 26
   },
-  "delta": 0.097
+  "delta": 0.099
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 25,
+  "gp": 26,
   "season": "2026-2027"
  },
  "rank": 7,

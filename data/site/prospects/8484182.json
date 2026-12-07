@@ -31,12 +31,12 @@
   {
    "league": "NCAA",
    "team": "Univ. of Massachusetts",
-   "gp": 16,
+   "gp": 17,
    "g": 3,
    "a": 0,
    "pts": 3,
    "pm": -2,
-   "pim": 12,
+   "pim": 14,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "NCAA",
      "team": "Univ. of Massachusetts",
-     "gp": 16,
+     "gp": 17,
      "g": 3,
      "a": 0,
      "pts": 3,
      "pm": -2,
-     "pim": 12,
+     "pim": 14,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Massachusetts",
-  "gp": 16,
+  "gp": 17,
   "g": 3,
   "a": 0,
   "pts": 3,
-  "pgp": 0.188,
-  "lineGp": 16,
-  "nhle": 0.036,
-  "nhlePace": 3.0,
+  "pgp": 0.176,
+  "lineGp": 17,
+  "nhle": 0.034,
+  "nhlePace": 2.9,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.058,
-  "feature1": 0.036,
+  "feature": 0.0567,
+  "feature1": 0.034,
   "featureSeasons": 2
  },
  "league": {
@@ -200,8 +200,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 75,
-   "gp": 16,
-   "value": 0.1875,
+   "gp": 17,
+   "value": 0.1765,
    "percentile": 36.0,
    "percentileAllAges": 36.3,
    "allAgesN": 1198
@@ -225,49 +225,9 @@
   "pCeiling": 0.1,
   "featureBand": [
    0.042,
-   0.078
+   0.076
   ],
   "examples": [
-   {
-    "name": "Patrick Wey",
-    "year": 2009,
-    "pick": 115,
-    "league": "NCAA",
-    "feature": 0.0593,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 9
-   },
-   {
-    "name": "Ryan Jones",
-    "year": 2016,
-    "pick": 121,
-    "league": "NCAA",
-    "feature": 0.0603,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Carter Berger",
-    "year": 2019,
-    "pick": 106,
-    "league": "NCAA",
-    "feature": 0.057,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Tyler Inamoto",
-    "year": 2017,
-    "pick": 133,
-    "league": "NCAA",
-    "feature": 0.0577,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Ryan Hegarty",
     "year": 2008,
@@ -289,11 +249,51 @@
     "nhlGp": 0
    },
    {
+    "name": "Carter Berger",
+    "year": 2019,
+    "pick": 106,
+    "league": "NCAA",
+    "feature": 0.057,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Patrick Wey",
+    "year": 2009,
+    "pick": 115,
+    "league": "NCAA",
+    "feature": 0.0593,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 9
+   },
+   {
     "name": "Doyle Somerby",
     "year": 2012,
     "pick": 125,
     "league": "NCAA",
     "feature": 0.055,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Tyler Inamoto",
+    "year": 2017,
+    "pick": 133,
+    "league": "NCAA",
+    "feature": 0.0577,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
+    "league": "NCAA",
+    "feature": 0.0603,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -341,15 +341,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.036,
-   "gp": 16
+   "feature": 0.034,
+   "gp": 17
   },
-  "delta": -0.066
+  "delta": -0.068
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 16,
+  "gp": 17,
   "season": "2026-2027"
  },
  "rank": 22,

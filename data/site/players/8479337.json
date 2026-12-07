@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 28,
+  "gp": 29,
   "goals": 9,
   "assists": 10,
   "points": 19,
-  "plusMinus": 6,
+  "plusMinus": 4,
   "pim": 15,
-  "shots": 97,
-  "shootingPct": 0.092784,
-  "toiPerGame": "19:39",
+  "shots": 98,
+  "shootingPct": 0.091837,
+  "toiPerGame": "19:35",
   "ppPoints": 6,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 28,
+   "gp": 29,
    "goals": 9,
    "assists": 10,
    "points": 19,
-   "plusMinus": 6,
+   "plusMinus": 4,
    "pim": 15
   }
  ],
@@ -60,50 +60,50 @@
   "name": "Alex DeBrincat",
   "position": "R",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8479337.png",
-  "gamesPlayed": 28,
+  "gamesPlayed": 29,
   "goals": 9,
   "assists": 10,
   "points": 19,
-  "shots": 97,
-  "shootingPct": 0.092784,
-  "toiPerGame": 1178.6,
-  "ixG": 10.95,
-  "goalsAboveExpected": -1.95,
-  "gameScore": 25.54,
+  "shots": 98,
+  "shootingPct": 0.091837,
+  "toiPerGame": 1175.3,
+  "ixG": 11.12,
+  "goalsAboveExpected": -2.12,
+  "gameScore": 25.86,
   "fiveOnFive": {
-   "icetimeMinutes": 434.3,
+   "icetimeMinutes": 445.9,
    "onIceXgPct": 0.56,
-   "onIceCorsiPct": 0.54,
+   "onIceCorsiPct": 0.55,
    "ixgPer60": 0.884,
-   "pctl_onIceXgPct": 76.6,
-   "pctl_ixgPer60": 78.9,
+   "pctl_onIceXgPct": 77.1,
+   "pctl_ixgPer60": 81.2,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 1.15,
-   "percentile": 92
+   "value": 1.11,
+   "percentile": 91
   },
   "Offense": {
-   "value": 2.4,
-   "percentile": 85
+   "value": 2.2,
+   "percentile": 84
   },
   "Defense": {
-   "value": 2.1,
+   "value": 2.3,
    "percentile": 94
   },
   "Net": {
    "value": 4.5,
-   "percentile": 92
+   "percentile": 91
   }
  },
  "score": {
-  "value": 78.8,
-  "low": 70.5,
-  "high": 85.3,
+  "value": 78.4,
+  "low": 70.0,
+  "high": 85.0,
   "isolated": 68.9,
-  "production": 82.1,
+  "production": 81.5,
   "weightIsolated": 0.388,
   "sustainable": 57.6,
   "results": 81.3,
@@ -111,7 +111,7 @@
   "goalsBlended": 4.0,
   "goalsSustainable": 2.6,
   "goalsResults": 6.2,
-  "gameScore": 28.81,
+  "gameScore": 29.08,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -214,14 +214,14 @@
   "neighbors": [
    {
     "rank": 77,
-    "name": "Kent Johnson",
-    "team": "CBJ",
+    "name": "Elias Lindholm",
+    "team": "BOS",
     "gp": 26,
     "pos": "C",
-    "value": 78.9,
-    "isolated": 80.0,
-    "production": 76.3,
-    "weight": 0.35,
+    "value": 78.7,
+    "isolated": 73.9,
+    "production": 79.0,
+    "weight": 0.33,
     "isMe": false
    },
    {
@@ -230,9 +230,9 @@
     "team": "TOR",
     "gp": 27,
     "pos": "C",
-    "value": 78.9,
+    "value": 78.6,
     "isolated": 73.6,
-    "production": 79.6,
+    "production": 79.1,
     "weight": 0.34,
     "isMe": false
    },
@@ -242,34 +242,34 @@
     "team": "DET",
     "gp": 28,
     "pos": "R",
-    "value": 78.8,
+    "value": 78.4,
     "isolated": 68.9,
-    "production": 82.1,
+    "production": 81.5,
     "weight": 0.39,
     "isMe": true
    },
    {
     "rank": 80,
-    "name": "Jesper Bratt",
-    "team": "N.J",
-    "gp": 28,
-    "pos": "L",
-    "value": 78.7,
-    "isolated": 68.9,
-    "production": 81.3,
-    "weight": 0.35,
-    "isMe": false
-   },
-   {
-    "rank": 81,
     "name": "Drake Batherson",
     "team": "OTT",
     "gp": 30,
     "pos": "R",
-    "value": 78.6,
+    "value": 78.4,
     "isolated": 74.1,
-    "production": 79.1,
+    "production": 78.7,
     "weight": 0.37,
+    "isMe": false
+   },
+   {
+    "rank": 81,
+    "name": "Kent Johnson",
+    "team": "CBJ",
+    "gp": 26,
+    "pos": "C",
+    "value": 78.3,
+    "isolated": 80.0,
+    "production": 75.2,
+    "weight": 0.35,
     "isMe": false
    }
   ],
@@ -8029,12 +8029,36 @@
     "moneypuck": 0.575,
     "hockeystatcards": 1.05
    }
+  },
+  {
+   "gameId": 2026020464,
+   "date": "2026-12-05",
+   "opponent": "BOS",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -2,
+   "shots": 1,
+   "pim": 0,
+   "toi": 18.0,
+   "ixg": 0.18,
+   "xgf": 0.43,
+   "xga": 0.15,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": 0.27,
+   "gameScoreParts": {
+    "moneypuck": 0.325,
+    "hockeystatcards": 0.21
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 1.03,
-  "games": 28,
+  "average": 1.0,
+  "games": 29,
   "best": {
    "date": "2026-10-13",
    "opponent": "NJD",
@@ -8048,7 +8072,7 @@
   "above2": 5,
   "below0": 6
  },
- "detGames": 28,
+ "detGames": 29,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8061,5 +8085,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-05T05:15:01-08:00"
+ "updatedAt": "2026-12-06T09:22:22-08:00"
 }

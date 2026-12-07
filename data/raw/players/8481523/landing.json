@@ -55,11 +55,11 @@
    "subSeason": {
     "assists": 6,
     "gameWinningGoals": 0,
-    "gamesPlayed": 27,
+    "gamesPlayed": 28,
     "goals": 2,
     "otGoals": 0,
-    "pim": 10,
-    "plusMinus": -1,
+    "pim": 12,
+    "plusMinus": -2,
     "points": 8,
     "powerPlayGoals": 1,
     "powerPlayPoints": 2,
@@ -71,11 +71,11 @@
    "career": {
     "assists": 91,
     "gameWinningGoals": 6,
-    "gamesPlayed": 333,
+    "gamesPlayed": 334,
     "goals": 53,
     "otGoals": 1,
-    "pim": 195,
-    "plusMinus": -54,
+    "pim": 197,
+    "plusMinus": -55,
     "points": 144,
     "powerPlayGoals": 11,
     "powerPlayPoints": 37,
@@ -89,14 +89,14 @@
  "careerTotals": {
   "regularSeason": {
    "assists": 91,
-   "avgToi": "16:02",
-   "faceoffWinningPctg": 0.3666,
+   "avgToi": "16:01",
+   "faceoffWinningPctg": 0.3664,
    "gameWinningGoals": 6,
-   "gamesPlayed": 333,
+   "gamesPlayed": 334,
    "goals": 53,
    "otGoals": 1,
-   "pim": 195,
-   "plusMinus": -54,
+   "pim": 197,
+   "plusMinus": -55,
    "points": 144,
    "powerPlayGoals": 11,
    "powerPlayPoints": 37,
@@ -128,6 +128,24 @@
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-05",
+   "gameId": 2026020464,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "BOS",
+   "pim": 2,
+   "plusMinus": -1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 19,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "DET",
+   "toi": "13:34"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-03",
@@ -199,24 +217,6 @@
    "shots": 0,
    "teamAbbrev": "DET",
    "toi": "13:48"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-25",
-   "gameId": 2026020394,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "VAN",
-   "pim": 0,
-   "plusMinus": 1,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 18,
-   "shorthandedGoals": 0,
-   "shots": 1,
-   "teamAbbrev": "DET",
-   "toi": "14:20"
   }
  ],
  "seasonTotals": [
@@ -753,16 +753,16 @@
   },
   {
    "assists": 0,
-   "avgToi": "14:27",
-   "faceoffWinningPctg": 0.388889,
+   "avgToi": "14:18",
+   "faceoffWinningPctg": 0.378378,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 5,
+   "gamesPlayed": 6,
    "goals": 0,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
-   "pim": 0,
-   "plusMinus": 0,
+   "pim": 2,
+   "plusMinus": -1,
    "points": 0,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
@@ -857,6 +857,16 @@
    "playerSlug": "kirby-dach-8481523"
   },
   {
+   "playerId": 8484160,
+   "lastName": {
+    "default": "Danielson"
+   },
+   "firstName": {
+    "default": "Nate"
+   },
+   "playerSlug": "nate-danielson-8484160"
+  },
+  {
    "playerId": 8479337,
    "lastName": {
     "default": "DeBrincat"
@@ -865,6 +875,16 @@
     "default": "Alex"
    },
    "playerSlug": "alex-debrincat-8479337"
+  },
+  {
+   "playerId": 8482762,
+   "lastName": {
+    "default": "Edvinsson"
+   },
+   "firstName": {
+    "default": "Simon"
+   },
+   "playerSlug": "simon-edvinsson-8482762"
   },
   {
    "playerId": 8477971,

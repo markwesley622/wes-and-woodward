@@ -75,15 +75,15 @@
    "onIceXgPct": 0.5,
    "onIceCorsiPct": 0.49,
    "ixgPer60": 0.825,
-   "pctl_onIceXgPct": 41.4,
-   "pctl_ixgPer60": 70.9,
+   "pctl_onIceXgPct": 43.5,
+   "pctl_ixgPer60": 71.6,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
    "value": -0.12,
-   "percentile": 19
+   "percentile": 20
   },
   "Offense": {
    "value": -3.1,
@@ -91,7 +91,7 @@
   },
   "Defense": {
    "value": -0.9,
-   "percentile": 22
+   "percentile": 23
   },
   "Net": {
    "value": -4.0,
@@ -99,15 +99,15 @@
   }
  },
  "score": {
-  "value": 28.3,
-  "low": 19.5,
-  "high": 39.2,
+  "value": 28.2,
+  "low": 19.4,
+  "high": 39.1,
   "isolated": 26.2,
-  "production": 29.5,
+  "production": 29.4,
   "weightIsolated": 0.292,
   "sustainable": 31.4,
   "results": 21.7,
-  "percentile": 15.9,
+  "percentile": 15.5,
   "goalsBlended": -1.8,
   "goalsSustainable": -1.3,
   "goalsResults": -2.6,
@@ -210,66 +210,66 @@
    "CF/60": 1.5,
    "CA/60": 0.64
   },
-  "rank": 577,
+  "rank": 580,
   "neighbors": [
    {
-    "rank": 575,
-    "name": "Kyle Burroughs",
-    "team": "DAL",
-    "gp": 10,
-    "pos": "D",
-    "value": 28.4,
-    "isolated": 39.4,
-    "production": 27.6,
-    "weight": 0.1,
-    "isMe": false
-   },
-   {
-    "rank": 576,
-    "name": "Matt Rempe",
-    "team": "NYR",
-    "gp": 11,
-    "pos": "C",
-    "value": 28.3,
-    "isolated": 41.1,
-    "production": 27.6,
-    "weight": 0.08,
-    "isMe": false
-   },
-   {
-    "rank": 577,
-    "name": "Michael Rasmussen",
-    "team": "DET",
-    "gp": 27,
-    "pos": "C",
-    "value": 28.3,
-    "isolated": 26.2,
-    "production": 29.5,
-    "weight": 0.29,
-    "isMe": true
-   },
-   {
     "rank": 578,
+    "name": "Cody Ceci",
+    "team": "L.A",
+    "gp": 15,
+    "pos": "D",
+    "value": 28.2,
+    "isolated": 33.4,
+    "production": 27.4,
+    "weight": 0.19,
+    "isMe": false
+   },
+   {
+    "rank": 579,
     "name": "Justin Danforth",
     "team": "BUF",
     "gp": 8,
     "pos": "R",
-    "value": 28.3,
+    "value": 28.2,
     "isolated": 35.8,
     "production": 28.0,
     "weight": 0.07,
     "isMe": false
    },
    {
-    "rank": 579,
-    "name": "Marc Gatcomb",
-    "team": "VGK",
-    "gp": 28,
+    "rank": 580,
+    "name": "Michael Rasmussen",
+    "team": "DET",
+    "gp": 27,
     "pos": "C",
-    "value": 28.3,
-    "isolated": 23.3,
-    "production": 30.2,
-    "weight": 0.23,
+    "value": 28.2,
+    "isolated": 26.2,
+    "production": 29.4,
+    "weight": 0.29,
+    "isMe": true
+   },
+   {
+    "rank": 581,
+    "name": "Trevor Zegras",
+    "team": "PHI",
+    "gp": 31,
+    "pos": "C",
+    "value": 28.2,
+    "isolated": 16.2,
+    "production": 38.8,
+    "weight": 0.39,
+    "isMe": false
+   },
+   {
+    "rank": 582,
+    "name": "Daemon Hunt",
+    "team": "NSH",
+    "gp": 11,
+    "pos": "D",
+    "value": 28.2,
+    "isolated": 39.6,
+    "production": 27.0,
+    "weight": 0.12,
     "isMe": false
    }
   ],
@@ -8007,5 +8007,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-05T05:16:46-08:00"
+ "updatedAt": "2026-12-06T13:08:45-08:00"
 }

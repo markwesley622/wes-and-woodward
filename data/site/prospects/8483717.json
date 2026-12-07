@@ -31,7 +31,7 @@
   {
    "league": "NCAA",
    "team": "Ferris State Univ.",
-   "gp": 15,
+   "gp": 16,
    "g": 5,
    "a": 3,
    "pts": 8,
@@ -72,7 +72,7 @@
     {
      "league": "NCAA",
      "team": "Ferris State Univ.",
-     "gp": 15,
+     "gp": 16,
      "g": 5,
      "a": 3,
      "pts": 8,
@@ -201,19 +201,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Ferris State Univ.",
-  "gp": 15,
+  "gp": 16,
   "g": 5,
   "a": 3,
   "pts": 8,
-  "pgp": 0.533,
-  "lineGp": 15,
-  "nhle": 0.103,
-  "nhlePace": 8.7,
+  "pgp": 0.5,
+  "lineGp": 16,
+  "nhle": 0.097,
+  "nhlePace": 8.1,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.087,
-  "feature1": 0.103,
+  "feature": 0.083,
+  "feature1": 0.097,
   "featureSeasons": 2
  },
  "league": {
@@ -239,10 +239,10 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 167,
-   "gp": 15,
-   "value": 0.5333,
-   "percentile": 60.5,
-   "percentileAllAges": 63.7,
+   "gp": 16,
+   "value": 0.5,
+   "percentile": 48.5,
+   "percentileAllAges": 49.7,
    "allAgesN": 2233
   }
  },
@@ -264,7 +264,7 @@
   "pCeiling": 0.0,
   "featureBand": [
    0.057,
-   0.118
+   0.115
   ],
   "examples": [
    {
@@ -273,6 +273,16 @@
     "pick": 205,
     "league": "NCAA",
     "feature": 0.0837,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Luke Loheit",
+    "year": 2018,
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.0813,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -288,6 +298,26 @@
     "nhlGp": 0
    },
    {
+    "name": "Louis Nanne",
+    "year": 2012,
+    "pick": 188,
+    "league": "NCAA",
+    "feature": 0.078,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jack Becker",
+    "year": 2015,
+    "pick": 195,
+    "league": "NCAA",
+    "feature": 0.0757,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Skyler Brind'Amour",
     "year": 2017,
     "pick": 177,
@@ -296,26 +326,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 6
-   },
-   {
-    "name": "Luke Loheit",
-    "year": 2018,
-    "pick": 194,
-    "league": "NCAA",
-    "feature": 0.0813,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Michael Cichy",
-    "year": 2009,
-    "pick": 199,
-    "league": "NCAA",
-    "feature": 0.094,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
    },
    {
     "name": "Avery Peterson",
@@ -328,21 +338,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Louis Nanne",
-    "year": 2012,
-    "pick": 188,
+    "name": "Michael Cichy",
+    "year": 2009,
+    "pick": 199,
     "league": "NCAA",
-    "feature": 0.078,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Christopher Brown",
-    "year": 2014,
-    "pick": 151,
-    "league": "NCAA",
-    "feature": 0.0887,
+    "feature": 0.094,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -380,15 +380,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.103,
-   "gp": 15
+   "feature": 0.097,
+   "gp": 16
   },
-  "delta": 0.048
+  "delta": 0.042
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 15,
+  "gp": 16,
   "season": "2026-2027"
  },
  "rank": 34,

@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 28,
+  "gp": 29,
   "goals": 0,
   "assists": 4,
   "points": 4,
-  "plusMinus": -6,
+  "plusMinus": -7,
   "pim": 34,
   "shots": 30,
   "shootingPct": 0.0,
-  "toiPerGame": "20:52",
+  "toiPerGame": "20:50",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 28,
+   "gp": 29,
    "goals": 0,
    "assists": 4,
    "points": 4,
-   "plusMinus": -6,
+   "plusMinus": -7,
    "pim": 34
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Ben Chiarot",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475279.png",
-  "gamesPlayed": 28,
+  "gamesPlayed": 29,
   "goals": 0,
   "assists": 4,
   "points": 4,
   "shots": 30,
   "shootingPct": 0.0,
-  "toiPerGame": 1251.8,
+  "toiPerGame": 1249.8,
   "ixG": 1.12,
   "goalsAboveExpected": -1.12,
-  "gameScore": 5.35,
+  "gameScore": 5.5,
   "fiveOnFive": {
-   "icetimeMinutes": 514.2,
+   "icetimeMinutes": 531.5,
    "onIceXgPct": 0.5,
    "onIceCorsiPct": 0.51,
-   "ixgPer60": 0.127,
-   "pctl_onIceXgPct": 47.4,
-   "pctl_ixgPer60": 23.7,
+   "ixgPer60": 0.123,
+   "pctl_onIceXgPct": 49.4,
+   "pctl_ixgPer60": 21.5,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.03,
-   "percentile": 30
+   "value": 0.0,
+   "percentile": 27
   },
   "Offense": {
-   "value": 0.0,
+   "value": 0.1,
    "percentile": 65
   },
   "Defense": {
-   "value": -1.5,
-   "percentile": 13
+   "value": -1.8,
+   "percentile": 9
   },
   "Net": {
-   "value": -1.4,
-   "percentile": 33
+   "value": -1.7,
+   "percentile": 29
   }
  },
  "score": {
-  "value": 32.6,
-  "low": 23.8,
-  "high": 42.9,
+  "value": 32.1,
+  "low": 23.4,
+  "high": 42.3,
   "isolated": 31.7,
-  "production": 33.4,
+  "production": 32.6,
   "weightIsolated": 0.406,
   "sustainable": 34.5,
   "results": 30.1,
-  "percentile": 24.6,
+  "percentile": 23.5,
   "goalsBlended": -1.0,
   "goalsSustainable": -0.8,
   "goalsResults": -1.2,
-  "gameScore": 3.11,
+  "gameScore": 2.78,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": 2.0,
    "CA/60": 2.49
   },
-  "rank": 517,
+  "rank": 525,
   "neighbors": [
    {
-    "rank": 515,
-    "name": "Timothy Liljegren",
-    "team": "WSH",
-    "gp": 25,
-    "pos": "D",
-    "value": 32.7,
-    "isolated": 36.3,
-    "production": 31.2,
-    "weight": 0.31,
-    "isMe": false
-   },
-   {
-    "rank": 516,
-    "name": "Glenn Gawdin",
-    "team": "NYR",
-    "gp": 8,
+    "rank": 523,
+    "name": "Konsta Helenius",
+    "team": "BUF",
+    "gp": 14,
     "pos": "C",
-    "value": 32.6,
-    "isolated": 48.5,
-    "production": 31.8,
-    "weight": 0.06,
-    "isMe": false
-   },
-   {
-    "rank": 517,
-    "name": "Ben Chiarot",
-    "team": "DET",
-    "gp": 28,
-    "pos": "D",
-    "value": 32.6,
-    "isolated": 31.7,
-    "production": 33.4,
-    "weight": 0.41,
-    "isMe": true
-   },
-   {
-    "rank": 518,
-    "name": "Michael Bunting",
-    "team": "PHI",
-    "gp": 16,
-    "pos": "L",
-    "value": 32.6,
-    "isolated": 37.5,
-    "production": 31.8,
+    "value": 32.1,
+    "isolated": 39.7,
+    "production": 31.0,
     "weight": 0.16,
     "isMe": false
    },
    {
-    "rank": 519,
-    "name": "Rasmus Ristolainen",
-    "team": "PHI",
-    "gp": 15,
+    "rank": 524,
+    "name": "Rasmus Andersson",
+    "team": "VGK",
+    "gp": 30,
     "pos": "D",
-    "value": 32.6,
-    "isolated": 45.4,
-    "production": 29.3,
-    "weight": 0.23,
+    "value": 32.1,
+    "isolated": 30.0,
+    "production": 33.9,
+    "weight": 0.41,
+    "isMe": false
+   },
+   {
+    "rank": 525,
+    "name": "Ben Chiarot",
+    "team": "DET",
+    "gp": 28,
+    "pos": "D",
+    "value": 32.1,
+    "isolated": 31.7,
+    "production": 32.6,
+    "weight": 0.41,
+    "isMe": true
+   },
+   {
+    "rank": 526,
+    "name": "Marcus Foligno",
+    "team": "MIN",
+    "gp": 17,
+    "pos": "L",
+    "value": 32.0,
+    "isolated": 38.7,
+    "production": 31.0,
+    "weight": 0.15,
+    "isMe": false
+   },
+   {
+    "rank": 527,
+    "name": "Alex Formenton",
+    "team": "EDM",
+    "gp": 31,
+    "pos": "L",
+    "value": 31.8,
+    "isolated": 43.8,
+    "production": 27.5,
+    "weight": 0.3,
     "isMe": false
    }
   ],
@@ -8089,12 +8089,36 @@
     "moneypuck": -0.15,
     "hockeystatcards": -0.84
    }
+  },
+  {
+   "gameId": 2026020464,
+   "date": "2026-12-05",
+   "opponent": "BOS",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -1,
+   "shots": 0,
+   "pim": 0,
+   "toi": 19.9,
+   "ixg": 0.0,
+   "xgf": 0.86,
+   "xga": 0.66,
+   "gf": 1.0,
+   "ga": 2.0,
+   "blocks": 1.0,
+   "gameScore": -0.33,
+   "gameScoreParts": {
+    "moneypuck": 0.15,
+    "hockeystatcards": -0.8
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.11,
-  "games": 28,
+  "average": 0.1,
+  "games": 29,
   "best": {
    "date": "2026-11-28",
    "opponent": "NSH",
@@ -8106,9 +8130,9 @@
    "value": -1.58
   },
   "above2": 1,
-  "below0": 14
+  "below0": 15
  },
- "detGames": 28,
+ "detGames": 29,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8121,5 +8145,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-05T05:17:27-08:00"
+ "updatedAt": "2026-12-06T14:27:27-08:00"
 }

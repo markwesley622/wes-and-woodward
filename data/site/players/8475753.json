@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 28,
+  "gp": 29,
   "goals": 3,
   "assists": 6,
   "points": 9,
-  "plusMinus": -2,
+  "plusMinus": -4,
   "pim": 14,
-  "shots": 44,
-  "shootingPct": 0.068182,
-  "toiPerGame": "21:01",
+  "shots": 45,
+  "shootingPct": 0.066667,
+  "toiPerGame": "21:04",
   "ppPoints": 4,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 28,
+   "gp": 29,
    "goals": 3,
    "assists": 6,
    "points": 9,
-   "plusMinus": -2,
+   "plusMinus": -4,
    "pim": 14
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Justin Faulk",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png",
-  "gamesPlayed": 28,
+  "gamesPlayed": 29,
   "goals": 3,
   "assists": 6,
   "points": 9,
-  "shots": 44,
-  "shootingPct": 0.068182,
-  "toiPerGame": 1260.8,
-  "ixG": 2.56,
-  "goalsAboveExpected": 0.44,
-  "gameScore": 11.95,
+  "shots": 45,
+  "shootingPct": 0.066667,
+  "toiPerGame": 1263.7,
+  "ixG": 2.83,
+  "goalsAboveExpected": 0.17,
+  "gameScore": 12.22,
   "fiveOnFive": {
-   "icetimeMinutes": 497.7,
+   "icetimeMinutes": 513.3,
    "onIceXgPct": 0.54,
    "onIceCorsiPct": 0.52,
-   "ixgPer60": 0.264,
-   "pctl_onIceXgPct": 70.5,
-   "pctl_ixgPer60": 78.8,
+   "ixgPer60": 0.259,
+   "pctl_onIceXgPct": 70.9,
+   "pctl_ixgPer60": 77.2,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.69,
-   "percentile": 75
+   "value": 0.65,
+   "percentile": 73
   },
   "Offense": {
-   "value": -0.3,
-   "percentile": 58
+   "value": -0.6,
+   "percentile": 49
   },
   "Defense": {
-   "value": 3.4,
-   "percentile": 99
+   "value": 3.5,
+   "percentile": 98
   },
   "Net": {
-   "value": 3.0,
-   "percentile": 85
+   "value": 2.8,
+   "percentile": 84
   }
  },
  "score": {
-  "value": 53.7,
-  "low": 42.8,
-  "high": 64.2,
+  "value": 53.0,
+  "low": 42.1,
+  "high": 63.6,
   "isolated": 43.2,
-  "production": 59.5,
+  "production": 58.4,
   "weightIsolated": 0.408,
   "sustainable": 45.8,
   "results": 40.0,
-  "percentile": 64.0,
+  "percentile": 63.1,
   "goalsBlended": 0.6,
   "goalsSustainable": 0.9,
   "goalsResults": 0.2,
-  "gameScore": 15.62,
+  "gameScore": 15.49,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -1.06,
    "CA/60": -1.95
   },
-  "rank": 247,
+  "rank": 253,
   "neighbors": [
    {
-    "rank": 245,
-    "name": "Ondrej Palat",
-    "team": "NYI",
-    "gp": 29,
-    "pos": "L",
-    "value": 53.7,
-    "isolated": 66.1,
-    "production": 47.3,
-    "weight": 0.3,
-    "isMe": false
-   },
-   {
-    "rank": 246,
-    "name": "Josh Norris",
-    "team": "BUF",
-    "gp": 29,
-    "pos": "C",
-    "value": 53.7,
-    "isolated": 64.0,
-    "production": 47.9,
-    "weight": 0.31,
-    "isMe": false
-   },
-   {
-    "rank": 247,
-    "name": "Justin Faulk",
-    "team": "DET",
-    "gp": 28,
-    "pos": "D",
-    "value": 53.7,
-    "isolated": 43.2,
-    "production": 59.5,
-    "weight": 0.41,
-    "isMe": true
-   },
-   {
-    "rank": 248,
+    "rank": 251,
     "name": "Mason McTavish",
     "team": "STL",
     "gp": 29,
     "pos": "C",
-    "value": 53.6,
+    "value": 53.2,
     "isolated": 51.9,
-    "production": 53.4,
+    "production": 52.7,
     "weight": 0.34,
     "isMe": false
    },
    {
-    "rank": 249,
+    "rank": 252,
     "name": "Peyton Krebs",
     "team": "BUF",
     "gp": 29,
     "pos": "C",
-    "value": 53.6,
+    "value": 53.0,
     "isolated": 46.3,
-    "production": 55.9,
+    "production": 55.1,
     "weight": 0.32,
+    "isMe": false
+   },
+   {
+    "rank": 253,
+    "name": "Justin Faulk",
+    "team": "DET",
+    "gp": 28,
+    "pos": "D",
+    "value": 53.0,
+    "isolated": 43.2,
+    "production": 58.4,
+    "weight": 0.41,
+    "isMe": true
+   },
+   {
+    "rank": 254,
+    "name": "Sandis Vilmanis",
+    "team": "FLA",
+    "gp": 26,
+    "pos": "L",
+    "value": 52.9,
+    "isolated": 61.2,
+    "production": 49.2,
+    "weight": 0.25,
+    "isMe": false
+   },
+   {
+    "rank": 255,
+    "name": "Jakob Chychrun",
+    "team": "WSH",
+    "gp": 24,
+    "pos": "D",
+    "value": 52.8,
+    "isolated": 43.2,
+    "production": 57.8,
+    "weight": 0.39,
     "isMe": false
    }
   ],
@@ -8119,12 +8119,36 @@
     "moneypuck": -0.225,
     "hockeystatcards": -2.45
    }
+  },
+  {
+   "gameId": 2026020464,
+   "date": "2026-12-05",
+   "opponent": "BOS",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -2,
+   "shots": 1,
+   "pim": 0,
+   "toi": 22.4,
+   "ixg": 0.1,
+   "xgf": 0.56,
+   "xga": 0.44,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.13,
+   "gameScoreParts": {
+    "moneypuck": 0.275,
+    "hockeystatcards": -0.54
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.56,
-  "games": 28,
+  "average": 0.53,
+  "games": 29,
   "best": {
    "date": "2026-10-06",
    "opponent": "OTT",
@@ -8136,9 +8160,9 @@
    "value": -1.38
   },
   "above2": 1,
-  "below0": 8
+  "below0": 9
  },
- "detGames": 28,
+ "detGames": 29,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8151,5 +8175,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-05T05:17:41-08:00"
+ "updatedAt": "2026-12-06T14:28:19-08:00"
 }

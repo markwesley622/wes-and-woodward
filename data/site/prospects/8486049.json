@@ -31,7 +31,7 @@
   {
    "league": "NCAA",
    "team": "Univ. of Michigan",
-   "gp": 16,
+   "gp": 17,
    "g": 7,
    "a": 5,
    "pts": 12,
@@ -72,7 +72,7 @@
     {
      "league": "NCAA",
      "team": "Univ. of Michigan",
-     "gp": 16,
+     "gp": 17,
      "g": 7,
      "a": 5,
      "pts": 12,
@@ -96,19 +96,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Michigan",
-  "gp": 16,
+  "gp": 17,
   "g": 7,
   "a": 5,
   "pts": 12,
-  "pgp": 0.75,
-  "lineGp": 16,
-  "nhle": 0.146,
-  "nhlePace": 12.3,
+  "pgp": 0.706,
+  "lineGp": 17,
+  "nhle": 0.137,
+  "nhlePace": 11.5,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.1643,
-  "feature1": 0.146,
+  "feature": 0.1583,
+  "feature1": 0.137,
   "featureSeasons": 2
  },
  "league": {
@@ -134,31 +134,31 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 18,
-   "gp": 16,
-   "value": 0.75,
+   "gp": 17,
+   "value": 0.7059,
    "percentile": 66.7,
-   "percentileAllAges": 72.9,
+   "percentileAllAges": 72.2,
    "allAgesN": 2233
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 38.9,
-  "median": 33.2,
-  "p75": 70.0,
+  "expected": 38.0,
+  "median": 25.4,
+  "p75": 78.7,
   "p90": 88.2,
-  "pRegular": 0.66,
-  "pTopLine": 0.24,
-  "pAboveAvg": 0.46,
+  "pRegular": 0.64,
+  "pTopLine": 0.26,
+  "pAboveAvg": 0.44,
   "pElite": 0.1,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
-  "tier": "above average",
-  "pCeiling": 0.46,
+  "tier": "top-line",
+  "pCeiling": 0.26,
   "featureBand": [
-   0.131,
+   0.123,
    0.197
   ],
   "examples": [
@@ -183,16 +183,6 @@
     "nhlGp": 598
    },
    {
-    "name": "Trent Frederic",
-    "year": 2016,
-    "pick": 29,
-    "league": "NCAA",
-    "feature": 0.1707,
-    "peak": 53.5,
-    "tier": "above average",
-    "nhlGp": 415
-   },
-   {
     "name": "Greg Nemisz",
     "year": 2008,
     "pick": 25,
@@ -201,26 +191,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 15
-   },
-   {
-    "name": "Quinton Howden",
-    "year": 2010,
-    "pick": 25,
-    "league": "WHL",
-    "feature": 0.1707,
-    "peak": 15.7,
-    "tier": "replacement level",
-    "nhlGp": 97
-   },
-   {
-    "name": "Nolan Foote",
-    "year": 2019,
-    "pick": 27,
-    "league": "WHL",
-    "feature": 0.1623,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 42
    },
    {
     "name": "Beau Bennett",
@@ -233,14 +203,44 @@
     "nhlGp": 200
    },
    {
-    "name": "Andr\u00e9 Burakovsky",
-    "year": 2013,
-    "pick": 23,
+    "name": "Shane Bowers",
+    "year": 2017,
+    "pick": 28,
+    "league": "NCAA",
+    "feature": 0.144,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 13
+   },
+   {
+    "name": "Trent Frederic",
+    "year": 2016,
+    "pick": 29,
+    "league": "NCAA",
+    "feature": 0.1707,
+    "peak": 53.5,
+    "tier": "above average",
+    "nhlGp": 415
+   },
+   {
+    "name": "Matt Puempel",
+    "year": 2011,
+    "pick": 24,
     "league": "OHL",
-    "feature": 0.1787,
-    "peak": 86.3,
+    "feature": 0.1483,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 87
+   },
+   {
+    "name": "Vladislav Namestnikov",
+    "year": 2011,
+    "pick": 27,
+    "league": "OHL",
+    "feature": 0.156,
+    "peak": 80.0,
     "tier": "top-line",
-    "nhlGp": 771
+    "nhlGp": 849
    }
   ]
  },
@@ -261,8 +261,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 42.0,
-  "cohortExpected": 38.9,
-  "expected": 40.5,
+  "cohortExpected": 38.0,
+  "expected": 40.0,
   "tier": "below average"
  },
  "trajectory": {
@@ -275,19 +275,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.146,
-   "gp": 16
+   "feature": 0.137,
+   "gp": 17
   },
-  "delta": -0.055
+  "delta": -0.064
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 16,
+  "gp": 17,
   "season": "2026-2027"
  },
- "rank": 4,
- "score": 40.5,
+ "rank": 3,
+ "score": 40.0,
  "rankStart": 3,
  "rankStartDate": "2026-10-06"
 }

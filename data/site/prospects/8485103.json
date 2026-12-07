@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Colorado College",
-   "gp": 17,
+   "gp": 18,
    "g": 0,
    "a": 8,
    "pts": 8,
-   "pm": 5,
+   "pm": 8,
    "pim": 4,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Colorado College",
-     "gp": 17,
+     "gp": 18,
      "g": 0,
      "a": 8,
      "pts": 8,
-     "pm": 5,
+     "pm": 8,
      "pim": 4,
      "gaa": null,
      "svp": null,
@@ -140,19 +140,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Colorado College",
-  "gp": 17,
+  "gp": 18,
   "g": 0,
   "a": 8,
   "pts": 8,
-  "pgp": 0.471,
-  "lineGp": 17,
-  "nhle": 0.091,
-  "nhlePace": 7.6,
+  "pgp": 0.444,
+  "lineGp": 18,
+  "nhle": 0.086,
+  "nhlePace": 7.2,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0857,
-  "feature1": 0.091,
+  "feature": 0.0823,
+  "feature1": 0.086,
   "featureSeasons": 2
  },
  "league": {
@@ -178,8 +178,8 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 84,
-   "gp": 17,
-   "value": 0.4706,
+   "gp": 18,
+   "value": 0.4444,
    "percentile": 65.5,
    "percentileAllAges": 68.9,
    "allAgesN": 1198
@@ -187,35 +187,25 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 11.6,
+  "expected": 10.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 57.5,
-  "pRegular": 0.24,
+  "p90": 54.1,
+  "pRegular": 0.22,
   "pTopLine": 0.04,
-  "pAboveAvg": 0.16,
+  "pAboveAvg": 0.14,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.24,
+  "pCeiling": 0.22,
   "featureBand": [
-   0.067,
-   0.11
+   0.063,
+   0.105
   ],
   "examples": [
-   {
-    "name": "Curtis Gedig",
-    "year": 2009,
-    "pick": 204,
-    "league": "NCAA",
-    "feature": 0.0873,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Matt Hellickson",
     "year": 2017,
@@ -227,6 +217,16 @@
     "nhlGp": 0
    },
    {
+    "name": "Jake Bischoff",
+    "year": 2012,
+    "pick": 185,
+    "league": "NCAA",
+    "feature": 0.0823,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 4
+   },
+   {
     "name": "Dean Stewart",
     "year": 2016,
     "pick": 188,
@@ -235,6 +235,26 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Curtis Gedig",
+    "year": 2009,
+    "pick": 204,
+    "league": "NCAA",
+    "feature": 0.0873,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "John Gilmour",
+    "year": 2013,
+    "pick": 198,
+    "league": "NCAA",
+    "feature": 0.0773,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 37
    },
    {
     "name": "James DeHaas",
@@ -257,34 +277,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Jake Bischoff",
-    "year": 2012,
-    "pick": 185,
+    "name": "Jack Sadek",
+    "year": 2015,
+    "pick": 204,
     "league": "NCAA",
-    "feature": 0.0823,
+    "feature": 0.0733,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 4
-   },
-   {
-    "name": "Marshall Warren",
-    "year": 2019,
-    "pick": 166,
-    "league": "NCAA",
-    "feature": 0.0867,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 8
-   },
-   {
-    "name": "Matt Bartkowski",
-    "year": 2008,
-    "pick": 190,
-    "league": "NCAA",
-    "feature": 0.0917,
-    "peak": 52.6,
-    "tier": "above average",
-    "nhlGp": 256
+    "nhlGp": 0
    }
   ]
  },
@@ -305,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 11.6,
-  "expected": 11.0,
+  "cohortExpected": 10.3,
+  "expected": 9.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -319,19 +319,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.091,
-   "gp": 17
+   "feature": 0.086,
+   "gp": 18
   },
-  "delta": 0.016
+  "delta": 0.011
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 17,
+  "gp": 18,
   "season": "2026-2027"
  },
  "rank": 15,
- "score": 11.0,
+ "score": 9.9,
  "rankStart": 28,
  "rankStartDate": "2026-10-06"
 }

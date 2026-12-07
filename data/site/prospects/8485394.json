@@ -31,7 +31,7 @@
   {
    "league": "SHL",
    "team": "Timr\u00e5 IK",
-   "gp": 21,
+   "gp": 22,
    "g": 8,
    "a": 9,
    "pts": 17,
@@ -123,7 +123,7 @@
     {
      "league": "SHL",
      "team": "Timr\u00e5 IK",
-     "gp": 21,
+     "gp": 22,
      "g": 8,
      "a": 9,
      "pts": 17,
@@ -220,19 +220,19 @@
   "table": "SHL",
   "coef": 0.566,
   "team": "Timr\u00e5 IK",
-  "gp": 21,
+  "gp": 22,
   "g": 8,
   "a": 9,
   "pts": 17,
-  "pgp": 0.81,
-  "lineGp": 21,
-  "nhle": 0.458,
-  "nhlePace": 38.5,
+  "pgp": 0.773,
+  "lineGp": 22,
+  "nhle": 0.437,
+  "nhlePace": 36.7,
   "lines": [
    "SHL"
   ],
-  "feature": 0.4007,
-  "feature1": 0.458,
+  "feature": 0.3867,
+  "feature1": 0.437,
   "featureSeasons": 2
  },
  "league": {
@@ -258,8 +258,8 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 15,
-   "gp": 21,
-   "value": 0.8095,
+   "gp": 22,
+   "value": 0.7727,
    "percentile": 93.3,
    "percentileAllAges": 94.4,
    "allAgesN": 234
@@ -267,23 +267,23 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 46.9,
-  "median": 52.0,
-  "p75": 75.6,
-  "p90": 94.0,
-  "pRegular": 0.76,
-  "pTopLine": 0.3,
-  "pAboveAvg": 0.52,
-  "pElite": 0.16,
+  "expected": 45.0,
+  "median": 51.0,
+  "p75": 74.1,
+  "p90": 91.4,
+  "pRegular": 0.74,
+  "pTopLine": 0.28,
+  "pAboveAvg": 0.5,
+  "pElite": 0.14,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "top-line",
-  "pCeiling": 0.3,
+  "pCeiling": 0.28,
   "featureBand": [
    0.246,
-   0.462
+   0.457
   ],
   "examples": [
    {
@@ -295,16 +295,6 @@
     "peak": 67.2,
     "tier": "above average",
     "nhlGp": 774
-   },
-   {
-    "name": "Pavel Buchnevich",
-    "year": 2013,
-    "pick": 75,
-    "league": "KHL",
-    "feature": 0.4093,
-    "peak": 94.3,
-    "tier": "elite",
-    "nhlGp": 676
    },
    {
     "name": "Carl Grundstr\u00f6m",
@@ -337,14 +327,14 @@
     "nhlGp": 387
    },
    {
-    "name": "Nikolai Prokhorkin",
-    "year": 2012,
-    "pick": 121,
+    "name": "Pavel Buchnevich",
+    "year": 2013,
+    "pick": 75,
     "league": "KHL",
-    "feature": 0.4157,
-    "peak": 29.4,
-    "tier": "below average",
-    "nhlGp": 43
+    "feature": 0.4093,
+    "peak": 94.3,
+    "tier": "elite",
+    "nhlGp": 676
    },
    {
     "name": "Jonathan Dahl\u00e9n",
@@ -365,6 +355,16 @@
     "peak": 77.2,
     "tier": "top-line",
     "nhlGp": 700
+   },
+   {
+    "name": "Jesper Fast",
+    "year": 2010,
+    "pick": 157,
+    "league": "Elitserien",
+    "feature": 0.3677,
+    "peak": 52.3,
+    "tier": "above average",
+    "nhlGp": 703
    }
   ]
  },
@@ -385,8 +385,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 46.9,
-  "expected": 41.1,
+  "cohortExpected": 45.0,
+  "expected": 39.7,
   "tier": "below average"
  },
  "trajectory": {
@@ -399,19 +399,19 @@
   "to": {
    "season": "2026-2027",
    "league": "SHL",
-   "feature": 0.458,
-   "gp": 21
+   "feature": 0.437,
+   "gp": 22
   },
-  "delta": 0.172
+  "delta": 0.151
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 21,
+  "gp": 22,
   "season": "2026-2027"
  },
- "rank": 3,
- "score": 41.1,
+ "rank": 4,
+ "score": 39.7,
  "rankStart": 5,
  "rankStartDate": "2026-10-06"
 }

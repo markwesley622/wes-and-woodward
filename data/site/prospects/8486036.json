@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Notre Dame",
-   "gp": 17,
+   "gp": 18,
    "g": 1,
    "a": 3,
    "pts": 4,
-   "pm": -2,
+   "pm": -3,
    "pim": 2,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Notre Dame",
-     "gp": 17,
+     "gp": 18,
      "g": 1,
      "a": 3,
      "pts": 4,
-     "pm": -2,
+     "pm": -3,
      "pim": 2,
      "gaa": null,
      "svp": null,
@@ -96,19 +96,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Notre Dame",
-  "gp": 17,
+  "gp": 18,
   "g": 1,
   "a": 3,
   "pts": 4,
-  "pgp": 0.235,
-  "lineGp": 17,
-  "nhle": 0.046,
-  "nhlePace": 3.9,
+  "pgp": 0.222,
+  "lineGp": 18,
+  "nhle": 0.043,
+  "nhlePace": 3.6,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0643,
-  "feature1": 0.046,
+  "feature": 0.0623,
+  "feature1": 0.043,
   "featureSeasons": 2
  },
  "league": {
@@ -134,20 +134,20 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 18,
-   "gp": 17,
-   "value": 0.2353,
+   "gp": 18,
+   "value": 0.2222,
    "percentile": 11.1,
-   "percentileAllAges": 24.1,
+   "percentileAllAges": 23.8,
    "allAgesN": 2233
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 6.0,
+  "expected": 6.2,
   "median": 0.0,
   "p75": 0.0,
   "p90": 32.5,
-  "pRegular": 0.14,
+  "pRegular": 0.16,
   "pTopLine": 0.02,
   "pAboveAvg": 0.04,
   "pElite": 0.0,
@@ -156,9 +156,9 @@
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.14,
+  "pCeiling": 0.16,
   "featureBand": [
-   0.047,
+   0.04,
    0.085
   ],
   "examples": [
@@ -193,16 +193,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Tyler Moy",
-    "year": 2015,
-    "pick": 175,
-    "league": "NCAA",
-    "feature": 0.065,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Gavin Hain",
     "year": 2018,
     "pick": 174,
@@ -223,24 +213,34 @@
     "nhlGp": 299
    },
    {
-    "name": "Nicholas Porco",
-    "year": 2019,
-    "pick": 142,
-    "league": "OHL",
-    "feature": 0.0643,
+    "name": "Tyler Moy",
+    "year": 2015,
+    "pick": 175,
+    "league": "NCAA",
+    "feature": 0.065,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Judd Caulfield",
-    "year": 2019,
-    "pick": 145,
+    "name": "Nolan Stevens",
+    "year": 2016,
+    "pick": 125,
     "league": "NCAA",
-    "feature": 0.08,
+    "feature": 0.0543,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 2
+    "nhlGp": 0
+   },
+   {
+    "name": "Graham McPhee",
+    "year": 2016,
+    "pick": 149,
+    "league": "NCAA",
+    "feature": 0.0473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -261,7 +261,7 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 6.0,
+  "cohortExpected": 6.2,
   "expected": 6.8,
   "tier": "replacement level"
  },
@@ -275,15 +275,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.046,
-   "gp": 17
+   "feature": 0.043,
+   "gp": 18
   },
-  "delta": -0.055
+  "delta": -0.058
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 17,
+  "gp": 18,
   "season": "2026-2027"
  },
  "rank": 20,

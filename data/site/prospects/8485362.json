@@ -31,12 +31,12 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 23,
+   "gp": 24,
    "g": 7,
    "a": 16,
    "pts": 23,
-   "pm": 7,
-   "pim": 16,
+   "pm": 5,
+   "pim": 18,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -89,12 +89,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 23,
+     "gp": 24,
      "g": 7,
      "a": 16,
      "pts": 23,
-     "pm": 7,
-     "pim": 16,
+     "pm": 5,
+     "pim": 18,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -152,19 +152,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 23,
+  "gp": 24,
   "g": 7,
   "a": 16,
   "pts": 23,
-  "pgp": 1.0,
-  "lineGp": 23,
-  "nhle": 0.389,
-  "nhlePace": 32.7,
+  "pgp": 0.958,
+  "lineGp": 24,
+  "nhle": 0.373,
+  "nhlePace": 31.3,
   "lines": [
    "AHL"
   ],
-  "feature": 0.325,
-  "feature1": 0.389,
+  "feature": 0.3143,
+  "feature1": 0.373,
   "featureSeasons": 2
  },
  "league": {
@@ -190,8 +190,8 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 30,
-   "gp": 23,
-   "value": 1.0,
+   "gp": 24,
+   "value": 0.9583,
    "percentile": 90.0,
    "percentileAllAges": 84.9,
    "allAgesN": 642
@@ -199,25 +199,35 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 55.2,
-  "median": 62.1,
-  "p75": 83.5,
+  "expected": 56.3,
+  "median": 64.6,
+  "p75": 85.7,
   "p90": 95.7,
   "pRegular": 0.82,
-  "pTopLine": 0.42,
-  "pAboveAvg": 0.62,
+  "pTopLine": 0.44,
+  "pAboveAvg": 0.64,
   "pElite": 0.22,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "top-line",
-  "pCeiling": 0.42,
+  "pCeiling": 0.44,
   "featureBand": [
    0.222,
    0.362
   ],
   "examples": [
+   {
+    "name": "Filip Forsberg",
+    "year": 2012,
+    "pick": 11,
+    "league": "AHL",
+    "feature": 0.308,
+    "peak": 95.8,
+    "tier": "elite",
+    "nhlGp": 864
+   },
    {
     "name": "Kyle Connor",
     "year": 2015,
@@ -259,14 +269,14 @@
     "nhlGp": 406
    },
    {
-    "name": "Filip Forsberg",
-    "year": 2012,
+    "name": "Kevin Fiala",
+    "year": 2014,
     "pick": 11,
     "league": "AHL",
-    "feature": 0.308,
-    "peak": 95.8,
+    "feature": 0.2867,
+    "peak": 93.3,
     "tier": "elite",
-    "nhlGp": 864
+    "nhlGp": 707
    },
    {
     "name": "Sven B\u00e4rtschi",
@@ -279,24 +289,14 @@
     "nhlGp": 292
    },
    {
-    "name": "Nazem Kadri",
-    "year": 2009,
-    "pick": 7,
-    "league": "AHL",
-    "feature": 0.3377,
-    "peak": 96.0,
-    "tier": "elite",
-    "nhlGp": 1064
-   },
-   {
-    "name": "Philip Tomasino",
+    "name": "Connor McMichael",
     "year": 2019,
-    "pick": 24,
+    "pick": 25,
     "league": "AHL",
-    "feature": 0.338,
-    "peak": 49.2,
-    "tier": "below average",
-    "nhlGp": 218
+    "feature": 0.2997,
+    "peak": 74.1,
+    "tier": "top-line",
+    "nhlGp": 317
    }
   ]
  },
@@ -317,8 +317,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 65.9,
-  "cohortExpected": 55.2,
-  "expected": 57.9,
+  "cohortExpected": 56.3,
+  "expected": 58.7,
   "tier": "above average"
  },
  "trajectory": {
@@ -331,19 +331,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.389,
-   "gp": 23
+   "feature": 0.373,
+   "gp": 24
   },
-  "delta": 0.192
+  "delta": 0.176
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 23,
+  "gp": 24,
   "season": "2026-2027"
  },
  "rank": 1,
- "score": 57.9,
+ "score": 58.7,
  "rankStart": 1,
  "rankStartDate": "2026-10-06"
 }

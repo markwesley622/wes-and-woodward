@@ -31,11 +31,11 @@
   {
    "league": "QMJHL",
    "team": "Moncton Wildcats",
-   "gp": 27,
+   "gp": 28,
    "g": 5,
-   "a": 9,
-   "pts": 14,
-   "pm": -9,
+   "a": 11,
+   "pts": 16,
+   "pm": -10,
    "pim": 12,
    "gaa": null,
    "svp": null,
@@ -140,11 +140,11 @@
     {
      "league": "QMJHL",
      "team": "Moncton Wildcats",
-     "gp": 27,
+     "gp": 28,
      "g": 5,
-     "a": 9,
-     "pts": 14,
-     "pm": -9,
+     "a": 11,
+     "pts": 16,
+     "pm": -10,
      "pim": 12,
      "gaa": null,
      "svp": null,
@@ -164,19 +164,19 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Moncton Wildcats",
-  "gp": 27,
+  "gp": 28,
   "g": 5,
-  "a": 9,
-  "pts": 14,
-  "pgp": 0.519,
-  "lineGp": 27,
-  "nhle": 0.059,
-  "nhlePace": 5.0,
+  "a": 11,
+  "pts": 16,
+  "pgp": 0.571,
+  "lineGp": 28,
+  "nhle": 0.065,
+  "nhlePace": 5.5,
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.0517,
-  "feature1": 0.059,
+  "feature": 0.0557,
+  "feature1": 0.065,
   "featureSeasons": 2
  },
  "league": {
@@ -192,31 +192,31 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 37,
-   "gp": 27,
-   "value": 0.5185,
+   "gp": 28,
+   "value": 0.5714,
    "percentile": 75.7,
-   "percentileAllAges": 83.5,
+   "percentileAllAges": 85.2,
    "allAgesN": 903
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 8.9,
+  "expected": 11.9,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 57.5,
-  "pRegular": 0.14,
-  "pTopLine": 0.04,
-  "pAboveAvg": 0.12,
+  "p90": 62.6,
+  "pRegular": 0.18,
+  "pTopLine": 0.08,
+  "pAboveAvg": 0.16,
   "pElite": 0.02,
   "poolN": 837,
   "group": "D",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.14,
+  "pCeiling": 0.18,
   "featureBand": [
-   0.038,
+   0.039,
    0.07
   ],
   "examples": [
@@ -226,6 +226,16 @@
     "pick": 206,
     "league": "QMJHL",
     "feature": 0.0553,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jocktan Chainey",
+    "year": 2017,
+    "pick": 191,
+    "league": "QMJHL",
+    "feature": 0.0633,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -241,21 +251,31 @@
     "nhlGp": 0
    },
    {
-    "name": "Wyatt Kalynuk",
+    "name": "Matt Brassard",
     "year": 2017,
-    "pick": 196,
-    "league": "USHL",
-    "feature": 0.0517,
+    "pick": 188,
+    "league": "OHL",
+    "feature": 0.0563,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 26
+    "nhlGp": 0
    },
    {
-    "name": "Konrad Abeltshauser",
-    "year": 2010,
-    "pick": 163,
+    "name": "Olivier LeBlanc",
+    "year": 2014,
+    "pick": 197,
     "league": "QMJHL",
-    "feature": 0.0517,
+    "feature": 0.0663,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Chaz Reddekopp",
+    "year": 2015,
+    "pick": 187,
+    "league": "WHL",
+    "feature": 0.0537,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -271,31 +291,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Rushan Rafikov",
-    "year": 2013,
-    "pick": 187,
-    "league": "MHL",
-    "feature": 0.0523,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "John Gilmour",
-    "year": 2013,
-    "pick": 198,
-    "league": "USHL",
-    "feature": 0.0493,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 37
-   },
-   {
-    "name": "Chaz Reddekopp",
-    "year": 2015,
-    "pick": 187,
-    "league": "WHL",
-    "feature": 0.0537,
+    "name": "Henrik T\u00f6mmernes",
+    "year": 2011,
+    "pick": 210,
+    "league": "J20 SuperElit",
+    "feature": 0.057,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -319,8 +319,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 8.9,
-  "expected": 8.0,
+  "cohortExpected": 11.9,
+  "expected": 9.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -333,19 +333,19 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.059,
-   "gp": 27
+   "feature": 0.065,
+   "gp": 28
   },
-  "delta": 0.022
+  "delta": 0.028
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 27,
+  "gp": 28,
   "season": "2026-2027"
  },
  "rank": 17,
- "score": 8.0,
+ "score": 9.4,
  "rankStart": 22,
  "rankStartDate": "2026-10-06"
 }

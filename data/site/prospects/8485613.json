@@ -48,7 +48,7 @@
   {
    "league": "MHL",
    "team": "MHK Spartak Moskva",
-   "gp": 9,
+   "gp": 10,
    "g": 0,
    "a": 5,
    "pts": 5,
@@ -157,7 +157,7 @@
     {
      "league": "MHL",
      "team": "MHK Spartak Moskva",
-     "gp": 9,
+     "gp": 10,
      "g": 0,
      "a": 5,
      "pts": 5,
@@ -254,20 +254,20 @@
   "table": "VHL",
   "coef": 0.328,
   "team": "Khimik Voskresensk",
-  "gp": 23,
+  "gp": 24,
   "g": 0,
   "a": 1,
   "pts": 1,
   "pgp": 0.071,
   "lineGp": 14,
-  "nhle": 0.045,
-  "nhlePace": 3.8,
+  "nhle": 0.043,
+  "nhlePace": 3.6,
   "lines": [
    "VHL",
    "MHL"
   ],
-  "feature": 0.0537,
-  "feature1": 0.045,
+  "feature": 0.0523,
+  "feature1": 0.043,
   "featureSeasons": 2
  },
  "league": {
@@ -302,13 +302,13 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 4.0,
+  "expected": 4.6,
   "median": 0.0,
   "p75": 0.0,
   "p90": 4.0,
   "pRegular": 0.1,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.02,
+  "pAboveAvg": 0.04,
   "pElite": 0.0,
   "poolN": 794,
   "group": "D",
@@ -327,16 +327,6 @@
     "pick": 154,
     "league": "VHL",
     "feature": 0.06,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "John Nyberg",
-    "year": 2014,
-    "pick": 165,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.0563,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -362,6 +352,36 @@
     "nhlGp": 0
    },
    {
+    "name": "John Nyberg",
+    "year": 2014,
+    "pick": 165,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.0563,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Anton Blomqvist",
+    "year": 2009,
+    "pick": 167,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.043,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Tom Nilsson",
+    "year": 2011,
+    "pick": 100,
+    "league": "HockeyAllsvenskan",
+    "feature": 0.048,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Jonatan Nielsen",
     "year": 2012,
     "pick": 194,
@@ -377,26 +397,6 @@
     "pick": 100,
     "league": "HockeyAllsvenskan",
     "feature": 0.0573,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Peter Andersson",
-    "year": 2009,
-    "pick": 143,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.068,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Anton Blomqvist",
-    "year": 2009,
-    "pick": 167,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.043,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -420,8 +420,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 4.0,
-  "expected": 4.8,
+  "cohortExpected": 4.6,
+  "expected": 5.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -434,10 +434,10 @@
   "to": {
    "season": "2026-2027",
    "league": "VHL",
-   "feature": 0.045,
+   "feature": 0.043,
    "gp": 14
   },
-  "delta": -0.026
+  "delta": -0.028
  },
  "nhlSample": null,
  "nhlUsage": null,
@@ -445,8 +445,8 @@
   "gp": 14,
   "season": "2026-2027"
  },
- "rank": 24,
- "score": 4.8,
+ "rank": 23,
+ "score": 5.2,
  "rankStart": 23,
  "rankStartDate": "2026-10-06"
 }

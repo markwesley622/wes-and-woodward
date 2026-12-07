@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 18,
+  "gp": 19,
   "goals": 1,
   "assists": 4,
   "points": 5,
-  "plusMinus": -5,
-  "pim": 2,
-  "shots": 13,
-  "shootingPct": 0.076923,
-  "toiPerGame": "9:39",
+  "plusMinus": -4,
+  "pim": 4,
+  "shots": 14,
+  "shootingPct": 0.071429,
+  "toiPerGame": "9:37",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,12 +47,12 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 18,
+   "gp": 19,
    "goals": 1,
    "assists": 4,
    "points": 5,
-   "plusMinus": -5,
-   "pim": 2
+   "plusMinus": -4,
+   "pim": 4
   }
  ],
  "moneypuck": {
@@ -60,58 +60,58 @@
   "name": "Carter Mazur",
   "position": "L",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482802.png",
-  "gamesPlayed": 18,
+  "gamesPlayed": 19,
   "goals": 1,
   "assists": 4,
   "points": 5,
-  "shots": 13,
-  "shootingPct": 0.076923,
-  "toiPerGame": 579.1,
-  "ixG": 1.95,
-  "goalsAboveExpected": -0.95,
-  "gameScore": 2.42,
+  "shots": 14,
+  "shootingPct": 0.071429,
+  "toiPerGame": 576.6,
+  "ixG": 1.96,
+  "goalsAboveExpected": -0.96,
+  "gameScore": 2.5,
   "fiveOnFive": {
-   "icetimeMinutes": 169.7,
+   "icetimeMinutes": 178.5,
    "onIceXgPct": 0.37,
    "onIceCorsiPct": 0.46,
-   "ixgPer60": 0.658,
+   "ixgPer60": 0.629,
    "pctl_onIceXgPct": 1.1,
-   "pctl_ixgPer60": 36.8,
+   "pctl_ixgPer60": 29.2,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
-   "value": -0.16,
-   "percentile": 16
+   "value": -0.14,
+   "percentile": 18
   },
   "Offense": {
    "value": -1.7,
-   "percentile": 20
+   "percentile": 21
   },
   "Defense": {
-   "value": -1.5,
+   "value": -1.6,
    "percentile": 12
   },
   "Net": {
-   "value": -3.2,
+   "value": -3.3,
    "percentile": 8
   }
  },
  "score": {
-  "value": 26.7,
-  "low": 17.3,
-  "high": 38.8,
+  "value": 26.8,
+  "low": 17.4,
+  "high": 38.9,
   "isolated": 25.4,
-  "production": 27.3,
+  "production": 27.5,
   "weightIsolated": 0.148,
   "sustainable": 25.2,
   "results": 29.4,
-  "percentile": 12.0,
+  "percentile": 12.5,
   "goalsBlended": -2.0,
   "goalsSustainable": -2.4,
   "goalsResults": -1.3,
-  "gameScore": -0.25,
+  "gameScore": -0.13,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -1.98,
    "CA/60": 0.37
   },
-  "rank": 604,
+  "rank": 600,
   "neighbors": [
    {
-    "rank": 602,
+    "rank": 598,
+    "name": "Tyler Pitlick",
+    "team": "MIN",
+    "gp": 12,
+    "pos": "C",
+    "value": 27.0,
+    "isolated": 32.7,
+    "production": 26.9,
+    "weight": 0.08,
+    "isMe": false
+   },
+   {
+    "rank": 599,
+    "name": "Adam Larsson",
+    "team": "SEA",
+    "gp": 27,
+    "pos": "D",
+    "value": 26.9,
+    "isolated": 26.5,
+    "production": 27.7,
+    "weight": 0.39,
+    "isMe": false
+   },
+   {
+    "rank": 600,
+    "name": "Carter Mazur",
+    "team": "DET",
+    "gp": 18,
+    "pos": "L",
+    "value": 26.8,
+    "isolated": 25.4,
+    "production": 27.5,
+    "weight": 0.15,
+    "isMe": true
+   },
+   {
+    "rank": 601,
     "name": "Ethan Del Mastro",
     "team": "CHI",
     "gp": 19,
     "pos": "D",
     "value": 26.8,
     "isolated": 45.1,
-    "production": 23.0,
+    "production": 23.1,
     "weight": 0.21,
     "isMe": false
    },
    {
-    "rank": 603,
-    "name": "Joel Hanley",
-    "team": "CGY",
-    "gp": 15,
+    "rank": 602,
+    "name": "Ville Ottavainen",
+    "team": "SEA",
+    "gp": 12,
     "pos": "D",
     "value": 26.8,
-    "isolated": 36.3,
-    "production": 24.9,
-    "weight": 0.2,
-    "isMe": false
-   },
-   {
-    "rank": 604,
-    "name": "Carter Mazur",
-    "team": "DET",
-    "gp": 18,
-    "pos": "L",
-    "value": 26.7,
-    "isolated": 25.4,
-    "production": 27.3,
-    "weight": 0.15,
-    "isMe": true
-   },
-   {
-    "rank": 605,
-    "name": "Noah Dobson",
-    "team": "MTL",
-    "gp": 29,
-    "pos": "D",
-    "value": 26.7,
-    "isolated": 11.1,
-    "production": 44.9,
-    "weight": 0.42,
-    "isMe": false
-   },
-   {
-    "rank": 606,
-    "name": "Nicolas Deslauriers",
-    "team": "CAR",
-    "gp": 15,
-    "pos": "L",
-    "value": 26.7,
-    "isolated": 23.1,
-    "production": 27.5,
-    "weight": 0.11,
+    "isolated": 35.9,
+    "production": 26.0,
+    "weight": 0.12,
     "isMe": false
    }
   ],
@@ -7684,12 +7684,36 @@
     "moneypuck": -0.05,
     "hockeystatcards": 0.07
    }
+  },
+  {
+   "gameId": 2026020464,
+   "date": "2026-12-05",
+   "opponent": "BOS",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 1,
+   "shots": 1,
+   "pim": 2,
+   "toi": 8.9,
+   "ixg": 0.0,
+   "xgf": 0.26,
+   "xga": 0.37,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 0.12,
+   "gameScoreParts": {
+    "moneypuck": 0.075,
+    "hockeystatcards": 0.17
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
   "average": -0.01,
-  "games": 18,
+  "games": 19,
   "best": {
    "date": "2026-10-31",
    "opponent": "STL",
@@ -7703,7 +7727,7 @@
   "above2": 0,
   "below0": 8
  },
- "detGames": 18,
+ "detGames": 19,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -7716,5 +7740,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-05T05:16:32-08:00"
+ "updatedAt": "2026-12-06T12:57:10-08:00"
 }

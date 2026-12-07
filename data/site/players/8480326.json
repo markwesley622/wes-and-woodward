@@ -51,10 +51,10 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 8,
-   "goals": 7,
+   "gp": 9,
+   "goals": 8,
    "assists": 3,
-   "points": 10,
+   "points": 11,
    "plusMinus": 3,
    "pim": 8
   }
@@ -79,19 +79,19 @@
    "onIceXgPct": 0.46,
    "onIceCorsiPct": 0.45,
    "ixgPer60": 0.64,
-   "pctl_onIceXgPct": 21.5,
-   "pctl_ixgPer60": 31.4,
+   "pctl_onIceXgPct": 21.8,
+   "pctl_ixgPer60": 32.8,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
    "value": 0.19,
-   "percentile": 41
+   "percentile": 40
   },
   "Offense": {
    "value": -2.3,
-   "percentile": 11
+   "percentile": 12
   },
   "Defense": {
    "value": 0.7,
@@ -99,19 +99,19 @@
   },
   "Net": {
    "value": -1.5,
-   "percentile": 31
+   "percentile": 30
   }
  },
  "score": {
-  "value": 32.9,
-  "low": 22.0,
-  "high": 46.0,
+  "value": 32.8,
+  "low": 21.9,
+  "high": 45.9,
   "isolated": 42.3,
-  "production": 31.6,
+  "production": 31.5,
   "weightIsolated": 0.139,
   "sustainable": 41.7,
   "results": 44.6,
-  "percentile": 25.4,
+  "percentile": 24.9,
   "goalsBlended": 0.5,
   "goalsSustainable": 0.3,
   "goalsResults": 0.8,
@@ -214,66 +214,66 @@
    "CF/60": -1.44,
    "CA/60": 0.4
   },
-  "rank": 512,
+  "rank": 515,
   "neighbors": [
    {
-    "rank": 510,
-    "name": "Matthew Wood",
-    "team": "NSH",
-    "gp": 14,
-    "pos": "R",
-    "value": 33.0,
-    "isolated": 44.6,
-    "production": 35.4,
-    "weight": 0.17,
-    "isMe": false
-   },
-   {
-    "rank": 511,
-    "name": "Sean Durzi",
-    "team": "NYR",
-    "gp": 20,
-    "pos": "D",
-    "value": 33.0,
-    "isolated": 35.1,
-    "production": 32.1,
-    "weight": 0.31,
-    "isMe": false
-   },
-   {
-    "rank": 512,
-    "name": "Sheldon Dries",
-    "team": "DET",
-    "gp": 16,
-    "pos": "C",
-    "value": 32.9,
-    "isolated": 42.3,
-    "production": 31.6,
-    "weight": 0.14,
-    "isMe": true
-   },
-   {
     "rank": 513,
-    "name": "Amadeus Lombardi",
-    "team": "N.J",
-    "gp": 24,
-    "pos": "C",
-    "value": 32.7,
-    "isolated": 18.5,
-    "production": 37.6,
-    "weight": 0.21,
+    "name": "Nikita Zadorov",
+    "team": "BOS",
+    "gp": 26,
+    "pos": "D",
+    "value": 32.8,
+    "isolated": 26.6,
+    "production": 36.9,
+    "weight": 0.37,
     "isMe": false
    },
    {
     "rank": 514,
-    "name": "Alex Turcotte",
-    "team": "L.A",
-    "gp": 11,
+    "name": "Matthew Wood",
+    "team": "NSH",
+    "gp": 14,
+    "pos": "R",
+    "value": 32.8,
+    "isolated": 44.6,
+    "production": 35.2,
+    "weight": 0.17,
+    "isMe": false
+   },
+   {
+    "rank": 515,
+    "name": "Sheldon Dries",
+    "team": "DET",
+    "gp": 16,
     "pos": "C",
-    "value": 32.7,
-    "isolated": 40.2,
-    "production": 31.9,
-    "weight": 0.11,
+    "value": 32.8,
+    "isolated": 42.3,
+    "production": 31.5,
+    "weight": 0.14,
+    "isMe": true
+   },
+   {
+    "rank": 516,
+    "name": "Amadeus Lombardi",
+    "team": "N.J",
+    "gp": 24,
+    "pos": "C",
+    "value": 32.5,
+    "isolated": 18.5,
+    "production": 37.3,
+    "weight": 0.21,
+    "isMe": false
+   },
+   {
+    "rank": 517,
+    "name": "Noah Laba",
+    "team": "NYR",
+    "gp": 28,
+    "pos": "C",
+    "value": 32.3,
+    "isolated": 32.5,
+    "production": 32.4,
+    "weight": 0.31,
     "isMe": false
    }
   ],
@@ -7732,5 +7732,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-05T05:15:15-08:00"
+ "updatedAt": "2026-12-06T09:26:46-08:00"
 }
