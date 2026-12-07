@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 25,
+   "gp": 26,
    "g": 4,
    "a": 4,
    "pts": 8,
-   "pm": -7,
+   "pm": -6,
    "pim": 6,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 25,
+     "gp": 26,
      "g": 4,
      "a": 4,
      "pts": 8,
-     "pm": -7,
+     "pm": -6,
      "pim": 6,
      "gaa": null,
      "svp": null,
@@ -230,19 +230,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 25,
+  "gp": 26,
   "g": 4,
   "a": 4,
   "pts": 8,
-  "pgp": 0.32,
-  "lineGp": 25,
-  "nhle": 0.124,
-  "nhlePace": 10.4,
+  "pgp": 0.308,
+  "lineGp": 26,
+  "nhle": 0.12,
+  "nhlePace": 10.1,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1457,
-  "feature1": 0.124,
+  "feature": 0.143,
+  "feature1": 0.12,
   "featureSeasons": 2
  },
  "league": {
@@ -268,8 +268,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 25,
-   "value": 0.32,
+   "gp": 26,
+   "value": 0.3077,
    "percentile": 48.8,
    "percentileAllAges": 39.1,
    "allAgesN": 642
@@ -277,10 +277,10 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 9.1,
+  "expected": 8.9,
   "median": 0.0,
-  "p75": 8.4,
-  "p90": 37.9,
+  "p75": 10.8,
+  "p90": 35.8,
   "pRegular": 0.34,
   "pTopLine": 0.04,
   "pAboveAvg": 0.04,
@@ -292,8 +292,8 @@
   "tier": "replacement level",
   "pCeiling": 0.34,
   "featureBand": [
-   0.123,
-   0.169
+   0.121,
+   0.168
   ],
   "examples": [
    {
@@ -305,26 +305,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Daniel Catenacci",
-    "year": 2011,
-    "pick": 77,
-    "league": "AHL",
-    "feature": 0.1447,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 12
-   },
-   {
-    "name": "Andy Andreoff",
-    "year": 2011,
-    "pick": 80,
-    "league": "AHL",
-    "feature": 0.145,
-    "peak": 10.8,
-    "tier": "replacement level",
-    "nhlGp": 188
    },
    {
     "name": "Oskar B\u00e4ck",
@@ -347,24 +327,24 @@
     "nhlGp": 34
    },
    {
-    "name": "Dominic Turgeon",
-    "year": 2014,
-    "pick": 63,
+    "name": "Daniel Catenacci",
+    "year": 2011,
+    "pick": 77,
     "league": "AHL",
-    "feature": 0.145,
+    "feature": 0.1447,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 9
+    "nhlGp": 12
    },
    {
-    "name": "Ryan Martindale",
-    "year": 2010,
-    "pick": 61,
+    "name": "Andy Andreoff",
+    "year": 2011,
+    "pick": 80,
     "league": "AHL",
-    "feature": 0.147,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "feature": 0.145,
+    "peak": 10.8,
+    "tier": "replacement level",
+    "nhlGp": 188
    },
    {
     "name": "Sampo Ranta",
@@ -375,6 +355,26 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 16
+   },
+   {
+    "name": "Joonas N\u00e4ttinen",
+    "year": 2009,
+    "pick": 65,
+    "league": "AHL",
+    "feature": 0.1407,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Dominic Turgeon",
+    "year": 2014,
+    "pick": 63,
+    "league": "AHL",
+    "feature": 0.145,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 9
    }
   ]
  },
@@ -395,8 +395,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 9.1,
-  "expected": 9.6,
+  "cohortExpected": 8.9,
+  "expected": 9.5,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -409,19 +409,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.124,
-   "gp": 25
+   "feature": 0.12,
+   "gp": 26
   },
-  "delta": -0.065
+  "delta": -0.069
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 25,
+  "gp": 26,
   "season": "2026-2027"
  },
  "rank": 16,
- "score": 9.6,
+ "score": 9.5,
  "rankStart": 12,
  "rankStartDate": "2026-10-06"
 }

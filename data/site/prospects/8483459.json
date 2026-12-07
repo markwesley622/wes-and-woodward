@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 26,
-   "g": 6,
+   "gp": 27,
+   "g": 7,
    "a": 8,
-   "pts": 14,
-   "pm": 4,
+   "pts": 15,
+   "pm": 5,
    "pim": 15,
    "gaa": null,
    "svp": null,
@@ -89,11 +89,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 26,
-     "g": 6,
+     "gp": 27,
+     "g": 7,
      "a": 8,
-     "pts": 14,
-     "pm": 4,
+     "pts": 15,
+     "pm": 5,
      "pim": 15,
      "gaa": null,
      "svp": null,
@@ -218,19 +218,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 26,
-  "g": 6,
+  "gp": 27,
+  "g": 7,
   "a": 8,
-  "pts": 14,
-  "pgp": 0.538,
-  "lineGp": 26,
-  "nhle": 0.209,
-  "nhlePace": 17.6,
+  "pts": 15,
+  "pgp": 0.556,
+  "lineGp": 27,
+  "nhle": 0.216,
+  "nhlePace": 18.1,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1947,
-  "feature1": 0.209,
+  "feature": 0.1993,
+  "feature1": 0.216,
   "featureSeasons": 2
  },
  "league": {
@@ -256,8 +256,8 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 26,
-   "value": 0.5385,
+   "gp": 27,
+   "value": 0.5556,
    "percentile": 59.6,
    "percentileAllAges": 61.4,
    "allAgesN": 642
@@ -265,9 +265,9 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 13.1,
+  "expected": 12.8,
   "median": 0.0,
-  "p75": 16.0,
+  "p75": 15.7,
   "p90": 51.7,
   "pRegular": 0.38,
   "pTopLine": 0.04,
@@ -280,8 +280,8 @@
   "tier": "replacement level",
   "pCeiling": 0.38,
   "featureBand": [
-   0.165,
-   0.22
+   0.175,
+   0.222
   ],
   "examples": [
    {
@@ -295,14 +295,14 @@
     "nhlGp": 1
    },
    {
-    "name": "Isaac Ratcliffe",
-    "year": 2017,
-    "pick": 35,
+    "name": "Akil Thomas",
+    "year": 2018,
+    "pick": 51,
     "league": "AHL",
-    "feature": 0.191,
+    "feature": 0.2013,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 10
+    "nhlGp": 32
    },
    {
     "name": "Connor Brickley",
@@ -315,36 +315,6 @@
     "nhlGp": 81
    },
    {
-    "name": "Landon Ferraro",
-    "year": 2009,
-    "pick": 32,
-    "league": "AHL",
-    "feature": 0.1933,
-    "peak": 12.2,
-    "tier": "replacement level",
-    "nhlGp": 77
-   },
-   {
-    "name": "Teodors Blugers",
-    "year": 2012,
-    "pick": 52,
-    "league": "AHL",
-    "feature": 0.193,
-    "peak": 59.3,
-    "tier": "above average",
-    "nhlGp": 456
-   },
-   {
-    "name": "Jason Dickinson",
-    "year": 2013,
-    "pick": 29,
-    "league": "AHL",
-    "feature": 0.1917,
-    "peak": 44.5,
-    "tier": "below average",
-    "nhlGp": 566
-   },
-   {
     "name": "Nicklas Jensen",
     "year": 2011,
     "pick": 29,
@@ -355,14 +325,44 @@
     "nhlGp": 31
    },
    {
-    "name": "Akil Thomas",
-    "year": 2018,
-    "pick": 51,
+    "name": "Isaac Ratcliffe",
+    "year": 2017,
+    "pick": 35,
     "league": "AHL",
-    "feature": 0.2013,
+    "feature": 0.191,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 32
+    "nhlGp": 10
+   },
+   {
+    "name": "Nicolas Aub\u00e9-Kubel",
+    "year": 2014,
+    "pick": 48,
+    "league": "AHL",
+    "feature": 0.2063,
+    "peak": 44.5,
+    "tier": "below average",
+    "nhlGp": 310
+   },
+   {
+    "name": "Lucas Lessio",
+    "year": 2011,
+    "pick": 56,
+    "league": "AHL",
+    "feature": 0.201,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 41
+   },
+   {
+    "name": "Landon Ferraro",
+    "year": 2009,
+    "pick": 32,
+    "league": "AHL",
+    "feature": 0.1933,
+    "peak": 12.2,
+    "tier": "replacement level",
+    "nhlGp": 77
    }
   ]
  },
@@ -383,8 +383,8 @@
   "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 13.1,
-  "expected": 14.4,
+  "cohortExpected": 12.8,
+  "expected": 14.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -397,19 +397,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.209,
-   "gp": 26
+   "feature": 0.216,
+   "gp": 27
   },
-  "delta": 0.043
+  "delta": 0.05
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 26,
+  "gp": 27,
   "season": "2026-2027"
  },
  "rank": 12,
- "score": 14.4,
+ "score": 14.2,
  "rankStart": 20,
  "rankStartDate": "2026-10-06"
 }

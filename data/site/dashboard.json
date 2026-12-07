@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T13:23+00:00",
+ "generatedAt": "2026-12-07T13:00+00:00",
  "season": "20262027",
  "seasonLabel": "2026-27",
  "seasonGames": 84,
@@ -24,26 +24,26 @@
   },
   "conference": {
    "name": "Eastern",
-   "place": 15,
+   "place": 16,
    "teams": 16
   },
   "league": {
-   "place": 30,
+   "place": 31,
    "teams": 32
   },
-  "wildcard": 9,
+  "wildcard": 10,
   "clinch": null,
-  "asOf": "2026-12-05"
+  "asOf": "2026-12-06"
  },
  "deserved": {
   "xgWinPct": 0.4778,
   "xgPoints": 30.7,
-  "xgPointsPerSeason": 88.9,
+  "xgPointsPerSeason": 89.0,
   "pointsAboveExpected": -7.7,
-  "divisionPlace": 5,
-  "conferencePlace": 10,
-  "leaguePlace": 20,
-  "loserPointRate": 0.1032,
+  "divisionPlace": 6,
+  "conferencePlace": 11,
+  "leaguePlace": 22,
+  "loserPointRate": 0.104,
   "table": [
    {
     "team": "CAR",
@@ -76,22 +76,22 @@
     "leaguePlace": 3
    },
    {
+    "team": "VGK",
+    "xgWinPct": 0.5943,
+    "xgPoints": 40.1,
+    "xgPointsPerSeason": 108.6,
+    "actualPoints": 42,
+    "division": "P",
+    "conference": "W",
+    "leaguePlace": 4
+   },
+   {
     "team": "COL",
     "xgWinPct": 0.6375,
     "xgPoints": 40.0,
     "xgPointsPerSeason": 115.8,
     "actualPoints": 41,
     "division": "C",
-    "conference": "W",
-    "leaguePlace": 4
-   },
-   {
-    "team": "VGK",
-    "xgWinPct": 0.5943,
-    "xgPoints": 40.0,
-    "xgPointsPerSeason": 108.5,
-    "actualPoints": 42,
-    "division": "P",
     "conference": "W",
     "leaguePlace": 5
    },
@@ -107,13 +107,23 @@
    },
    {
     "team": "OTT",
-    "xgWinPct": 0.554,
-    "xgPoints": 37.5,
-    "xgPointsPerSeason": 101.7,
-    "actualPoints": 41,
+    "xgWinPct": 0.5457,
+    "xgPoints": 38.3,
+    "xgPointsPerSeason": 100.4,
+    "actualPoints": 43,
     "division": "A",
     "conference": "E",
     "leaguePlace": 7
+   },
+   {
+    "team": "EDM",
+    "xgWinPct": 0.5138,
+    "xgPoints": 36.2,
+    "xgPointsPerSeason": 95.0,
+    "actualPoints": 46,
+    "division": "P",
+    "conference": "W",
+    "leaguePlace": 8
    },
    {
     "team": "TBL",
@@ -123,7 +133,17 @@
     "actualPoints": 36,
     "division": "A",
     "conference": "E",
-    "leaguePlace": 8
+    "leaguePlace": 9
+   },
+   {
+    "team": "WPG",
+    "xgWinPct": 0.4923,
+    "xgPoints": 34.8,
+    "xgPointsPerSeason": 91.4,
+    "actualPoints": 33,
+    "division": "C",
+    "conference": "W",
+    "leaguePlace": 10
    },
    {
     "team": "DAL",
@@ -133,37 +153,37 @@
     "actualPoints": 38,
     "division": "C",
     "conference": "W",
-    "leaguePlace": 9
+    "leaguePlace": 11
    },
    {
     "team": "NYR",
     "xgWinPct": 0.5454,
     "xgPoints": 34.6,
-    "xgPointsPerSeason": 100.3,
+    "xgPointsPerSeason": 100.4,
     "actualPoints": 32,
     "division": "M",
     "conference": "E",
-    "leaguePlace": 10
+    "leaguePlace": 12
    },
    {
-    "team": "EDM",
-    "xgWinPct": 0.506,
-    "xgPoints": 34.6,
-    "xgPointsPerSeason": 93.7,
-    "actualPoints": 44,
-    "division": "P",
-    "conference": "W",
-    "leaguePlace": 11
+    "team": "MTL",
+    "xgWinPct": 0.5012,
+    "xgPoints": 34.3,
+    "xgPointsPerSeason": 92.9,
+    "actualPoints": 35,
+    "division": "A",
+    "conference": "E",
+    "leaguePlace": 13
    },
    {
-    "team": "WPG",
-    "xgWinPct": 0.4924,
-    "xgPoints": 33.7,
-    "xgPointsPerSeason": 91.4,
-    "actualPoints": 33,
+    "team": "NSH",
+    "xgWinPct": 0.5154,
+    "xgPoints": 34.0,
+    "xgPointsPerSeason": 95.3,
+    "actualPoints": 37,
     "division": "C",
     "conference": "W",
-    "leaguePlace": 12
+    "leaguePlace": 14
    },
    {
     "team": "FLA",
@@ -173,27 +193,27 @@
     "actualPoints": 37,
     "division": "A",
     "conference": "E",
-    "leaguePlace": 13
-   },
-   {
-    "team": "MTL",
-    "xgWinPct": 0.4947,
-    "xgPoints": 32.8,
-    "xgPointsPerSeason": 91.8,
-    "actualPoints": 35,
-    "division": "A",
-    "conference": "E",
-    "leaguePlace": 14
-   },
-   {
-    "team": "NSH",
-    "xgWinPct": 0.5124,
-    "xgPoints": 32.7,
-    "xgPointsPerSeason": 94.7,
-    "actualPoints": 36,
-    "division": "C",
-    "conference": "W",
     "leaguePlace": 15
+   },
+   {
+    "team": "ANA",
+    "xgWinPct": 0.4697,
+    "xgPoints": 32.3,
+    "xgPointsPerSeason": 87.6,
+    "actualPoints": 30,
+    "division": "P",
+    "conference": "W",
+    "leaguePlace": 16
+   },
+   {
+    "team": "PIT",
+    "xgWinPct": 0.4852,
+    "xgPoints": 32.2,
+    "xgPointsPerSeason": 90.2,
+    "actualPoints": 24,
+    "division": "M",
+    "conference": "E",
+    "leaguePlace": 17
    },
    {
     "team": "PHI",
@@ -203,113 +223,93 @@
     "actualPoints": 26,
     "division": "M",
     "conference": "E",
-    "leaguePlace": 16
-   },
-   {
-    "team": "ANA",
-    "xgWinPct": 0.4684,
-    "xgPoints": 31.2,
-    "xgPointsPerSeason": 87.4,
-    "actualPoints": 28,
-    "division": "P",
-    "conference": "W",
-    "leaguePlace": 17
-   },
-   {
-    "team": "LAK",
-    "xgWinPct": 0.5232,
-    "xgPoints": 31.0,
-    "xgPointsPerSeason": 96.6,
-    "actualPoints": 26,
-    "division": "P",
-    "conference": "W",
     "leaguePlace": 18
    },
    {
-    "team": "PIT",
-    "xgWinPct": 0.4825,
-    "xgPoints": 31.0,
-    "xgPointsPerSeason": 89.7,
-    "actualPoints": 22,
-    "division": "M",
-    "conference": "E",
+    "team": "STL",
+    "xgWinPct": 0.4745,
+    "xgPoints": 31.6,
+    "xgPointsPerSeason": 88.5,
+    "actualPoints": 35,
+    "division": "C",
+    "conference": "W",
     "leaguePlace": 19
    },
    {
-    "team": "DET",
-    "xgWinPct": 0.4778,
-    "xgPoints": 30.7,
-    "xgPointsPerSeason": 88.9,
-    "actualPoints": 23,
+    "team": "BUF",
+    "xgWinPct": 0.4736,
+    "xgPoints": 31.5,
+    "xgPointsPerSeason": 88.3,
+    "actualPoints": 31,
     "division": "A",
     "conference": "E",
     "leaguePlace": 20
    },
    {
-    "team": "STL",
-    "xgWinPct": 0.4772,
-    "xgPoints": 30.7,
-    "xgPointsPerSeason": 88.8,
-    "actualPoints": 33,
-    "division": "C",
+    "team": "LAK",
+    "xgWinPct": 0.5232,
+    "xgPoints": 31.1,
+    "xgPointsPerSeason": 96.6,
+    "actualPoints": 26,
+    "division": "P",
     "conference": "W",
     "leaguePlace": 21
+   },
+   {
+    "team": "DET",
+    "xgWinPct": 0.4778,
+    "xgPoints": 30.7,
+    "xgPointsPerSeason": 89.0,
+    "actualPoints": 23,
+    "division": "A",
+    "conference": "E",
+    "leaguePlace": 22
+   },
+   {
+    "team": "SJS",
+    "xgWinPct": 0.4069,
+    "xgPoints": 30.3,
+    "xgPointsPerSeason": 77.1,
+    "actualPoints": 29,
+    "division": "P",
+    "conference": "W",
+    "leaguePlace": 23
    },
    {
     "team": "WSH",
     "xgWinPct": 0.5068,
     "xgPoints": 30.2,
-    "xgPointsPerSeason": 93.8,
+    "xgPointsPerSeason": 93.9,
     "actualPoints": 28,
     "division": "M",
     "conference": "E",
-    "leaguePlace": 22
+    "leaguePlace": 24
    },
    {
     "team": "BOS",
     "xgWinPct": 0.4879,
     "xgPoints": 30.2,
-    "xgPointsPerSeason": 90.6,
+    "xgPointsPerSeason": 90.7,
     "actualPoints": 35,
-    "division": "A",
-    "conference": "E",
-    "leaguePlace": 23
-   },
-   {
-    "team": "BUF",
-    "xgWinPct": 0.4671,
-    "xgPoints": 30.1,
-    "xgPointsPerSeason": 87.1,
-    "actualPoints": 31,
-    "division": "A",
-    "conference": "E",
-    "leaguePlace": 24
-   },
-   {
-    "team": "TOR",
-    "xgWinPct": 0.4325,
-    "xgPoints": 30.0,
-    "xgPointsPerSeason": 81.3,
-    "actualPoints": 27,
     "division": "A",
     "conference": "E",
     "leaguePlace": 25
    },
    {
-    "team": "SJS",
-    "xgWinPct": 0.406,
-    "xgPoints": 29.3,
-    "xgPointsPerSeason": 76.9,
-    "actualPoints": 28,
-    "division": "P",
-    "conference": "W",
+    "team": "TOR",
+    "xgWinPct": 0.4325,
+    "xgPoints": 30.0,
+    "xgPointsPerSeason": 81.4,
+    "actualPoints": 27,
+    "division": "A",
+    "conference": "E",
     "leaguePlace": 26
    },
    {
     "team": "CGY",
     "xgWinPct": 0.3913,
     "xgPoints": 27.5,
-    "xgPointsPerSeason": 74.4,
+    "xgPointsPerSeason": 74.5,
     "actualPoints": 26,
     "division": "P",
     "conference": "W",
@@ -319,7 +319,7 @@
     "team": "NYI",
     "xgWinPct": 0.4045,
     "xgPoints": 26.5,
-    "xgPointsPerSeason": 76.6,
+    "xgPointsPerSeason": 76.7,
     "actualPoints": 33,
     "division": "M",
     "conference": "E",
@@ -329,7 +329,7 @@
     "team": "CBJ",
     "xgWinPct": 0.4281,
     "xgPoints": 25.9,
-    "xgPointsPerSeason": 80.6,
+    "xgPointsPerSeason": 80.7,
     "actualPoints": 25,
     "division": "M",
     "conference": "E",
@@ -337,9 +337,9 @@
    },
    {
     "team": "CHI",
-    "xgWinPct": 0.3625,
-    "xgPoints": 24.8,
-    "xgPointsPerSeason": 69.6,
+    "xgWinPct": 0.3597,
+    "xgPoints": 25.5,
+    "xgPointsPerSeason": 69.2,
     "actualPoints": 26,
     "division": "C",
     "conference": "W",
@@ -347,10 +347,10 @@
    },
    {
     "team": "SEA",
-    "xgWinPct": 0.3984,
-    "xgPoints": 24.3,
-    "xgPointsPerSeason": 75.6,
-    "actualPoints": 28,
+    "xgWinPct": 0.3961,
+    "xgPoints": 25.1,
+    "xgPointsPerSeason": 75.3,
+    "actualPoints": 30,
     "division": "P",
     "conference": "W",
     "leaguePlace": 31
@@ -358,8 +358,8 @@
    {
     "team": "VAN",
     "xgWinPct": 0.3098,
-    "xgPoints": 23.1,
-    "xgPointsPerSeason": 60.7,
+    "xgPoints": 23.2,
+    "xgPointsPerSeason": 60.8,
     "actualPoints": 14,
     "division": "P",
     "conference": "W",
@@ -371,30 +371,30 @@
  "projected": {
   "source": "MoneyPuck season simulation",
   "available": true,
-  "points": 82.7,
-  "playoffOdds": 0.049,
+  "points": 82.5,
+  "playoffOdds": 0.0477,
   "divisionOdds": 0.001,
-  "wildcardOdds": 0.036000000000000004,
+  "wildcardOdds": 0.034,
   "cupOdds": 0.002,
-  "lotteryOdds": 0.051,
+  "lotteryOdds": 0.052,
   "preseasonPoints": 88.6,
   "preseasonPlayoffOdds": 0.2553,
   "nextGame": {
    "WINREG": {
     "points": 1.2,
-    "playoffOdds": 0.0162
+    "playoffOdds": 0.0157
    },
    "WINOT": {
-    "points": 1.1,
-    "playoffOdds": 0.0136
+    "points": 1.2,
+    "playoffOdds": 0.0157
    },
    "LOSSOT": {
-    "points": 0.0,
-    "playoffOdds": -0.0042
+    "points": 0.2,
+    "playoffOdds": 0.0003
    },
    "LOSSREG": {
-    "points": -0.8,
-    "playoffOdds": -0.0103
+    "points": -0.9,
+    "playoffOdds": -0.0114
    }
   }
  },
@@ -430,11 +430,11 @@
    "label": "Finishing, goals above expected",
    "value": -16.5,
    "unit": "",
-   "rank": 32,
+   "rank": 31,
    "of": 32,
    "signed": true,
    "note": "all situations",
-   "rankLabel": "32nd of 32"
+   "rankLabel": "31st of 32"
   },
   {
    "key": "gsax",
@@ -472,17 +472,17 @@
   "top3": [
    "MIN",
    "CAR",
-   "NJD"
+   "EDM"
   ],
   "dimensions": [
    {
     "key": "finishing",
     "label": "Finishing",
     "note": "goals above expected, all situations",
-    "det": 0.0,
+    "det": 3.2,
     "detRaw": "-16.5",
-    "top3": 67.8,
-    "top3Raw": "+3.1"
+    "top3": 73.1,
+    "top3Raw": "+8.2"
    },
    {
     "key": "goaltending",
@@ -490,17 +490,17 @@
     "note": "goals saved above expected, all situations",
     "det": 67.7,
     "detRaw": "+5.4",
-    "top3": 68.8,
-    "top3Raw": "+6.0"
+    "top3": 81.7,
+    "top3Raw": "+8.7"
    },
    {
     "key": "attacking",
     "label": "Attacking",
     "note": "5v5 expected goals for per 60",
-    "det": 41.9,
+    "det": 38.7,
     "detRaw": "2.45",
-    "top3": 79.6,
-    "top3Raw": "2.86"
+    "top3": 53.8,
+    "top3Raw": "2.64"
    },
    {
     "key": "defending",
@@ -508,7 +508,7 @@
     "note": "5v5 expected goals against per 60 (lower is better)",
     "det": 48.4,
     "detRaw": "2.51",
-    "top3": 84.9,
+    "top3": 82.8,
     "top3Raw": "2.25"
    },
    {
@@ -517,8 +517,8 @@
     "note": "5v5 shot-attempt share",
     "det": 54.8,
     "detRaw": "51.0%",
-    "top3": 75.3,
-    "top3Raw": "54.0%"
+    "top3": 50.6,
+    "top3Raw": "52.0%"
    },
    {
     "key": "powerplay",
@@ -526,8 +526,8 @@
     "note": "5v4 expected goals for per 60",
     "det": 74.2,
     "detRaw": "8.95",
-    "top3": 75.3,
-    "top3Raw": "8.75"
+    "top3": 79.6,
+    "top3Raw": "8.85"
    },
    {
     "key": "penaltykill",
@@ -535,8 +535,8 @@
     "note": "4v5 expected goals against per 60 (lower is better)",
     "det": 25.8,
     "detRaw": "8.27",
-    "top3": 91.4,
-    "top3Raw": "6.34"
+    "top3": 80.7,
+    "top3Raw": "6.58"
    }
   ],
   "available": true

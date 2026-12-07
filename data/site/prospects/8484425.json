@@ -31,12 +31,12 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 17,
-   "g": 3,
+   "gp": 18,
+   "g": 4,
    "a": 3,
-   "pts": 6,
-   "pm": -1,
-   "pim": 6,
+   "pts": 7,
+   "pm": 1,
+   "pim": 11,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 17,
-     "g": 3,
+     "gp": 18,
+     "g": 4,
      "a": 3,
-     "pts": 6,
-     "pm": -1,
-     "pim": 6,
+     "pts": 7,
+     "pm": 1,
+     "pim": 11,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -162,19 +162,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 17,
-  "g": 3,
+  "gp": 18,
+  "g": 4,
   "a": 3,
-  "pts": 6,
-  "pgp": 0.353,
-  "lineGp": 17,
-  "nhle": 0.137,
-  "nhlePace": 11.5,
+  "pts": 7,
+  "pgp": 0.389,
+  "lineGp": 18,
+  "nhle": 0.151,
+  "nhlePace": 12.7,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1473,
-  "feature1": 0.137,
+  "feature": 0.1567,
+  "feature1": 0.151,
   "featureSeasons": 2
  },
  "league": {
@@ -200,20 +200,20 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 17,
-   "value": 0.3529,
+   "gp": 18,
+   "value": 0.3889,
    "percentile": 44.2,
-   "percentileAllAges": 49.4,
+   "percentileAllAges": 50.2,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 1.3,
+  "expected": 1.6,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 0.0,
-  "pRegular": 0.08,
+  "p90": 0.3,
+  "pRegular": 0.1,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -222,22 +222,12 @@
   "age": 23,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.08,
+  "pCeiling": 0.1,
   "featureBand": [
    0.101,
-   0.186
+   0.203
   ],
   "examples": [
-   {
-    "name": "Wade Megan",
-    "year": 2009,
-    "pick": 138,
-    "league": "AHL",
-    "feature": 0.1473,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 15
-   },
    {
     "name": "Hugh McGing",
     "year": 2018,
@@ -249,11 +239,11 @@
     "nhlGp": 9
    },
    {
-    "name": "Spencer Smallman",
-    "year": 2015,
-    "pick": 138,
+    "name": "Garret Ross",
+    "year": 2012,
+    "pick": 139,
     "league": "AHL",
-    "feature": 0.1363,
+    "feature": 0.1607,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -269,6 +259,26 @@
     "nhlGp": 0
    },
    {
+    "name": "Wade Megan",
+    "year": 2009,
+    "pick": 138,
+    "league": "AHL",
+    "feature": 0.1473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 15
+   },
+   {
+    "name": "Michael Eyssimont",
+    "year": 2016,
+    "pick": 142,
+    "league": "AHL",
+    "feature": 0.1703,
+    "peak": 27.8,
+    "tier": "below average",
+    "nhlGp": 269
+   },
+   {
     "name": "Greg Meireles",
     "year": 2019,
     "pick": 168,
@@ -279,34 +289,24 @@
     "nhlGp": 0
    },
    {
-    "name": "Garret Ross",
-    "year": 2012,
-    "pick": 139,
+    "name": "Spencer Smallman",
+    "year": 2015,
+    "pick": 138,
     "league": "AHL",
-    "feature": 0.1607,
+    "feature": 0.1363,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Brendan Woods",
-    "year": 2012,
-    "pick": 129,
+    "name": "Aidan McDonough",
+    "year": 2019,
+    "pick": 195,
     "league": "AHL",
-    "feature": 0.137,
+    "feature": 0.1543,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 7
-   },
-   {
-    "name": "Scott Timmins",
-    "year": 2009,
-    "pick": 165,
-    "league": "AHL",
-    "feature": 0.1387,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 24
+    "nhlGp": 6
    }
   ]
  },
@@ -327,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 1.3,
-  "expected": 2.1,
+  "cohortExpected": 1.6,
+  "expected": 2.3,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -341,19 +341,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.137,
-   "gp": 17
+   "feature": 0.151,
+   "gp": 18
   },
-  "delta": -0.031
+  "delta": -0.017
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 17,
+  "gp": 18,
   "season": "2026-2027"
  },
  "rank": 32,
- "score": 2.1,
+ "score": 2.3,
  "rankStart": 29,
  "rankStartDate": "2026-10-06"
 }

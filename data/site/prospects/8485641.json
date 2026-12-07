@@ -31,12 +31,12 @@
   {
    "league": "QMJHL",
    "team": "Cape Breton Eagles",
-   "gp": 14,
+   "gp": 15,
    "g": 0,
    "a": 3,
    "pts": 3,
-   "pm": 4,
-   "pim": 18,
+   "pm": 6,
+   "pim": 20,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "QMJHL",
      "team": "Cape Breton Eagles",
-     "gp": 14,
+     "gp": 15,
      "g": 0,
      "a": 3,
      "pts": 3,
-     "pm": 4,
-     "pim": 18,
+     "pm": 6,
+     "pim": 20,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -118,19 +118,19 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Cape Breton Eagles",
-  "gp": 14,
+  "gp": 15,
   "g": 0,
   "a": 3,
   "pts": 3,
-  "pgp": 0.214,
-  "lineGp": 14,
-  "nhle": 0.024,
-  "nhlePace": 2.0,
+  "pgp": 0.2,
+  "lineGp": 15,
+  "nhle": 0.023,
+  "nhlePace": 1.9,
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.024,
-  "feature1": 0.024,
+  "feature": 0.0233,
+  "feature1": 0.023,
   "featureSeasons": 2
  },
  "league": {
@@ -195,16 +195,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Rasmus Rissanen",
-    "year": 2009,
-    "pick": 178,
-    "league": "WHL",
-    "feature": 0.0253,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 6
-   },
-   {
     "name": "Mackenze Stewart",
     "year": 2014,
     "pick": 186,
@@ -215,11 +205,31 @@
     "nhlGp": 0
    },
    {
+    "name": "Rasmus Rissanen",
+    "year": 2009,
+    "pick": 178,
+    "league": "WHL",
+    "feature": 0.0253,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 6
+   },
+   {
     "name": "Adam Parsells",
     "year": 2015,
     "pick": 160,
     "league": "USHL",
     "feature": 0.025,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Ronald Boyd",
+    "year": 2010,
+    "pick": 183,
+    "league": "USHL",
+    "feature": 0.021,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -240,16 +250,6 @@
     "pick": 170,
     "league": "OHL",
     "feature": 0.0273,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Tim Billingsley",
-    "year": 2008,
-    "pick": 189,
-    "league": "OHL",
-    "feature": 0.0247,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -287,15 +287,15 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.024,
-   "gp": 14
+   "feature": 0.023,
+   "gp": 15
   },
-  "delta": 0.0
+  "delta": -0.001
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 14,
+  "gp": 15,
   "season": "2026-2027"
  },
  "rank": 30,

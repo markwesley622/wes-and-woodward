@@ -31,11 +31,11 @@
   {
    "league": "OHL",
    "team": "Windsor Spitfires",
-   "gp": 29,
+   "gp": 30,
    "g": 8,
-   "a": 9,
-   "pts": 17,
-   "pm": -4,
+   "a": 10,
+   "pts": 18,
+   "pm": -3,
    "pim": 10,
    "gaa": null,
    "svp": null,
@@ -140,11 +140,11 @@
     {
      "league": "OHL",
      "team": "Windsor Spitfires",
-     "gp": 29,
+     "gp": 30,
      "g": 8,
-     "a": 9,
-     "pts": 17,
-     "pm": -4,
+     "a": 10,
+     "pts": 18,
+     "pm": -3,
      "pim": 10,
      "gaa": null,
      "svp": null,
@@ -254,19 +254,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Windsor Spitfires",
-  "gp": 29,
+  "gp": 30,
   "g": 8,
-  "a": 9,
-  "pts": 17,
-  "pgp": 0.586,
-  "lineGp": 29,
-  "nhle": 0.084,
-  "nhlePace": 7.1,
+  "a": 10,
+  "pts": 18,
+  "pgp": 0.6,
+  "lineGp": 30,
+  "nhle": 0.086,
+  "nhlePace": 7.2,
   "lines": [
    "OHL"
   ],
-  "feature": 0.075,
-  "feature1": 0.084,
+  "feature": 0.0763,
+  "feature1": 0.086,
   "featureSeasons": 2
  },
  "league": {
@@ -292,8 +292,8 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 77,
-   "gp": 29,
-   "value": 0.5862,
+   "gp": 30,
+   "value": 0.6,
    "percentile": 46.8,
    "percentileAllAges": 61.9,
    "allAgesN": 1875
@@ -301,7 +301,7 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 1.9,
+  "expected": 2.0,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.3,
@@ -331,16 +331,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Lane MacDermid",
-    "year": 2009,
-    "pick": 112,
-    "league": "OHL",
-    "feature": 0.07,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 21
-   },
-   {
     "name": "Matt Schmalz",
     "year": 2015,
     "pick": 134,
@@ -361,14 +351,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Ben Thomson",
-    "year": 2012,
-    "pick": 96,
+    "name": "Lane MacDermid",
+    "year": 2009,
+    "pick": 112,
     "league": "OHL",
-    "feature": 0.076,
+    "feature": 0.07,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 3
+    "nhlGp": 21
    },
    {
     "name": "Kyle DeCoste",
@@ -381,14 +371,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Matia Marcantuoni",
+    "name": "Ben Thomson",
     "year": 2012,
-    "pick": 92,
+    "pick": 96,
     "league": "OHL",
-    "feature": 0.0747,
+    "feature": 0.076,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 3
    },
    {
     "name": "Kale Kessy",
@@ -396,6 +386,16 @@
     "pick": 111,
     "league": "WHL",
     "feature": 0.0827,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Corey Durocher",
+    "year": 2010,
+    "pick": 153,
+    "league": "OHL",
+    "feature": 0.0763,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -419,7 +419,7 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 1.9,
+  "cohortExpected": 2.0,
   "expected": 4.8,
   "tier": "replacement level"
  },
@@ -433,15 +433,15 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.084,
-   "gp": 29
+   "feature": 0.086,
+   "gp": 30
   },
-  "delta": 0.027
+  "delta": 0.029
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 29,
+  "gp": 30,
   "season": "2026-2027"
  },
  "rank": 24,
