@@ -46,7 +46,6 @@ LINKS = [
     ("from 18.3 shot attempts per 60 to 17.8", "shot attempts per 60", "/glossary/individual-shot-attempts/"),
     ("almost exclusively with Emmitt Finnie and Alex DeBrincat.", "Emmitt Finnie", "/players/emmitt-finnie/"),
     ("and Alex DeBrincat.", "Alex DeBrincat", "/players/alex-debrincat/"),
-    ("a struggling first line with Dylan Larkin and Lucas Raymond", "Dylan Larkin", "/players/dylan-larkin/"),
     ("and Lucas Raymond, and played", "Lucas Raymond", "/players/lucas-raymond/"),
     ("(cough…Gavin McKenna…cough)", "Gavin McKenna", "https://www.nhl.com/news/gavin-mckenna-absent-in-final-half-of-toronto-maple-leafs-loss-to-buffalo-sabres"),
     ("a 13% shooting line in front of a .978 goalie.", "13% shooting line", "/glossary/on-ice-shooting-and-save-percentage/"),

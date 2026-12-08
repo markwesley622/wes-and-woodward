@@ -54,7 +54,6 @@ LINKS = [
     ("What Marco Kasper did last year", "Marco Kasper", "/players/marco-kasper/"),
     ("His RAPM xG±/60", "RAPM xG±/60", "/glossary/rapm/"),
     ("His expected goals above replacement (xGAR)", "expected goals above replacement (xGAR)", "/glossary/wins-above-replacement/"),
-    ("behind Dylan Larkin", "Dylan Larkin", "/players/dylan-larkin/"),
     ("five-on-five (ixG/60)", "five-on-five (ixG/60)", "/glossary/individual-expected-goals/"),
     ("his ice time went from 16:45", "ice time", "/glossary/time-on-ice/"),
     ("His expected goals only dropped", "expected goals", "/glossary/expected-goals/"),

@@ -53,7 +53,6 @@ assert not missing, f"headings not found: {missing}"
 # links: (context that must appear once in a paragraph, the words inside it to link, href). Copy is unchanged; only the
 # anchor words get wrapped. Player targets are checked against the built data so a bad slug fails here.
 LINKS = [
-    ("Larkin went and TOTALLY redeemed himself.", "Larkin", "/players/dylan-larkin/"),
     ("he’s waiting on the sidelines for a trade to get finalized.", "waiting on the sidelines", "https://www.espn.com/nhl/story/_/id/50319798/sources-red-wings-play-dylan-larkin-trade-related-reasons"),
     ("The rest is Postava history.", "Postava", "/players/michal-postava/"),
     ("the Larkin and Edvinsson-shaped cloud", "Edvinsson", "/players/simon-edvinsson/"),

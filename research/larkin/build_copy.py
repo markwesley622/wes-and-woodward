@@ -53,7 +53,6 @@ assert not missing, f"headings not found: {missing}"
 # contextual internal links: (context that must appear once, the words inside it to link, href). Copy is unchanged;
 # only the anchor words get wrapped.
 LINKS = [
-    ("This isn’t a perfect analogy for Dylan Larkin.", "Dylan Larkin", "/players/dylan-larkin/"),
     ("If it were Anton Johansson", "Anton Johansson", "/players/anton-johansson/"),
     ("or even Axel Sandin-Pellikka", "Axel Sandin-Pellikka", "/players/axel-sandin-pellikka/"),
     ("The Detroit Red Wings definitely", "Detroit Red Wings", "/team/"),

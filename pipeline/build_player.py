@@ -772,13 +772,16 @@ if __name__ == "__main__":
     if sys.argv[1] == "--roster":
         roster_path = ROOT / "data" / "raw" / "players" / "roster_pages.json"
         roster = json.load(roster_path.open())
-        ids = [(r["playerId"], r["name"]) for r in roster]
+        # a row flagged "removed" (Mark, 12/8: Larkin, Englund) gets no page: it is never built, and staying on the
+        # list keeps the new-arrivals check and the EliteProspects id map from bringing the player back
+        removed = {r["playerId"] for r in roster if r.get("removed")}
+        ids = [(r["playerId"], r["name"]) for r in roster if r["playerId"] not in removed]
         # plus everyone in the Detroit system on EliteProspects with a matched NHL id (build_prospects.id_map)
         idmap = ROOT / "data" / "raw" / "ep" / "idmap.json"
         if idmap.exists():
-            have = {p for p, _ in ids}
+            have = {p for p, _ in ids} | removed
             ids += [(v, f"ep {k}") for k, v in json.load(idmap.open()).items() if v and v not in have]
-        ids += [(r["playerId"], r["name"]) for r in add_new_arrivals(roster_path, roster, {p for p, _ in ids})]
+        ids += [(r["playerId"], r["name"]) for r in add_new_arrivals(roster_path, roster, {p for p, _ in ids} | removed)]
         for pid, name in ids:
             try: build(pid, fetch="--fetch" in sys.argv)
             except Exception as e: print("FAILED", name, repr(e))
