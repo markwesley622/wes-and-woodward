@@ -31,12 +31,12 @@
   {
    "league": "OHL",
    "team": "Peterborough Petes",
-   "gp": 25,
-   "g": 12,
+   "gp": 26,
+   "g": 13,
    "a": 19,
-   "pts": 31,
+   "pts": 32,
    "pm": 8,
-   "pim": 26,
+   "pim": 28,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 25,
-     "g": 12,
+     "gp": 26,
+     "g": 13,
      "a": 19,
-     "pts": 31,
+     "pts": 32,
      "pm": 8,
-     "pim": 26,
+     "pim": 28,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -96,19 +96,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Peterborough Petes",
-  "gp": 25,
-  "g": 12,
+  "gp": 26,
+  "g": 13,
   "a": 19,
-  "pts": 31,
-  "pgp": 1.24,
-  "lineGp": 25,
-  "nhle": 0.179,
-  "nhlePace": 15.0,
+  "pts": 32,
+  "pgp": 1.231,
+  "lineGp": 26,
+  "nhle": 0.177,
+  "nhlePace": 14.9,
   "lines": [
    "OHL"
   ],
-  "feature": 0.1547,
-  "feature1": 0.179,
+  "feature": 0.1533,
+  "feature1": 0.177,
   "featureSeasons": 2
  },
  "league": {
@@ -134,8 +134,8 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 25,
-   "value": 1.24,
+   "gp": 26,
+   "value": 1.2308,
    "percentile": 93.0,
    "percentileAllAges": 91.9,
    "allAgesN": 1875
@@ -173,16 +173,6 @@
     "nhlGp": 330
    },
    {
-    "name": "Maxim Shalunov",
-    "year": 2011,
-    "pick": 109,
-    "league": "MHL",
-    "feature": 0.1607,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Allan McShane",
     "year": 2018,
     "pick": 97,
@@ -193,21 +183,21 @@
     "nhlGp": 0
    },
    {
-    "name": "Marek Tvrdon",
-    "year": 2011,
-    "pick": 115,
-    "league": "WHL",
-    "feature": 0.159,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Michal Tepl\u00fd",
     "year": 2019,
     "pick": 105,
     "league": "WHL",
     "feature": 0.148,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Maxim Shalunov",
+    "year": 2011,
+    "pick": 109,
+    "league": "MHL",
+    "feature": 0.1607,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -238,6 +228,16 @@
     "pick": 99,
     "league": "WHL",
     "feature": 0.1497,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Marek Tvrdon",
+    "year": 2011,
+    "pick": 115,
+    "league": "WHL",
+    "feature": 0.159,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -275,15 +275,15 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.179,
-   "gp": 25
+   "feature": 0.177,
+   "gp": 26
   },
-  "delta": 0.073
+  "delta": 0.071
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 25,
+  "gp": 26,
   "season": "2026-2027"
  },
  "rank": 11,

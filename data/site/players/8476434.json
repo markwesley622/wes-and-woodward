@@ -27,7 +27,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 17,
+  "gp": 18,
   "goals": null,
   "assists": null,
   "points": null,
@@ -40,57 +40,57 @@
   "wins": 5,
   "losses": 10,
   "otLosses": 1,
-  "gaa": 3.387316,
-  "savePct": 0.862434,
+  "gaa": 3.398899,
+  "savePct": 0.861183,
   "shutouts": 1
  },
  "score": {
-  "value": 21.7,
-  "low": 9.2,
-  "high": 43.1,
-  "gsax": -7.5,
-  "xGoals": 44.5,
-  "goals": 52.0,
-  "minutes": 921,
-  "pool": 50,
+  "value": 21.9,
+  "low": 9.3,
+  "high": 43.3,
+  "gsax": -8.6,
+  "xGoals": 45.4,
+  "goals": 54.0,
+  "minutes": 953,
+  "pool": 51,
   "rank": 46,
-  "percentile": 8.0,
-  "reliability": 0.38,
+  "percentile": 9.8,
+  "reliability": 0.39,
   "group": "goalies",
   "neighbors": [
    {
     "rank": 44,
-    "name": "Dustin Wolf",
-    "value": 23.2,
-    "gsax": -6.9,
+    "name": "Karel Vejmelka",
+    "value": 28.6,
+    "gsax": -6.0,
     "isMe": false
    },
    {
     "rank": 45,
-    "name": "Leevi Merilinen",
-    "value": 22.0,
-    "gsax": -7.4,
+    "name": "Jakub Dobes",
+    "value": 27.1,
+    "gsax": -6.6,
     "isMe": false
    },
    {
     "rank": 46,
     "name": "John Gibson",
-    "value": 21.7,
-    "gsax": -7.5,
+    "value": 21.9,
+    "gsax": -8.6,
     "isMe": true
    },
    {
     "rank": 47,
-    "name": "Karel Vejmelka",
-    "value": 19.6,
-    "gsax": -8.3,
+    "name": "Leevi Merilinen",
+    "value": 19.1,
+    "gsax": -9.9,
     "isMe": false
    },
    {
     "rank": 48,
-    "name": "Lukas Dostal",
-    "value": 16.4,
-    "gsax": -9.8,
+    "name": "Sebastian Cossa",
+    "value": 18.9,
+    "gsax": -10.0,
     "isMe": false
    }
   ],
@@ -100,16 +100,16 @@
   "playerId": 8476434,
   "name": "John Gibson",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8476434.png",
-  "gamesPlayed": 17,
+  "gamesPlayed": 18,
   "gamesStarted": 17,
   "wins": 5,
   "losses": 10,
   "otLosses": 1,
-  "savePct": 0.862434,
-  "gaa": 3.387316,
+  "savePct": 0.861183,
+  "gaa": 3.398899,
   "shutouts": 1,
-  "gsax": -7.49,
-  "pctl_gsax": 8.0,
+  "gsax": -8.62,
+  "pctl_gsax": 9.8,
   "qualifiesForPercentiles": true
  },
  "gameLog": [
@@ -333,6 +333,19 @@
    "savePct": 0.75,
    "shutout": 0,
    "toi": 57.9
+  },
+  {
+   "gameId": 2026020496,
+   "date": "2026-12-09",
+   "opponent": "NJD",
+   "home": false,
+   "started": 0,
+   "decision": null,
+   "shotsAgainst": 11,
+   "goalsAgainst": 2,
+   "savePct": 0.818182,
+   "shutout": 0,
+   "toi": 32.2
   }
  ],
  "gameScore": null,
@@ -343,7 +356,7 @@
  "myComponents": null,
  "hsc": {},
  "note": null,
- "detGames": 17,
+ "detGames": 18,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -356,5 +369,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-07T05:06:10-08:00"
+ "updatedAt": "2026-12-11T06:00:41-08:00"
 }

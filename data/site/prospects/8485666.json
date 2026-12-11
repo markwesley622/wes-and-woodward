@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Dartmouth College",
-   "gp": 9,
-   "g": 1,
+   "gp": 10,
+   "g": 2,
    "a": 1,
-   "pts": 2,
-   "pm": 1,
+   "pts": 3,
+   "pm": 3,
    "pim": 0,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Dartmouth College",
-     "gp": 9,
-     "g": 1,
+     "gp": 10,
+     "g": 2,
      "a": 1,
-     "pts": 2,
-     "pm": 1,
+     "pts": 3,
+     "pm": 3,
      "pim": 0,
      "gaa": null,
      "svp": null,
@@ -112,31 +112,31 @@
   }
  ],
  "anchor": {
-  "season": "2025-2026",
-  "league": "QMJHL",
-  "leagueSlug": "qmjhl",
-  "table": "QMJHL",
-  "coef": 0.113,
-  "team": "Moncton Wildcats",
-  "gp": 55,
-  "g": 6,
-  "a": 5,
-  "pts": 11,
-  "pgp": 0.2,
-  "lineGp": 55,
-  "nhle": 0.023,
-  "nhlePace": 1.9,
+  "season": "2026-2027",
+  "league": "NCAA",
+  "leagueSlug": "ncaa",
+  "table": "NCAA",
+  "coef": 0.194,
+  "team": "Dartmouth College",
+  "gp": 10,
+  "g": 2,
+  "a": 1,
+  "pts": 3,
+  "pgp": 0.3,
+  "lineGp": 10,
+  "nhle": 0.058,
+  "nhlePace": 4.9,
   "lines": [
-   "QMJHL"
+   "NCAA"
   ],
-  "feature": 0.0263,
-  "feature1": 0.023,
+  "feature": 0.0463,
+  "feature1": 0.058,
   "featureSeasons": 2
  },
  "league": {
-  "name": "QMJHL",
-  "table": "QMJHL",
-  "coef": 0.113,
+  "name": "NCAA",
+  "table": "NCAA",
+  "coef": 0.194,
   "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
  },
  "performance": {
@@ -156,110 +156,110 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 56,
-   "gp": 9,
-   "value": 0.2222,
-   "percentile": 25.0,
-   "percentileAllAges": 23.8,
+   "gp": 10,
+   "value": 0.3,
+   "percentile": 32.1,
+   "percentileAllAges": 36.0,
    "allAgesN": 2233
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 1.1,
+  "expected": 2.9,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
   "pRegular": 0.04,
-  "pTopLine": 0.0,
-  "pAboveAvg": 0.0,
-  "pElite": 0.0,
-  "poolN": 1362,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.04,
+  "pElite": 0.02,
+  "poolN": 1305,
   "group": "F",
-  "age": 18,
-  "pickWeight": 1.0,
+  "age": 19,
+  "pickWeight": 0.5,
   "tier": "replacement level",
   "pCeiling": 0.04,
   "featureBand": [
-   0.008,
-   0.059
+   0.025,
+   0.076
   ],
   "examples": [
    {
-    "name": "Derek Mathers",
-    "year": 2011,
-    "pick": 206,
-    "league": "OHL",
-    "feature": 0.0263,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Maxime Legault",
+    "name": "Maxwell Tardy",
     "year": 2009,
-    "pick": 194,
-    "league": "QMJHL",
-    "feature": 0.037,
+    "pick": 202,
+    "league": "NCAA",
+    "feature": 0.0477,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Rasmus Bodin",
-    "year": 2012,
-    "pick": 200,
-    "league": "J20 SuperElit",
-    "feature": 0.024,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Gustav Olhaver",
-    "year": 2015,
-    "pick": 191,
-    "league": "WHL",
-    "feature": 0.0253,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jake Jackson",
-    "year": 2013,
-    "pick": 201,
-    "league": "USHL",
-    "feature": 0.0307,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jean-S\u00e9bastien B\u00e9rub\u00e9",
-    "year": 2008,
-    "pick": 205,
-    "league": "QMJHL",
+    "name": "Riley Hughes",
+    "year": 2018,
+    "pick": 216,
+    "league": "NCAA",
     "feature": 0.0447,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Randy McNaught",
-    "year": 2010,
-    "pick": 190,
-    "league": "WHL",
-    "feature": 0.0227,
+    "name": "Mark Goggin",
+    "year": 2008,
+    "pick": 197,
+    "league": "NCAA",
+    "feature": 0.0543,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Jermaine Loewen",
+    "name": "Luke Loheit",
     "year": 2018,
-    "pick": 199,
-    "league": "WHL",
-    "feature": 0.0347,
+    "pick": 194,
+    "league": "NCAA",
+    "feature": 0.0383,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Sean Collins",
+    "year": 2008,
+    "pick": 187,
+    "league": "NCAA",
+    "feature": 0.0527,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 21
+   },
+   {
+    "name": "Christian Isackson",
+    "year": 2010,
+    "pick": 203,
+    "league": "NCAA",
+    "feature": 0.036,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Jedd Soleway",
+    "year": 2013,
+    "pick": 193,
+    "league": "NCAA",
+    "feature": 0.055,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brendan Collier",
+    "year": 2012,
+    "pick": 189,
+    "league": "NCAA",
+    "feature": 0.0383,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -280,36 +280,36 @@
   "group": "F"
  },
  "blend": {
-  "w": 0.5,
-  "sinceDraft": 0,
+  "w": 0.25,
+  "sinceDraft": 1,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 1.1,
-  "expected": 4.3,
+  "cohortExpected": 2.9,
+  "expected": 4.0,
   "tier": "replacement level"
  },
  "trajectory": {
   "from": {
-   "season": "2024-2025",
-   "league": "USHS-Prep",
-   "feature": 0.033,
-   "gp": 30
-  },
-  "to": {
    "season": "2025-2026",
    "league": "QMJHL",
    "feature": 0.023,
    "gp": 55
   },
-  "delta": -0.01
+  "to": {
+   "season": "2026-2027",
+   "league": "NCAA",
+   "feature": 0.058,
+   "gp": 10
+  },
+  "delta": 0.035
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 55,
-  "season": "2025-2026"
+  "gp": 10,
+  "season": "2026-2027"
  },
  "rank": 27,
- "score": 4.3,
+ "score": 4.0,
  "rankStart": 26,
  "rankStartDate": "2026-10-06"
 }
