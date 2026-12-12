@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Massachusetts",
-   "gp": 17,
+   "gp": 18,
    "g": 3,
    "a": 0,
    "pts": 3,
-   "pm": -2,
+   "pm": -4,
    "pim": 14,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Massachusetts",
-     "gp": 17,
+     "gp": 18,
      "g": 3,
      "a": 0,
      "pts": 3,
-     "pm": -2,
+     "pm": -4,
      "pim": 14,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Massachusetts",
-  "gp": 17,
+  "gp": 18,
   "g": 3,
   "a": 0,
   "pts": 3,
-  "pgp": 0.176,
-  "lineGp": 17,
-  "nhle": 0.034,
-  "nhlePace": 2.9,
+  "pgp": 0.167,
+  "lineGp": 18,
+  "nhle": 0.032,
+  "nhlePace": 2.7,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0567,
-  "feature1": 0.034,
+  "feature": 0.0553,
+  "feature1": 0.032,
   "featureSeasons": 2
  },
  "league": {
@@ -200,20 +200,20 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 75,
-   "gp": 17,
-   "value": 0.1765,
-   "percentile": 36.0,
-   "percentileAllAges": 36.3,
+   "gp": 18,
+   "value": 0.1667,
+   "percentile": 34.7,
+   "percentileAllAges": 33.0,
    "allAgesN": 1198
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 5.7,
+  "expected": 5.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 19.0,
-  "pRegular": 0.1,
+  "p90": 0.0,
+  "pRegular": 0.08,
   "pTopLine": 0.02,
   "pAboveAvg": 0.08,
   "pElite": 0.0,
@@ -222,10 +222,10 @@
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.1,
+  "pCeiling": 0.08,
   "featureBand": [
-   0.042,
-   0.076
+   0.036,
+   0.07
   ],
   "examples": [
    {
@@ -234,6 +234,16 @@
     "pick": 113,
     "league": "NCAA",
     "feature": 0.0553,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Doyle Somerby",
+    "year": 2012,
+    "pick": 125,
+    "league": "NCAA",
+    "feature": 0.055,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -269,16 +279,6 @@
     "nhlGp": 9
    },
    {
-    "name": "Doyle Somerby",
-    "year": 2012,
-    "pick": 125,
-    "league": "NCAA",
-    "feature": 0.055,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Tyler Inamoto",
     "year": 2017,
     "pick": 133,
@@ -289,21 +289,21 @@
     "nhlGp": 0
    },
    {
-    "name": "Ryan Jones",
-    "year": 2016,
-    "pick": 121,
+    "name": "Joe Faust",
+    "year": 2010,
+    "pick": 114,
     "league": "NCAA",
-    "feature": 0.0603,
+    "feature": 0.0503,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Sean Lorenz",
-    "year": 2008,
-    "pick": 115,
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
     "league": "NCAA",
-    "feature": 0.0633,
+    "feature": 0.0603,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -327,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 5.7,
-  "expected": 6.5,
+  "cohortExpected": 5.3,
+  "expected": 6.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -341,19 +341,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.034,
-   "gp": 17
+   "feature": 0.032,
+   "gp": 18
   },
-  "delta": -0.068
+  "delta": -0.07
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 17,
+  "gp": 18,
   "season": "2026-2027"
  },
- "rank": 21,
- "score": 6.5,
+ "rank": 22,
+ "score": 6.2,
  "rankStart": 13,
  "rankStartDate": "2026-10-06"
 }

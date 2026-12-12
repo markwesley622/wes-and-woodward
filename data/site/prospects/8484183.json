@@ -31,7 +31,7 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 27,
+   "gp": 28,
    "g": 10,
    "a": 12,
    "pts": 22,
@@ -89,7 +89,7 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 27,
+     "gp": 28,
      "g": 10,
      "a": 12,
      "pts": 22,
@@ -298,19 +298,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 27,
+  "gp": 28,
   "g": 10,
   "a": 12,
   "pts": 22,
-  "pgp": 0.815,
-  "lineGp": 27,
-  "nhle": 0.317,
-  "nhlePace": 26.6,
+  "pgp": 0.786,
+  "lineGp": 28,
+  "nhle": 0.306,
+  "nhlePace": 25.7,
   "lines": [
    "AHL"
   ],
-  "feature": 0.288,
-  "feature1": 0.317,
+  "feature": 0.2807,
+  "feature1": 0.306,
   "featureSeasons": 2
  },
  "league": {
@@ -336,34 +336,44 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 27,
-   "value": 0.8148,
+   "gp": 28,
+   "value": 0.7857,
    "percentile": 78.0,
-   "percentileAllAges": 78.0,
+   "percentileAllAges": 76.0,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 31.0,
-  "median": 28.7,
-  "p75": 56.3,
+  "expected": 30.2,
+  "median": 27.9,
+  "p75": 52.2,
   "p90": 83.5,
-  "pRegular": 0.64,
+  "pRegular": 0.66,
   "pTopLine": 0.14,
-  "pAboveAvg": 0.3,
+  "pAboveAvg": 0.26,
   "pElite": 0.06,
   "poolN": 1122,
   "group": "F",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "above average",
-  "pCeiling": 0.3,
+  "pCeiling": 0.26,
   "featureBand": [
-   0.258,
-   0.321
+   0.244,
+   0.32
   ],
   "examples": [
+   {
+    "name": "Graeme Clarke",
+    "year": 2019,
+    "pick": 80,
+    "league": "AHL",
+    "feature": 0.2813,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 3
+   },
    {
     "name": "Max Reinhart",
     "year": 2010,
@@ -373,6 +383,26 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 23
+   },
+   {
+    "name": "Semyon Der-Arguchintsev",
+    "year": 2018,
+    "pick": 76,
+    "league": "AHL",
+    "feature": 0.2847,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Aleksi Saarela",
+    "year": 2015,
+    "pick": 89,
+    "league": "AHL",
+    "feature": 0.2833,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 9
    },
    {
     "name": "Carl Grundstr\u00f6m",
@@ -395,54 +425,24 @@
     "nhlGp": 299
    },
    {
-    "name": "Semyon Der-Arguchintsev",
-    "year": 2018,
-    "pick": 76,
+    "name": "Nikita Alexandrov",
+    "year": 2019,
+    "pick": 62,
     "league": "AHL",
-    "feature": 0.2847,
+    "feature": 0.2687,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 1
+    "nhlGp": 51
    },
    {
-    "name": "Jonah Gadjovich",
-    "year": 2017,
-    "pick": 55,
-    "league": "AHL",
-    "feature": 0.2913,
-    "peak": 1.5,
-    "tier": "replacement level",
-    "nhlGp": 170
-   },
-   {
-    "name": "Jan Jen\u00edk",
-    "year": 2018,
+    "name": "Vitaly Abramov",
+    "year": 2016,
     "pick": 65,
     "league": "AHL",
-    "feature": 0.2977,
+    "feature": 0.2663,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 24
-   },
-   {
-    "name": "Graeme Clarke",
-    "year": 2019,
-    "pick": 80,
-    "league": "AHL",
-    "feature": 0.2813,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 3
-   },
-   {
-    "name": "Aleksi Saarela",
-    "year": 2015,
-    "pick": 89,
-    "league": "AHL",
-    "feature": 0.2833,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 9
+    "nhlGp": 5
    }
   ]
  },
@@ -463,8 +463,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 31.0,
-  "expected": 28.8,
+  "cohortExpected": 30.2,
+  "expected": 28.1,
   "tier": "below average"
  },
  "trajectory": {
@@ -477,19 +477,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.317,
-   "gp": 27
+   "feature": 0.306,
+   "gp": 28
   },
-  "delta": 0.087
+  "delta": 0.076
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 27,
+  "gp": 28,
   "season": "2026-2027"
  },
- "rank": 7,
- "score": 28.8,
+ "rank": 8,
+ "score": 28.1,
  "rankStart": 9,
  "rankStartDate": "2026-10-06"
 }

@@ -27,7 +27,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 14,
+  "gp": 15,
   "goals": null,
   "assists": null,
   "points": null,
@@ -39,58 +39,58 @@
   "ppPoints": null,
   "wins": 4,
   "losses": 7,
-  "otLosses": 2,
-  "gaa": 2.398934,
-  "savePct": 0.909366,
+  "otLosses": 3,
+  "gaa": 2.592379,
+  "savePct": 0.900568,
   "shutouts": 2
  },
  "score": {
-  "value": 70.7,
-  "low": 45.9,
-  "high": 87.3,
-  "gsax": 7.2,
-  "xGoals": 37.2,
-  "goals": 30.0,
-  "minutes": 750,
-  "pool": 51,
-  "rank": 11,
-  "percentile": 78.4,
-  "reliability": 0.33,
+  "value": 63.3,
+  "low": 38.0,
+  "high": 82.9,
+  "gsax": 4.8,
+  "xGoals": 39.8,
+  "goals": 35.0,
+  "minutes": 810,
+  "pool": 52,
+  "rank": 14,
+  "percentile": 73.1,
+  "reliability": 0.35,
   "group": "goalies",
   "neighbors": [
    {
-    "rank": 9,
-    "name": "Juuse Saros",
-    "value": 74.5,
-    "gsax": 8.5,
-    "isMe": false
-   },
-   {
-    "rank": 10,
-    "name": "Jacob Markstrom",
-    "value": 71.0,
-    "gsax": 7.3,
-    "isMe": false
-   },
-   {
-    "rank": 11,
-    "name": "Daniil Tarasov",
-    "value": 70.7,
-    "gsax": 7.2,
-    "isMe": true
-   },
-   {
     "rank": 12,
     "name": "Adin Hill",
-    "value": 67.3,
+    "value": 66.9,
     "gsax": 6.0,
     "isMe": false
    },
    {
     "rank": 13,
     "name": "Connor Hellebuyck",
-    "value": 66.8,
+    "value": 66.4,
     "gsax": 5.8,
+    "isMe": false
+   },
+   {
+    "rank": 14,
+    "name": "Daniil Tarasov",
+    "value": 63.3,
+    "gsax": 4.8,
+    "isMe": true
+   },
+   {
+    "rank": 15,
+    "name": "Nico Daws",
+    "value": 63.0,
+    "gsax": 4.7,
+    "isMe": false
+   },
+   {
+    "rank": 16,
+    "name": "Jeremy Swayman",
+    "value": 59.7,
+    "gsax": 3.7,
     "isMe": false
    }
   ],
@@ -100,16 +100,16 @@
   "playerId": 8480193,
   "name": "Daniil Tarasov",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8480193.png",
-  "gamesPlayed": 14,
-  "gamesStarted": 12,
+  "gamesPlayed": 15,
+  "gamesStarted": 13,
   "wins": 4,
   "losses": 7,
-  "otLosses": 2,
-  "savePct": 0.909366,
-  "gaa": 2.398934,
+  "otLosses": 3,
+  "savePct": 0.900568,
+  "gaa": 2.592379,
   "shutouts": 2,
-  "gsax": 7.16,
-  "pctl_gsax": 78.4,
+  "gsax": 4.81,
+  "pctl_gsax": 73.1,
   "qualifiesForPercentiles": true
  },
  "gameLog": [
@@ -294,6 +294,19 @@
    "savePct": 0.6875,
    "shutout": 0,
    "toi": 26.9
+  },
+  {
+   "gameId": 2026020510,
+   "date": "2026-12-11",
+   "opponent": "NYR",
+   "home": true,
+   "started": 1,
+   "decision": "O",
+   "shotsAgainst": 21,
+   "goalsAgainst": 5,
+   "savePct": 0.761905,
+   "shutout": 0,
+   "toi": 59.7
   }
  ],
  "gameScore": null,
@@ -304,7 +317,7 @@
  "myComponents": null,
  "hsc": {},
  "note": null,
- "detGames": 14,
+ "detGames": 15,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -317,5 +330,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-11T06:00:43-08:00"
+ "updatedAt": "2026-12-12T05:25:30-08:00"
 }

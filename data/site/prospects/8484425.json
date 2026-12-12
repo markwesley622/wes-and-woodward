@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 18,
+   "gp": 19,
    "g": 4,
    "a": 3,
    "pts": 7,
-   "pm": 1,
+   "pm": 2,
    "pim": 11,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 18,
+     "gp": 19,
      "g": 4,
      "a": 3,
      "pts": 7,
-     "pm": 1,
+     "pm": 2,
      "pim": 11,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 18,
+  "gp": 19,
   "g": 4,
   "a": 3,
   "pts": 7,
-  "pgp": 0.389,
-  "lineGp": 18,
-  "nhle": 0.151,
-  "nhlePace": 12.7,
+  "pgp": 0.368,
+  "lineGp": 19,
+  "nhle": 0.143,
+  "nhlePace": 12.0,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1567,
-  "feature1": 0.151,
+  "feature": 0.1513,
+  "feature1": 0.143,
   "featureSeasons": 2
  },
  "league": {
@@ -200,20 +200,20 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 18,
-   "value": 0.3889,
+   "gp": 19,
+   "value": 0.3684,
    "percentile": 44.2,
-   "percentileAllAges": 50.2,
+   "percentileAllAges": 49.4,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 1.6,
+  "expected": 1.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 0.3,
-  "pRegular": 0.1,
+  "p90": 0.0,
+  "pRegular": 0.08,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -222,7 +222,7 @@
   "age": 23,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.1,
+  "pCeiling": 0.08,
   "featureBand": [
    0.101,
    0.203
@@ -239,14 +239,14 @@
     "nhlGp": 9
    },
    {
-    "name": "Garret Ross",
-    "year": 2012,
-    "pick": 139,
+    "name": "Wade Megan",
+    "year": 2009,
+    "pick": 138,
     "league": "AHL",
-    "feature": 0.1607,
+    "feature": 0.1473,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 15
    },
    {
     "name": "Corey Cowick",
@@ -259,24 +259,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Wade Megan",
-    "year": 2009,
-    "pick": 138,
+    "name": "Garret Ross",
+    "year": 2012,
+    "pick": 139,
     "league": "AHL",
-    "feature": 0.1473,
+    "feature": 0.1607,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 15
-   },
-   {
-    "name": "Michael Eyssimont",
-    "year": 2016,
-    "pick": 142,
-    "league": "AHL",
-    "feature": 0.1703,
-    "peak": 27.8,
-    "tier": "below average",
-    "nhlGp": 269
+    "nhlGp": 0
    },
    {
     "name": "Greg Meireles",
@@ -299,14 +289,24 @@
     "nhlGp": 0
    },
    {
-    "name": "Aidan McDonough",
-    "year": 2019,
-    "pick": 195,
+    "name": "Michael Eyssimont",
+    "year": 2016,
+    "pick": 142,
     "league": "AHL",
-    "feature": 0.1543,
+    "feature": 0.1703,
+    "peak": 27.8,
+    "tier": "below average",
+    "nhlGp": 269
+   },
+   {
+    "name": "Brendan Woods",
+    "year": 2012,
+    "pick": 129,
+    "league": "AHL",
+    "feature": 0.137,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 6
+    "nhlGp": 7
    }
   ]
  },
@@ -327,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 1.6,
-  "expected": 2.3,
+  "cohortExpected": 1.3,
+  "expected": 2.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -341,19 +341,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.151,
-   "gp": 18
+   "feature": 0.143,
+   "gp": 19
   },
-  "delta": -0.017
+  "delta": -0.025
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 18,
+  "gp": 19,
   "season": "2026-2027"
  },
  "rank": 32,
- "score": 2.3,
+ "score": 2.1,
  "rankStart": 29,
  "rankStartDate": "2026-10-06"
 }

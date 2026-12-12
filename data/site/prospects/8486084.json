@@ -31,7 +31,7 @@
   {
    "league": "NCAA",
    "team": "Univ. of Minnesota-Duluth",
-   "gp": 18,
+   "gp": 19,
    "g": 3,
    "a": 9,
    "pts": 12,
@@ -106,7 +106,7 @@
     {
      "league": "NCAA",
      "team": "Univ. of Minnesota-Duluth",
-     "gp": 18,
+     "gp": 19,
      "g": 3,
      "a": 9,
      "pts": 12,
@@ -130,19 +130,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Minnesota-Duluth",
-  "gp": 18,
+  "gp": 19,
   "g": 3,
   "a": 9,
   "pts": 12,
-  "pgp": 0.667,
-  "lineGp": 18,
-  "nhle": 0.129,
-  "nhlePace": 10.8,
+  "pgp": 0.632,
+  "lineGp": 19,
+  "nhle": 0.123,
+  "nhlePace": 10.3,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.1227,
-  "feature1": 0.129,
+  "feature": 0.1187,
+  "feature1": 0.123,
   "featureSeasons": 2
  },
  "league": {
@@ -158,10 +158,10 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 18,
-   "gp": 18,
-   "value": 0.6667,
+   "gp": 19,
+   "value": 0.6316,
    "percentile": 55.6,
-   "percentileAllAges": 66.5,
+   "percentileAllAges": 66.2,
    "allAgesN": 2233
   }
  },
@@ -171,7 +171,7 @@
   "median": 0.0,
   "p75": 33.9,
   "p90": 60.1,
-  "pRegular": 0.5,
+  "pRegular": 0.48,
   "pTopLine": 0.02,
   "pAboveAvg": 0.12,
   "pElite": 0.02,
@@ -227,26 +227,6 @@
     "nhlGp": 1
    },
    {
-    "name": "Cam Morrison",
-    "year": 2016,
-    "pick": 40,
-    "league": "NCAA",
-    "feature": 0.127,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Vladislav Firstov",
-    "year": 2019,
-    "pick": 42,
-    "league": "NCAA",
-    "feature": 0.132,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Robert Mastrosimone",
     "year": 2019,
     "pick": 54,
@@ -257,14 +237,34 @@
     "nhlGp": 0
    },
    {
-    "name": "Jack Drury",
-    "year": 2018,
-    "pick": 42,
-    "league": "NCAA",
-    "feature": 0.1347,
-    "peak": 34.0,
+    "name": "Alex Formenton",
+    "year": 2017,
+    "pick": 47,
+    "league": "OHL",
+    "feature": 0.117,
+    "peak": 41.1,
     "tier": "below average",
-    "nhlGp": 270
+    "nhlGp": 112
+   },
+   {
+    "name": "Boo Nieves",
+    "year": 2012,
+    "pick": 59,
+    "league": "NCAA",
+    "feature": 0.1157,
+    "peak": 14.2,
+    "tier": "replacement level",
+    "nhlGp": 76
+   },
+   {
+    "name": "Cam Morrison",
+    "year": 2016,
+    "pick": 40,
+    "league": "NCAA",
+    "feature": 0.127,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -299,15 +299,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.129,
-   "gp": 18
+   "feature": 0.123,
+   "gp": 19
   },
-  "delta": 0.019
+  "delta": 0.013
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 18,
+  "gp": 19,
   "season": "2026-2027"
  },
  "rank": 10,

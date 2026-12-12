@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Wisconsin",
-   "gp": 15,
+   "gp": 16,
    "g": 4,
    "a": 0,
    "pts": 4,
-   "pm": 7,
+   "pm": 6,
    "pim": 19,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 15,
+     "gp": 16,
      "g": 4,
      "a": 0,
      "pts": 4,
-     "pm": 7,
+     "pm": 6,
      "pim": 19,
      "gaa": null,
      "svp": null,
@@ -118,19 +118,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Wisconsin",
-  "gp": 15,
+  "gp": 16,
   "g": 4,
   "a": 0,
   "pts": 4,
-  "pgp": 0.267,
-  "lineGp": 15,
-  "nhle": 0.052,
-  "nhlePace": 4.4,
+  "pgp": 0.25,
+  "lineGp": 16,
+  "nhle": 0.049,
+  "nhlePace": 4.1,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0813,
-  "feature1": 0.052,
+  "feature": 0.0793,
+  "feature1": 0.049,
   "featureSeasons": 2
  },
  "league": {
@@ -156,54 +156,34 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 56,
-   "gp": 15,
-   "value": 0.2667,
+   "gp": 16,
+   "value": 0.25,
    "percentile": 32.1,
-   "percentileAllAges": 35.6,
+   "percentileAllAges": 24.2,
    "allAgesN": 2233
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 3.9,
+  "expected": 5.8,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 15.8,
-  "pRegular": 0.12,
-  "pTopLine": 0.02,
-  "pAboveAvg": 0.02,
-  "pElite": 0.02,
+  "p90": 18.8,
+  "pRegular": 0.14,
+  "pTopLine": 0.04,
+  "pAboveAvg": 0.04,
+  "pElite": 0.04,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.12,
+  "pCeiling": 0.14,
   "featureBand": [
-   0.056,
-   0.11
+   0.053,
+   0.102
   ],
   "examples": [
-   {
-    "name": "Brandon Duhaime",
-    "year": 2016,
-    "pick": 106,
-    "league": "NCAA",
-    "feature": 0.0797,
-    "peak": 18.8,
-    "tier": "replacement level",
-    "nhlGp": 378
-   },
-   {
-    "name": "David Pope",
-    "year": 2013,
-    "pick": 109,
-    "league": "NCAA",
-    "feature": 0.0843,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Demetrios Koumontzis",
     "year": 2018,
@@ -213,6 +193,16 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Brandon Duhaime",
+    "year": 2016,
+    "pick": 106,
+    "league": "NCAA",
+    "feature": 0.0797,
+    "peak": 18.8,
+    "tier": "replacement level",
+    "nhlGp": 378
    },
    {
     "name": "Rhett Gardner",
@@ -235,6 +225,16 @@
     "nhlGp": 0
    },
    {
+    "name": "David Pope",
+    "year": 2013,
+    "pick": 109,
+    "league": "NCAA",
+    "feature": 0.0843,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Nick Larson",
     "year": 2008,
     "pick": 108,
@@ -245,21 +245,21 @@
     "nhlGp": 0
    },
    {
+    "name": "Sam Lafferty",
+    "year": 2014,
+    "pick": 113,
+    "league": "NCAA",
+    "feature": 0.0707,
+    "peak": 41.6,
+    "tier": "below average",
+    "nhlGp": 378
+   },
+   {
     "name": "Quinn Olson",
     "year": 2019,
     "pick": 92,
     "league": "NCAA",
     "feature": 0.082,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Aidan Muir",
-    "year": 2013,
-    "pick": 113,
-    "league": "NCAA",
-    "feature": 0.0903,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -283,8 +283,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 3.9,
-  "expected": 6.3,
+  "cohortExpected": 5.8,
+  "expected": 7.7,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -297,19 +297,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.052,
-   "gp": 15
+   "feature": 0.049,
+   "gp": 16
   },
-  "delta": -0.088
+  "delta": -0.091
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 15,
+  "gp": 16,
   "season": "2026-2027"
  },
- "rank": 22,
- "score": 6.3,
+ "rank": 18,
+ "score": 7.7,
  "rankStart": 14,
  "rankStartDate": "2026-10-06"
 }

@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 27,
-   "g": 7,
+   "gp": 28,
+   "g": 8,
    "a": 8,
-   "pts": 15,
-   "pm": 5,
+   "pts": 16,
+   "pm": 7,
    "pim": 15,
    "gaa": null,
    "svp": null,
@@ -89,11 +89,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 27,
-     "g": 7,
+     "gp": 28,
+     "g": 8,
      "a": 8,
-     "pts": 15,
-     "pm": 5,
+     "pts": 16,
+     "pm": 7,
      "pim": 15,
      "gaa": null,
      "svp": null,
@@ -218,19 +218,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 27,
-  "g": 7,
+  "gp": 28,
+  "g": 8,
   "a": 8,
-  "pts": 15,
-  "pgp": 0.556,
-  "lineGp": 27,
-  "nhle": 0.216,
-  "nhlePace": 18.1,
+  "pts": 16,
+  "pgp": 0.571,
+  "lineGp": 28,
+  "nhle": 0.222,
+  "nhlePace": 18.6,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1993,
-  "feature1": 0.216,
+  "feature": 0.2033,
+  "feature1": 0.222,
   "featureSeasons": 2
  },
  "league": {
@@ -256,8 +256,8 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 27,
-   "value": 0.5556,
+   "gp": 28,
+   "value": 0.5714,
    "percentile": 59.6,
    "percentileAllAges": 61.4,
    "allAgesN": 642
@@ -265,14 +265,14 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 12.8,
+  "expected": 11.3,
   "median": 0.0,
   "p75": 15.7,
-  "p90": 51.7,
+  "p90": 44.5,
   "pRegular": 0.38,
-  "pTopLine": 0.04,
-  "pAboveAvg": 0.1,
-  "pElite": 0.02,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.08,
+  "pElite": 0.0,
   "poolN": 1006,
   "group": "F",
   "age": 22,
@@ -281,18 +281,18 @@
   "pCeiling": 0.38,
   "featureBand": [
    0.175,
-   0.222
+   0.235
   ],
   "examples": [
    {
-    "name": "Maxime Sauv\u00e9",
-    "year": 2008,
-    "pick": 47,
+    "name": "Nicolas Aub\u00e9-Kubel",
+    "year": 2014,
+    "pick": 48,
     "league": "AHL",
-    "feature": 0.197,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
+    "feature": 0.2063,
+    "peak": 44.5,
+    "tier": "below average",
+    "nhlGp": 310
    },
    {
     "name": "Akil Thomas",
@@ -305,44 +305,24 @@
     "nhlGp": 32
    },
    {
-    "name": "Connor Brickley",
-    "year": 2010,
-    "pick": 50,
+    "name": "Justin Bailey",
+    "year": 2013,
+    "pick": 52,
     "league": "AHL",
-    "feature": 0.1953,
-    "peak": 21.8,
+    "feature": 0.2053,
+    "peak": 16.0,
     "tier": "replacement level",
-    "nhlGp": 81
+    "nhlGp": 141
    },
    {
-    "name": "Nicklas Jensen",
-    "year": 2011,
-    "pick": 29,
+    "name": "Maxime Sauv\u00e9",
+    "year": 2008,
+    "pick": 47,
     "league": "AHL",
-    "feature": 0.198,
+    "feature": 0.197,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 31
-   },
-   {
-    "name": "Isaac Ratcliffe",
-    "year": 2017,
-    "pick": 35,
-    "league": "AHL",
-    "feature": 0.191,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 10
-   },
-   {
-    "name": "Nicolas Aub\u00e9-Kubel",
-    "year": 2014,
-    "pick": 48,
-    "league": "AHL",
-    "feature": 0.2063,
-    "peak": 44.5,
-    "tier": "below average",
-    "nhlGp": 310
+    "nhlGp": 1
    },
    {
     "name": "Lucas Lessio",
@@ -355,14 +335,34 @@
     "nhlGp": 41
    },
    {
-    "name": "Landon Ferraro",
-    "year": 2009,
-    "pick": 32,
+    "name": "Connor Brickley",
+    "year": 2010,
+    "pick": 50,
     "league": "AHL",
-    "feature": 0.1933,
-    "peak": 12.2,
+    "feature": 0.1953,
+    "peak": 21.8,
     "tier": "replacement level",
-    "nhlGp": 77
+    "nhlGp": 81
+   },
+   {
+    "name": "Nic Kerdiles",
+    "year": 2012,
+    "pick": 36,
+    "league": "AHL",
+    "feature": 0.2163,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 3
+   },
+   {
+    "name": "Ivan Morozov",
+    "year": 2018,
+    "pick": 61,
+    "league": "AHL",
+    "feature": 0.205,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -383,8 +383,8 @@
   "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 12.8,
-  "expected": 14.2,
+  "cohortExpected": 11.3,
+  "expected": 12.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -397,19 +397,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.216,
-   "gp": 27
+   "feature": 0.222,
+   "gp": 28
   },
-  "delta": 0.05
+  "delta": 0.056
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 27,
+  "gp": 28,
   "season": "2026-2027"
  },
- "rank": 12,
- "score": 14.2,
+ "rank": 13,
+ "score": 12.9,
  "rankStart": 20,
  "rankStartDate": "2026-10-06"
 }
