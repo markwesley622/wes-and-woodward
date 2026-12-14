@@ -3627,7 +3627,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "America/Detroit",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -3662,7 +3662,7 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/FLA/20262027/FLA-radio.m3u8"
+    "score": 5
    },
    "homeTeam": {
     "id": 17,
@@ -3680,15 +3680,32 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 4
    },
    "periodDescriptor": {
-    "number": 1,
-    "periodType": "REG",
+    "number": 5,
+    "periodType": "SO",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/080064EED7FC8013?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM18",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED7FC8013?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM18",
+   "gameOutcome": {
+    "lastPeriodType": "SO"
+   },
+   "winningGoalie": {
+    "playerId": 8474593,
+    "firstInitial": {
+     "default": "J."
+    },
+    "lastName": {
+     "default": "Markstrom",
+     "cs": "Markstr\u00f6m",
+     "fi": "Markstr\u00f6m",
+     "sk": "Markstr\u00f6m",
+     "sv": "Markstr\u00f6m"
+    }
+   },
+   "threeMinRecap": "/video/fla-at-det-recap-6409640056112",
+   "threeMinRecapFr": "/fr/video/fla-vs-det-12-12-2026-resume-6409640054112",
+   "condensedGame": "/video/fla-at-det-condensed-game-6409640154112",
    "gameCenterLink": "/gamecenter/fla-vs-det/2026/12/12/2026020521"
   },
   {

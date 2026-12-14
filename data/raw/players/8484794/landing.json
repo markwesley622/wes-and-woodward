@@ -52,61 +52,79 @@
    "subSeason": {
     "assists": 9,
     "gameWinningGoals": 1,
-    "gamesPlayed": 31,
-    "goals": 4,
+    "gamesPlayed": 32,
+    "goals": 5,
     "otGoals": 0,
     "pim": 18,
     "plusMinus": 10,
-    "points": 13,
+    "points": 14,
     "powerPlayGoals": 0,
     "powerPlayPoints": 1,
-    "shootingPctg": 0.076923,
+    "shootingPctg": 0.09434,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 52
+    "shots": 53
    },
    "career": {
     "assists": 10,
     "gameWinningGoals": 1,
-    "gamesPlayed": 45,
-    "goals": 4,
+    "gamesPlayed": 46,
+    "goals": 5,
     "otGoals": 0,
     "pim": 20,
     "plusMinus": 5,
-    "points": 14,
+    "points": 15,
     "powerPlayGoals": 0,
     "powerPlayPoints": 1,
-    "shootingPctg": 0.0555,
+    "shootingPctg": 0.0684,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 72
+    "shots": 73
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 10,
-   "avgToi": "14:17",
+   "avgToi": "14:19",
    "faceoffWinningPctg": 0.4545,
    "gameWinningGoals": 1,
-   "gamesPlayed": 45,
-   "goals": 4,
+   "gamesPlayed": 46,
+   "goals": 5,
    "otGoals": 0,
    "pim": 20,
    "plusMinus": 5,
-   "points": 14,
+   "points": 15,
    "powerPlayGoals": 0,
    "powerPlayPoints": 1,
-   "shootingPctg": 0.0555,
+   "shootingPctg": 0.0684,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 72
+   "shots": 73
   }
  },
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-12",
+   "gameId": 2026020521,
+   "gameTypeId": 2,
+   "goals": 1,
+   "homeRoadFlag": "H",
+   "opponentAbbrev": "FLA",
+   "pim": 0,
+   "plusMinus": 1,
+   "points": 1,
+   "powerPlayGoals": 0,
+   "shifts": 19,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "DET",
+   "toi": "15:14"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-11",
@@ -116,7 +134,7 @@
    "homeRoadFlag": "H",
    "opponentAbbrev": "NYR",
    "pim": 0,
-   "plusMinus": 0,
+   "plusMinus": -1,
    "points": 0,
    "powerPlayGoals": 0,
    "shifts": 20,
@@ -178,24 +196,6 @@
    "shots": 2,
    "teamAbbrev": "DET",
    "toi": "14:13"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-01",
-   "gameId": 2026020436,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "CGY",
-   "pim": 2,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 18,
-   "shorthandedGoals": 0,
-   "shots": 0,
-   "teamAbbrev": "DET",
-   "toi": "12:19"
   }
  ],
  "seasonTotals": [
@@ -754,25 +754,25 @@
   },
   {
    "assists": 9,
-   "avgToi": "15:05",
+   "avgToi": "15:06",
    "faceoffWinningPctg": 0.454545,
    "gameTypeId": 2,
    "gameWinningGoals": 1,
-   "gamesPlayed": 31,
-   "goals": 4,
+   "gamesPlayed": 32,
+   "goals": 5,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 18,
    "plusMinus": 10,
-   "points": 13,
+   "points": 14,
    "powerPlayGoals": 0,
    "powerPlayPoints": 1,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.076923,
+   "shootingPctg": 0.09434,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 52,
+   "shots": 53,
    "teamCommonName": {
     "default": "Red Wings"
    },
@@ -976,6 +976,16 @@
     "default": "Samuel"
    },
    "playerSlug": "samuel-montembeault-8478470"
+  },
+  {
+   "playerId": 8485545,
+   "lastName": {
+    "default": "Postava"
+   },
+   "firstName": {
+    "default": "Michal"
+   },
+   "playerSlug": "michal-postava-8485545"
   },
   {
    "playerId": 8479992,

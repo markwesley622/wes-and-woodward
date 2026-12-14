@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Massachusetts",
-   "gp": 18,
+   "gp": 19,
    "g": 3,
    "a": 0,
    "pts": 3,
-   "pm": -4,
+   "pm": -6,
    "pim": 14,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Massachusetts",
-     "gp": 18,
+     "gp": 19,
      "g": 3,
      "a": 0,
      "pts": 3,
-     "pm": -4,
+     "pm": -6,
      "pim": 14,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Massachusetts",
-  "gp": 18,
+  "gp": 19,
   "g": 3,
   "a": 0,
   "pts": 3,
-  "pgp": 0.167,
-  "lineGp": 18,
-  "nhle": 0.032,
-  "nhlePace": 2.7,
+  "pgp": 0.158,
+  "lineGp": 19,
+  "nhle": 0.031,
+  "nhlePace": 2.6,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0553,
-  "feature1": 0.032,
+  "feature": 0.0547,
+  "feature1": 0.031,
   "featureSeasons": 2
  },
  "league": {
@@ -200,8 +200,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 75,
-   "gp": 18,
-   "value": 0.1667,
+   "gp": 19,
+   "value": 0.1579,
    "percentile": 34.7,
    "percentileAllAges": 33.0,
    "allAgesN": 1198
@@ -209,20 +209,20 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 5.3,
+  "expected": 4.0,
   "median": 0.0,
   "p75": 0.0,
   "p90": 0.0,
-  "pRegular": 0.08,
+  "pRegular": 0.06,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.08,
+  "pAboveAvg": 0.06,
   "pElite": 0.0,
   "poolN": 694,
   "group": "D",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.08,
+  "pCeiling": 0.06,
   "featureBand": [
    0.036,
    0.07
@@ -279,21 +279,21 @@
     "nhlGp": 9
    },
    {
-    "name": "Tyler Inamoto",
-    "year": 2017,
-    "pick": 133,
-    "league": "NCAA",
-    "feature": 0.0577,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Joe Faust",
     "year": 2010,
     "pick": 114,
     "league": "NCAA",
     "feature": 0.0503,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Tyler Inamoto",
+    "year": 2017,
+    "pick": 133,
+    "league": "NCAA",
+    "feature": 0.0577,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -327,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 5.3,
-  "expected": 6.2,
+  "cohortExpected": 4.0,
+  "expected": 5.0,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -341,19 +341,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.032,
-   "gp": 18
+   "feature": 0.031,
+   "gp": 19
   },
-  "delta": -0.07
+  "delta": -0.071
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 18,
+  "gp": 19,
   "season": "2026-2027"
  },
- "rank": 22,
- "score": 6.2,
+ "rank": 21,
+ "score": 5.0,
  "rankStart": 13,
  "rankStartDate": "2026-10-06"
 }

@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 26,
+   "gp": 28,
    "g": 4,
-   "a": 12,
-   "pts": 16,
-   "pm": 0,
+   "a": 13,
+   "pts": 17,
+   "pm": 1,
    "pim": 10,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 26,
+     "gp": 28,
      "g": 4,
-     "a": 12,
-     "pts": 16,
-     "pm": 0,
+     "a": 13,
+     "pts": 17,
+     "pm": 1,
      "pim": 10,
      "gaa": null,
      "svp": null,
@@ -140,19 +140,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 26,
+  "gp": 28,
   "g": 4,
-  "a": 12,
-  "pts": 16,
-  "pgp": 0.615,
-  "lineGp": 26,
-  "nhle": 0.239,
-  "nhlePace": 20.1,
+  "a": 13,
+  "pts": 17,
+  "pgp": 0.607,
+  "lineGp": 28,
+  "nhle": 0.236,
+  "nhlePace": 19.8,
   "lines": [
    "AHL"
   ],
-  "feature": 0.22,
-  "feature1": 0.239,
+  "feature": 0.218,
+  "feature1": 0.236,
   "featureSeasons": 2
  },
  "league": {
@@ -178,8 +178,8 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 44,
-   "gp": 26,
-   "value": 0.6154,
+   "gp": 28,
+   "value": 0.6071,
    "percentile": 56.8,
    "percentileAllAges": 63.4,
    "allAgesN": 642
@@ -237,6 +237,16 @@
     "nhlGp": 132
    },
    {
+    "name": "Nicholas Baptiste",
+    "year": 2013,
+    "pick": 69,
+    "league": "AHL",
+    "feature": 0.2163,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 47
+   },
+   {
     "name": "Craig Cunningham",
     "year": 2010,
     "pick": 97,
@@ -245,6 +255,16 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 63
+   },
+   {
+    "name": "Adam Brooks",
+    "year": 2016,
+    "pick": 92,
+    "league": "AHL",
+    "feature": 0.2133,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 43
    },
    {
     "name": "Stanislav Galiyev",
@@ -257,34 +277,14 @@
     "nhlGp": 26
    },
    {
-    "name": "Nicholas Baptiste",
-    "year": 2013,
-    "pick": 69,
+    "name": "William Bitten",
+    "year": 2016,
+    "pick": 70,
     "league": "AHL",
-    "feature": 0.2163,
+    "feature": 0.212,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 47
-   },
-   {
-    "name": "T.J. Tynan",
-    "year": 2011,
-    "pick": 66,
-    "league": "AHL",
-    "feature": 0.223,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 31
-   },
-   {
-    "name": "Adam Helewka",
-    "year": 2015,
-    "pick": 106,
-    "league": "AHL",
-    "feature": 0.2193,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 4
    }
   ]
  },
@@ -319,18 +319,18 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.239,
-   "gp": 26
+   "feature": 0.236,
+   "gp": 28
   },
-  "delta": 0.057
+  "delta": 0.054
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 26,
+  "gp": 28,
   "season": "2026-2027"
  },
- "rank": 12,
+ "rank": 13,
  "score": 13.8,
  "rankStart": 16,
  "rankStartDate": "2026-10-06"

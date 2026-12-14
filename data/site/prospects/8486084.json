@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Minnesota-Duluth",
-   "gp": 19,
+   "gp": 20,
    "g": 3,
    "a": 9,
    "pts": 12,
-   "pm": 6,
+   "pm": 5,
    "pim": 0,
    "gaa": null,
    "svp": null,
@@ -106,11 +106,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Minnesota-Duluth",
-     "gp": 19,
+     "gp": 20,
      "g": 3,
      "a": 9,
      "pts": 12,
-     "pm": 6,
+     "pm": 5,
      "pim": 0,
      "gaa": null,
      "svp": null,
@@ -130,19 +130,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Minnesota-Duluth",
-  "gp": 19,
+  "gp": 20,
   "g": 3,
   "a": 9,
   "pts": 12,
-  "pgp": 0.632,
-  "lineGp": 19,
-  "nhle": 0.123,
-  "nhlePace": 10.3,
+  "pgp": 0.6,
+  "lineGp": 20,
+  "nhle": 0.116,
+  "nhlePace": 9.7,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.1187,
-  "feature1": 0.123,
+  "feature": 0.114,
+  "feature1": 0.116,
   "featureSeasons": 2
  },
  "league": {
@@ -158,34 +158,44 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 18,
-   "gp": 19,
-   "value": 0.6316,
+   "gp": 20,
+   "value": 0.6,
    "percentile": 55.6,
-   "percentileAllAges": 66.2,
+   "percentileAllAges": 64.3,
    "allAgesN": 2233
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 18.0,
-  "median": 0.0,
+  "expected": 19.6,
+  "median": 7.9,
   "p75": 33.9,
-  "p90": 60.1,
-  "pRegular": 0.48,
+  "p90": 63.3,
+  "pRegular": 0.54,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.12,
+  "pAboveAvg": 0.14,
   "pElite": 0.02,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "below average",
-  "pCeiling": 0.32,
+  "pCeiling": 0.34,
   "featureBand": [
-   0.092,
-   0.155
+   0.082,
+   0.144
   ],
   "examples": [
+   {
+    "name": "Robert Mastrosimone",
+    "year": 2019,
+    "pick": 54,
+    "league": "NCAA",
+    "feature": 0.1147,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Jordan Greenway",
     "year": 2015,
@@ -217,34 +227,14 @@
     "nhlGp": 890
    },
    {
-    "name": "Ruslan Iskhakov",
-    "year": 2018,
-    "pick": 43,
+    "name": "Alex Chiasson",
+    "year": 2009,
+    "pick": 38,
     "league": "NCAA",
-    "feature": 0.126,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
-    "name": "Robert Mastrosimone",
-    "year": 2019,
-    "pick": 54,
-    "league": "NCAA",
-    "feature": 0.1147,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Alex Formenton",
-    "year": 2017,
-    "pick": 47,
-    "league": "OHL",
-    "feature": 0.117,
-    "peak": 41.1,
-    "tier": "below average",
-    "nhlGp": 112
+    "feature": 0.1127,
+    "peak": 60.1,
+    "tier": "above average",
+    "nhlGp": 651
    },
    {
     "name": "Boo Nieves",
@@ -257,14 +247,24 @@
     "nhlGp": 76
    },
    {
-    "name": "Cam Morrison",
-    "year": 2016,
-    "pick": 40,
+    "name": "Ruslan Iskhakov",
+    "year": 2018,
+    "pick": 43,
     "league": "NCAA",
-    "feature": 0.127,
+    "feature": 0.126,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 1
+   },
+   {
+    "name": "Alex Formenton",
+    "year": 2017,
+    "pick": 47,
+    "league": "OHL",
+    "feature": 0.117,
+    "peak": 41.1,
+    "tier": "below average",
+    "nhlGp": 112
    }
   ]
  },
@@ -285,8 +285,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 18.0,
-  "expected": 20.9,
+  "cohortExpected": 19.6,
+  "expected": 21.6,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -299,19 +299,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.123,
-   "gp": 19
+   "feature": 0.116,
+   "gp": 20
   },
-  "delta": 0.013
+  "delta": 0.006
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 19,
+  "gp": 20,
   "season": "2026-2027"
  },
  "rank": 10,
- "score": 20.9,
+ "score": 21.6,
  "rankStart": 11,
  "rankStartDate": "2026-10-06"
 }

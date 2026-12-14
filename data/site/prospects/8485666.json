@@ -31,10 +31,10 @@
   {
    "league": "NCAA",
    "team": "Dartmouth College",
-   "gp": 10,
-   "g": 2,
+   "gp": 11,
+   "g": 3,
    "a": 1,
-   "pts": 3,
+   "pts": 4,
    "pm": 3,
    "pim": 0,
    "gaa": null,
@@ -72,10 +72,10 @@
     {
      "league": "NCAA",
      "team": "Dartmouth College",
-     "gp": 10,
-     "g": 2,
+     "gp": 11,
+     "g": 3,
      "a": 1,
-     "pts": 3,
+     "pts": 4,
      "pm": 3,
      "pim": 0,
      "gaa": null,
@@ -118,19 +118,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Dartmouth College",
-  "gp": 10,
-  "g": 2,
+  "gp": 11,
+  "g": 3,
   "a": 1,
-  "pts": 3,
-  "pgp": 0.3,
-  "lineGp": 10,
-  "nhle": 0.058,
-  "nhlePace": 4.9,
+  "pts": 4,
+  "pgp": 0.364,
+  "lineGp": 11,
+  "nhle": 0.071,
+  "nhlePace": 6.0,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0463,
-  "feature1": 0.058,
+  "feature": 0.055,
+  "feature1": 0.071,
   "featureSeasons": 2
  },
  "league": {
@@ -156,10 +156,10 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 56,
-   "gp": 10,
-   "value": 0.3,
-   "percentile": 32.1,
-   "percentileAllAges": 36.0,
+   "gp": 11,
+   "value": 0.3636,
+   "percentile": 37.5,
+   "percentileAllAges": 45.5,
    "allAgesN": 2233
   }
  },
@@ -181,65 +181,15 @@
   "pCeiling": 0.04,
   "featureBand": [
    0.025,
-   0.076
+   0.082
   ],
   "examples": [
-   {
-    "name": "Maxwell Tardy",
-    "year": 2009,
-    "pick": 202,
-    "league": "NCAA",
-    "feature": 0.0477,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Riley Hughes",
-    "year": 2018,
-    "pick": 216,
-    "league": "NCAA",
-    "feature": 0.0447,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Mark Goggin",
     "year": 2008,
     "pick": 197,
     "league": "NCAA",
     "feature": 0.0543,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Luke Loheit",
-    "year": 2018,
-    "pick": 194,
-    "league": "NCAA",
-    "feature": 0.0383,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Sean Collins",
-    "year": 2008,
-    "pick": 187,
-    "league": "NCAA",
-    "feature": 0.0527,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 21
-   },
-   {
-    "name": "Christian Isackson",
-    "year": 2010,
-    "pick": 203,
-    "league": "NCAA",
-    "feature": 0.036,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -255,11 +205,61 @@
     "nhlGp": 0
    },
    {
-    "name": "Brendan Collier",
+    "name": "Matthew DeBlouw",
     "year": 2012,
-    "pick": 189,
+    "pick": 186,
     "league": "NCAA",
-    "feature": 0.0383,
+    "feature": 0.055,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Patrick Johnson",
+    "year": 2008,
+    "pick": 206,
+    "league": "NCAA",
+    "feature": 0.06,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Sean Collins",
+    "year": 2008,
+    "pick": 187,
+    "league": "NCAA",
+    "feature": 0.0527,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 21
+   },
+   {
+    "name": "Wade Murphy",
+    "year": 2013,
+    "pick": 185,
+    "league": "NCAA",
+    "feature": 0.058,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Dylan Sikura",
+    "year": 2014,
+    "pick": 178,
+    "league": "NCAA",
+    "feature": 0.0537,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 58
+   },
+   {
+    "name": "Maxwell Tardy",
+    "year": 2009,
+    "pick": 202,
+    "league": "NCAA",
+    "feature": 0.0477,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -297,15 +297,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.058,
-   "gp": 10
+   "feature": 0.071,
+   "gp": 11
   },
-  "delta": 0.035
+  "delta": 0.048
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 10,
+  "gp": 11,
   "season": "2026-2027"
  },
  "rank": 27,

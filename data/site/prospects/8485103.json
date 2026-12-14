@@ -31,12 +31,12 @@
   {
    "league": "NCAA",
    "team": "Colorado College",
-   "gp": 18,
+   "gp": 20,
    "g": 0,
    "a": 8,
    "pts": 8,
-   "pm": 8,
-   "pim": 4,
+   "pm": 7,
+   "pim": 6,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "NCAA",
      "team": "Colorado College",
-     "gp": 18,
+     "gp": 20,
      "g": 0,
      "a": 8,
      "pts": 8,
-     "pm": 8,
-     "pim": 4,
+     "pm": 7,
+     "pim": 6,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -140,19 +140,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Colorado College",
-  "gp": 18,
+  "gp": 20,
   "g": 0,
   "a": 8,
   "pts": 8,
-  "pgp": 0.444,
-  "lineGp": 18,
-  "nhle": 0.086,
-  "nhlePace": 7.2,
+  "pgp": 0.4,
+  "lineGp": 20,
+  "nhle": 0.078,
+  "nhlePace": 6.6,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0823,
-  "feature1": 0.086,
+  "feature": 0.077,
+  "feature1": 0.078,
   "featureSeasons": 2
  },
  "league": {
@@ -178,20 +178,20 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 84,
-   "gp": 18,
-   "value": 0.4444,
+   "gp": 20,
+   "value": 0.4,
    "percentile": 65.5,
-   "percentileAllAges": 68.9,
+   "percentileAllAges": 66.5,
    "allAgesN": 1198
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 10.3,
+  "expected": 9.5,
   "median": 0.0,
   "p75": 0.0,
   "p90": 54.1,
-  "pRegular": 0.22,
+  "pRegular": 0.2,
   "pTopLine": 0.04,
   "pAboveAvg": 0.14,
   "pElite": 0.0,
@@ -200,18 +200,68 @@
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.22,
+  "pCeiling": 0.2,
   "featureBand": [
-   0.063,
-   0.105
+   0.054,
+   0.102
   ],
   "examples": [
+   {
+    "name": "John Gilmour",
+    "year": 2013,
+    "pick": 198,
+    "league": "NCAA",
+    "feature": 0.0773,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 37
+   },
+   {
+    "name": "Jack Sadek",
+    "year": 2015,
+    "pick": 204,
+    "league": "NCAA",
+    "feature": 0.0733,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Matt Hellickson",
     "year": 2017,
     "pick": 214,
     "league": "NCAA",
     "feature": 0.082,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mike Bergin",
+    "year": 2008,
+    "pick": 209,
+    "league": "NCAA",
+    "feature": 0.071,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nolan De Jong",
+    "year": 2013,
+    "pick": 197,
+    "league": "NCAA",
+    "feature": 0.072,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Nick Pryor",
+    "year": 2008,
+    "pick": 208,
+    "league": "NCAA",
+    "feature": 0.07,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -235,56 +285,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Curtis Gedig",
-    "year": 2009,
-    "pick": 204,
-    "league": "NCAA",
-    "feature": 0.0873,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "John Gilmour",
-    "year": 2013,
-    "pick": 198,
-    "league": "NCAA",
-    "feature": 0.0773,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 37
-   },
-   {
-    "name": "James DeHaas",
-    "year": 2012,
-    "pick": 170,
-    "league": "NCAA",
-    "feature": 0.085,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ben Marshall",
-    "year": 2010,
-    "pick": 201,
-    "league": "NCAA",
-    "feature": 0.0907,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Jack Sadek",
-    "year": 2015,
-    "pick": 204,
-    "league": "NCAA",
-    "feature": 0.0733,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
    }
   ]
  },
@@ -305,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 10.3,
-  "expected": 9.9,
+  "cohortExpected": 9.5,
+  "expected": 9.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -319,19 +319,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.086,
-   "gp": 18
+   "feature": 0.078,
+   "gp": 20
   },
-  "delta": 0.011
+  "delta": 0.003
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 18,
+  "gp": 20,
   "season": "2026-2027"
  },
- "rank": 15,
- "score": 9.9,
+ "rank": 16,
+ "score": 9.2,
  "rankStart": 28,
  "rankStartDate": "2026-10-06"
 }

@@ -21,7 +21,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 2,
+  "gp": 3,
   "goals": null,
   "assists": null,
   "points": null,
@@ -33,23 +33,23 @@
   "ppPoints": null,
   "wins": 1,
   "losses": 0,
-  "otLosses": 0,
-  "gaa": 2.890986,
-  "savePct": 0.885714,
+  "otLosses": 1,
+  "gaa": 2.330097,
+  "savePct": 0.897436,
   "shutouts": 0
  },
  "score": {
-  "value": 46.2,
-  "low": 19.8,
-  "high": 74.9,
-  "gsax": -0.3,
-  "xGoals": 3.7,
+  "value": 48.9,
+  "low": 21.7,
+  "high": 76.8,
+  "gsax": 0.2,
+  "xGoals": 4.2,
   "goals": 4.0,
-  "minutes": 83,
-  "pool": 52,
+  "minutes": 103,
+  "pool": 54,
   "rank": null,
-  "percentile": 44.2,
-  "reliability": 0.05,
+  "percentile": 50.0,
+  "reliability": 0.06,
   "group": "goalies",
   "neighbors": [],
   "method": "A 0-100 rating where 50 is the average NHL goalie with 600+ minutes; built on goals saved above expected (MoneyPuck, all situations), this season only."
@@ -58,16 +58,16 @@
   "playerId": 8485545,
   "name": "Michal Postava",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8485545.png",
-  "gamesPlayed": 2,
+  "gamesPlayed": 3,
   "gamesStarted": 1,
   "wins": 1,
   "losses": 0,
-  "otLosses": 0,
-  "savePct": 0.885714,
-  "gaa": 2.890986,
+  "otLosses": 1,
+  "savePct": 0.897436,
+  "gaa": 2.330097,
   "shutouts": 0,
-  "gsax": -0.29,
-  "pctl_gsax": 44.2,
+  "gsax": 0.2,
+  "pctl_gsax": 50.0,
   "qualifiesForPercentiles": false
  },
  "gameLog": [
@@ -96,6 +96,19 @@
    "savePct": 0.888889,
    "shutout": 0,
    "toi": 63.3
+  },
+  {
+   "gameId": 2026020521,
+   "date": "2026-12-12",
+   "opponent": "FLA",
+   "home": true,
+   "started": 0,
+   "decision": "O",
+   "shotsAgainst": 4,
+   "goalsAgainst": 0,
+   "savePct": 1.0,
+   "shutout": 0,
+   "toi": 20.0
   }
  ],
  "gameScore": null,
@@ -106,7 +119,7 @@
  "myComponents": null,
  "hsc": {},
  "note": null,
- "detGames": 2,
+ "detGames": 3,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -115,9 +128,9 @@
   "inWindow": false,
   "window": "undrafted",
   "draftYear": null,
-  "onNhlRoster": false,
+  "onNhlRoster": true,
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-12T05:25:29-08:00"
+ "updatedAt": "2026-12-14T05:27:30-08:00"
 }
