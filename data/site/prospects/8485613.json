@@ -48,12 +48,12 @@
   {
    "league": "MHL",
    "team": "MHK Spartak Moskva",
-   "gp": 11,
+   "gp": 12,
    "g": 0,
-   "a": 6,
-   "pts": 6,
-   "pm": -2,
-   "pim": 6,
+   "a": 7,
+   "pts": 7,
+   "pm": 1,
+   "pim": 10,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -157,12 +157,12 @@
     {
      "league": "MHL",
      "team": "MHK Spartak Moskva",
-     "gp": 11,
+     "gp": 12,
      "g": 0,
-     "a": 6,
-     "pts": 6,
-     "pm": -2,
-     "pim": 6,
+     "a": 7,
+     "pts": 7,
+     "pm": 1,
+     "pim": 10,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -254,20 +254,20 @@
   "table": "VHL",
   "coef": 0.328,
   "team": "Khimik Voskresensk",
-  "gp": 25,
+  "gp": 26,
   "g": 0,
   "a": 1,
   "pts": 1,
   "pgp": 0.071,
   "lineGp": 14,
-  "nhle": 0.047,
-  "nhlePace": 3.9,
+  "nhle": 0.051,
+  "nhlePace": 4.3,
   "lines": [
    "VHL",
    "MHL"
   ],
-  "feature": 0.055,
-  "feature1": 0.047,
+  "feature": 0.0577,
+  "feature1": 0.051,
   "featureSeasons": 2
  },
  "league": {
@@ -302,20 +302,20 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 4.0,
+  "expected": 5.2,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 4.0,
-  "pRegular": 0.1,
+  "p90": 28.6,
+  "pRegular": 0.12,
   "pTopLine": 0.02,
-  "pAboveAvg": 0.02,
+  "pAboveAvg": 0.04,
   "pElite": 0.0,
   "poolN": 794,
   "group": "D",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.1,
+  "pCeiling": 0.12,
   "featureBand": [
    0.034,
    0.085
@@ -342,21 +342,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Gustav Berglund",
-    "year": 2019,
-    "pick": 177,
-    "league": "HockeyAllsvenskan",
-    "feature": 0.0533,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Viktor Ekbom",
+    "name": "Peter Andersson",
     "year": 2009,
-    "pick": 181,
+    "pick": 143,
     "league": "HockeyAllsvenskan",
-    "feature": 0.053,
+    "feature": 0.068,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -382,24 +372,34 @@
     "nhlGp": 0
    },
    {
-    "name": "Peter Andersson",
-    "year": 2009,
-    "pick": 143,
+    "name": "Gustav Berglund",
+    "year": 2019,
+    "pick": 177,
     "league": "HockeyAllsvenskan",
-    "feature": 0.068,
+    "feature": 0.0533,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Anton Blomqvist",
+    "name": "Viktor Ekbom",
     "year": 2009,
-    "pick": 167,
+    "pick": 181,
     "league": "HockeyAllsvenskan",
-    "feature": 0.043,
+    "feature": 0.053,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Fredrik Claesson",
+    "year": 2011,
+    "pick": 126,
+    "league": "AHL",
+    "feature": 0.065,
+    "peak": 4.0,
+    "tier": "replacement level",
+    "nhlGp": 170
    }
   ]
  },
@@ -420,8 +420,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 4.0,
-  "expected": 4.8,
+  "cohortExpected": 5.2,
+  "expected": 5.7,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -434,10 +434,10 @@
   "to": {
    "season": "2026-2027",
    "league": "VHL",
-   "feature": 0.047,
+   "feature": 0.051,
    "gp": 14
   },
-  "delta": -0.024
+  "delta": -0.02
  },
  "nhlSample": null,
  "nhlUsage": null,
@@ -445,8 +445,8 @@
   "gp": 14,
   "season": "2026-2027"
  },
- "rank": 22,
- "score": 4.8,
+ "rank": 21,
+ "score": 5.7,
  "rankStart": 23,
  "rankStartDate": "2026-10-06"
 }
