@@ -87,7 +87,7 @@ def logs(pid, season, goalie=False):
     hsc = cached(raw / "hsc_logs.json", pull_hsc)
     # HockeyStatCards answers a season it does not have with the current one; never join that by date
     dates = {g["gameDate"][5:] for g in nhl}
-    if hsc and sum(1 for g in hsc if g.get("Date") in dates) < 0.5 * len(nhl):
+    if hsc and sum(1 for g in hsc if (g.get("Date") or "")[-5:] in dates) < 0.5 * len(nhl):
         print(f"  HSC log for {pid} {season} does not match his NHL dates; no game score that season"); hsc = []
     mp = cached(raw / "mp_games.json", lambda: bp.mp_games(pid, season[:4]))
     return nhl, hsc, mp

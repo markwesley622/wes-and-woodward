@@ -629,10 +629,10 @@ def mp_skater(pid, name, group, mp_rows, site_rows=None):
 
 
 def skater_games(nhl_log, hsc_log, mp_log):
-    """Game log: NHL box score joined to HockeyStatCards by date (HSC dates are MM-DD) and MoneyPuck by game id."""
+    """Game log: NHL box score joined to HockeyStatCards by date (HSC dates were MM-DD until 12/7/2026 and are YY-MM-DD since; the last five characters are MM-DD either way) and MoneyPuck by game id."""
     hsc_by_date = {}
     for g in hsc_log:
-        mmdd = g["Date"]; hsc_by_date[mmdd] = g
+        mmdd = g["Date"][-5:]; hsc_by_date[mmdd] = g
     mp_by_id = {g["gameId"]: g["gameScore"] for g in mp_log}
     games = []
     for g in sorted(nhl_log, key=lambda g: g["gameDate"]):
