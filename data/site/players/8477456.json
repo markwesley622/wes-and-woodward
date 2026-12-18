@@ -107,11 +107,11 @@
   "weightIsolated": 0.313,
   "sustainable": 51.5,
   "results": 32.0,
-  "percentile": 31.5,
+  "percentile": 31.7,
   "goalsBlended": 0.8,
   "goalsSustainable": 2.0,
   "goalsResults": -0.9,
-  "gameScore": 3.59,
+  "gameScore": 3.6,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,8 +210,20 @@
    "CF/60": -1.22,
    "CA/60": 1.18
   },
-  "rank": 480,
+  "rank": 479,
   "neighbors": [
+   {
+    "rank": 477,
+    "name": "Andre Burakovsky",
+    "team": "OTT",
+    "gp": 17,
+    "pos": "L",
+    "value": 36.5,
+    "isolated": 43.7,
+    "production": 35.0,
+    "weight": 0.17,
+    "isMe": false
+   },
    {
     "rank": 478,
     "name": "Alex Newhook",
@@ -226,18 +238,6 @@
    },
    {
     "rank": 479,
-    "name": "Noel Acciari",
-    "team": "PHI",
-    "gp": 34,
-    "pos": "C",
-    "value": 36.4,
-    "isolated": 38.3,
-    "production": 35.4,
-    "weight": 0.33,
-    "isMe": false
-   },
-   {
-    "rank": 480,
     "name": "J.T. Compher",
     "team": "DET",
     "gp": 27,
@@ -249,6 +249,18 @@
     "isMe": true
    },
    {
+    "rank": 480,
+    "name": "Noel Acciari",
+    "team": "PHI",
+    "gp": 34,
+    "pos": "C",
+    "value": 36.4,
+    "isolated": 38.3,
+    "production": 35.4,
+    "weight": 0.33,
+    "isMe": false
+   },
+   {
     "rank": 481,
     "name": "Jason Zucker",
     "team": "BUF",
@@ -258,18 +270,6 @@
     "isolated": 36.4,
     "production": 36.2,
     "weight": 0.25,
-    "isMe": false
-   },
-   {
-    "rank": 482,
-    "name": "Maxim Tsyplakov",
-    "team": "CGY",
-    "gp": 20,
-    "pos": "R",
-    "value": 36.2,
-    "isolated": 46.2,
-    "production": 34.1,
-    "weight": 0.18,
     "isMe": false
    }
   ],
@@ -7545,16 +7545,16 @@
    "shots": 1,
    "pim": 0,
    "toi": 16.5,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.09,
+   "xgf": 0.6,
+   "xga": 0.69,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": -0.02,
    "gameScoreParts": {
     "moneypuck": 0.175,
-    "hockeystatcards": null
+    "hockeystatcards": -0.21
    }
   },
   {
@@ -7569,16 +7569,16 @@
    "shots": 2,
    "pim": 2,
    "toi": 12.8,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.05,
+   "xgf": 0.2,
+   "xga": 0.36,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": -0.01,
    "gameScoreParts": {
     "moneypuck": 0.41,
-    "hockeystatcards": null
+    "hockeystatcards": -0.42
    }
   },
   {
@@ -7593,16 +7593,16 @@
    "shots": 1,
    "pim": 0,
    "toi": 13.3,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.05,
+   "xgf": 0.71,
+   "xga": 0.21,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 1.13,
    "gameScoreParts": {
     "moneypuck": 1.065,
-    "hockeystatcards": null
+    "hockeystatcards": 1.19
    }
   },
   {
@@ -7617,16 +7617,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 15.5,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.99,
+   "xga": 0.81,
+   "gf": 1.0,
+   "ga": 2.0,
+   "blocks": 0.0,
+   "gameScore": 0.1,
    "gameScoreParts": {
     "moneypuck": 0.55,
-    "hockeystatcards": null
+    "hockeystatcards": -0.35
    }
   },
   {
@@ -7641,16 +7641,16 @@
    "shots": 1,
    "pim": 0,
    "toi": 17.2,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.01,
+   "xgf": 0.5,
+   "xga": 0.07,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": 0.49,
    "gameScoreParts": {
     "moneypuck": 0.155,
-    "hockeystatcards": null
+    "hockeystatcards": 0.82
    }
   },
   {
@@ -7665,16 +7665,16 @@
    "shots": 4,
    "pim": 0,
    "toi": 12.3,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.29,
+   "xgf": 1.87,
+   "xga": 0.42,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": 1.46,
    "gameScoreParts": {
     "moneypuck": 1.22,
-    "hockeystatcards": null
+    "hockeystatcards": 1.7
    }
   },
   {
@@ -7689,16 +7689,16 @@
    "shots": 1,
    "pim": 0,
    "toi": 14.0,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.21,
+   "xgf": 0.29,
+   "xga": 1.07,
+   "gf": 1.0,
+   "ga": 3.0,
+   "blocks": 0.0,
+   "gameScore": -0.46,
    "gameScoreParts": {
     "moneypuck": 0.095,
-    "hockeystatcards": null
+    "hockeystatcards": -1.02
    }
   },
   {
@@ -7713,16 +7713,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 19.1,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.21,
+   "xgf": 1.0,
+   "xga": 0.38,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": -0.03,
    "gameScoreParts": {
     "moneypuck": -0.13,
-    "hockeystatcards": null
+    "hockeystatcards": 0.08
    }
   },
   {
@@ -7737,16 +7737,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 16.1,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.25,
+   "xgf": 1.03,
+   "xga": 0.64,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 2.39,
    "gameScoreParts": {
     "moneypuck": 1.51,
-    "hockeystatcards": null
+    "hockeystatcards": 3.27
    }
   },
   {
@@ -7761,16 +7761,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 15.0,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.08,
+   "xgf": 0.31,
+   "xga": 0.77,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.68,
    "gameScoreParts": {
     "moneypuck": -0.46,
-    "hockeystatcards": null
+    "hockeystatcards": -0.9
    }
   },
   {
@@ -7785,16 +7785,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 16.3,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.38,
+   "xgf": 0.59,
+   "xga": 0.15,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": 0.62,
    "gameScoreParts": {
     "moneypuck": 0.33,
-    "hockeystatcards": null
+    "hockeystatcards": 0.91
    }
   },
   {
@@ -7809,16 +7809,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 15.9,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.21,
+   "xga": 1.24,
+   "gf": 0.0,
+   "ga": 2.0,
+   "blocks": 1.0,
+   "gameScore": -1.5,
    "gameScoreParts": {
     "moneypuck": -0.72,
-    "hockeystatcards": null
+    "hockeystatcards": -2.28
    }
   },
   {
@@ -7833,16 +7833,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 14.8,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.13,
+   "xgf": 0.21,
+   "xga": 0.71,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": 0.64,
    "gameScoreParts": {
     "moneypuck": 0.66,
-    "hockeystatcards": null
+    "hockeystatcards": 0.62
    }
   },
   {
@@ -7857,16 +7857,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 17.7,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.11,
+   "xga": 1.06,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": -0.99,
    "gameScoreParts": {
     "moneypuck": -0.7,
-    "hockeystatcards": null
+    "hockeystatcards": -1.29
    }
   },
   {
@@ -7881,16 +7881,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 13.5,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.05,
+   "xgf": 0.12,
+   "xga": 1.21,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": -1.39,
    "gameScoreParts": {
     "moneypuck": -0.57,
-    "hockeystatcards": null
+    "hockeystatcards": -2.21
    }
   },
   {
@@ -7905,16 +7905,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 14.4,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.32,
+   "xga": 0.6,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.12,
    "gameScoreParts": {
     "moneypuck": 0.37,
-    "hockeystatcards": null
+    "hockeystatcards": -0.62
    }
   },
   {
@@ -7929,16 +7929,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 15.8,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.42,
+   "xgf": 0.54,
+   "xga": 1.22,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": 0.39,
    "gameScoreParts": {
     "moneypuck": 0.99,
-    "hockeystatcards": null
+    "hockeystatcards": -0.22
    }
   },
   {
@@ -7953,16 +7953,16 @@
    "shots": 3,
    "pim": 0,
    "toi": 14.2,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.39,
+   "xgf": 0.87,
+   "xga": 0.25,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 1.75,
    "gameScoreParts": {
     "moneypuck": 1.085,
-    "hockeystatcards": null
+    "hockeystatcards": 2.41
    }
   },
   {
@@ -7977,16 +7977,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 15.7,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.18,
+   "xgf": 1.05,
+   "xga": 1.07,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.61,
    "gameScoreParts": {
     "moneypuck": 0.08,
-    "hockeystatcards": null
+    "hockeystatcards": -1.31
    }
   },
   {
@@ -8001,16 +8001,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 17.2,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.22,
+   "xga": 0.13,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 0.24,
    "gameScoreParts": {
     "moneypuck": 0.33,
-    "hockeystatcards": null
+    "hockeystatcards": 0.14
    }
   },
   {
@@ -8025,16 +8025,16 @@
    "shots": 0,
    "pim": 0,
    "toi": 16.8,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.14,
+   "xga": 0.57,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 0.04,
    "gameScoreParts": {
     "moneypuck": -0.13,
-    "hockeystatcards": null
+    "hockeystatcards": 0.21
    }
   },
   {
@@ -8049,16 +8049,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 16.4,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.2,
+   "xgf": 0.65,
+   "xga": 0.31,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": 0.01,
    "gameScoreParts": {
     "moneypuck": 0.01,
-    "hockeystatcards": null
+    "hockeystatcards": 0.0
    }
   },
   {
@@ -8073,16 +8073,16 @@
    "shots": 2,
    "pim": 4,
    "toi": 17.3,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.17,
+   "xgf": 1.01,
+   "xga": 0.34,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": 1.35,
    "gameScoreParts": {
     "moneypuck": 1.25,
-    "hockeystatcards": null
+    "hockeystatcards": 1.46
    }
   },
   {
@@ -8097,16 +8097,16 @@
    "shots": 1,
    "pim": 5,
    "toi": 14.0,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.56,
+   "xgf": 0.68,
+   "xga": 1.01,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": 0.68,
    "gameScoreParts": {
     "moneypuck": 0.955,
-    "hockeystatcards": null
+    "hockeystatcards": 0.41
    }
   },
   {
@@ -8121,16 +8121,16 @@
    "shots": 2,
    "pim": 0,
    "toi": 14.3,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.19,
+   "xgf": 0.38,
+   "xga": 1.12,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.9,
    "gameScoreParts": {
     "moneypuck": -0.13,
-    "hockeystatcards": null
+    "hockeystatcards": -1.66
    }
   },
   {
@@ -8145,16 +8145,16 @@
    "shots": 1,
    "pim": 0,
    "toi": 16.4,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.04,
+   "xgf": 0.32,
+   "xga": 0.51,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": -0.01,
    "gameScoreParts": {
     "moneypuck": 0.155,
-    "hockeystatcards": null
+    "hockeystatcards": -0.17
    }
   },
   {
@@ -8169,35 +8169,35 @@
    "shots": 0,
    "pim": 0,
    "toi": 14.9,
-   "ixg": null,
-   "xgf": null,
-   "xga": null,
-   "gf": null,
-   "ga": null,
-   "blocks": null,
-   "gameScore": null,
+   "ixg": 0.0,
+   "xgf": 0.0,
+   "xga": 0.76,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": -0.97,
    "gameScoreParts": {
     "moneypuck": -1.15,
-    "hockeystatcards": null
+    "hockeystatcards": -0.79
    }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.0,
-  "games": 0,
+  "average": 0.13,
+  "games": 27,
   "best": {
-   "date": "2026-10-02",
-   "opponent": "NYR",
-   "value": 0
+   "date": "2026-11-03",
+   "opponent": "TBL",
+   "value": 2.39
   },
   "worst": {
-   "date": "2026-10-02",
-   "opponent": "NYR",
-   "value": 0
+   "date": "2026-11-10",
+   "opponent": "STL",
+   "value": -1.5
   },
-  "above2": 0,
-  "below0": 0
+  "above2": 1,
+  "below0": 13
  },
  "detGames": 27,
  "currentTeam": "DET",
@@ -8212,5 +8212,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-18T09:49:13-08:00"
+ "updatedAt": "2026-12-18T09:58:55-08:00"
 }
