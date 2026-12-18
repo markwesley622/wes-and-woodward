@@ -768,7 +768,21 @@ if __name__ == "__main__":
     if "--fetch" in sys.argv or not HSC_LEAGUE.exists():   # league-wide HSC season totals for the stand-in pool
         sys.path.insert(0, str(ROOT / "research" / "sandin-pellikka" / "raw" / "hsc")); import fetch_hsc as h
         HSC_LEAGUE.parent.mkdir(parents=True, exist_ok=True)
-        HSC_LEAGUE.write_text(json.dumps(h.league_gamescores(SEASON), indent=1))
+        # HockeyStatCards drops or stalls this request a few mornings a month; one bad response must not
+        # sink the whole nightly run, so retry with a growing pause and then keep yesterday's file
+        league = None
+        for attempt in range(1, 5):
+            try:
+                league = h.league_gamescores(SEASON); break
+            except Exception as e:
+                print(f"HSC league pull attempt {attempt}/4 failed: {e!r}")
+                if attempt < 4: time.sleep(30 * attempt)
+        if league is not None:
+            HSC_LEAGUE.write_text(json.dumps(league, indent=1))
+        elif HSC_LEAGUE.exists():
+            print("HSC league pull FAILED after 4 attempts, continuing with the file on disk")
+        else:
+            sys.exit("HSC league pull failed and there is no file on disk to fall back on")
     if sys.argv[1] == "--roster":
         roster_path = ROOT / "data" / "raw" / "players" / "roster_pages.json"
         roster = json.load(roster_path.open())
