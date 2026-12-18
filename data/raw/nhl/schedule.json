@@ -3833,7 +3833,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "US/Eastern",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -3867,7 +3867,7 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 4
    },
    "homeTeam": {
     "id": 15,
@@ -3885,17 +3885,39 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/WSH/20262027/WSH-radio.m3u8",
     "airlineLink": "https://www.united.com/en/us?utm_source=washcaps_schedulepage&utm_medium=web_organic&utm_campaign=2627_washcaps&utm_content=united",
-    "airlineDesc": "Fly with United Arlines"
+    "airlineDesc": "Fly with United Arlines",
+    "score": 1
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/150064F0360FE5FE?brand=capitals&artistid=806039&wt.mc_id=NHL_TEAM_WSH_SCHEDULE_GM17&utm_source=club_schedule&utm_medium=web_organic&utm_campaign=2627sgb_ca1217dr",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/150064F0360FE5FE?brand=capitals&artistid=806039&wt.mc_id=NHL_TEAM_WSH_SCHEDULE_GM17&utm_source=club_schedule&utm_medium=web_organic&utm_campaign=2627sgb_ca1217dr",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8485545,
+    "firstInitial": {
+     "default": "M."
+    },
+    "lastName": {
+     "default": "Postava"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8482078,
+    "firstInitial": {
+     "default": "L."
+    },
+    "lastName": {
+     "default": "Raymond"
+    }
+   },
+   "threeMinRecap": "/video/det-at-wsh-recap-6409872723112",
+   "threeMinRecapFr": "/fr/video/det-vs-wsh-17-12-2026-resume-6409871652112",
+   "condensedGame": "/video/det-at-wsh-condensed-game-6409873603112",
    "gameCenterLink": "/gamecenter/det-vs-wsh/2026/12/17/2026020555"
   },
   {

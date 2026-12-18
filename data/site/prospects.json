@@ -1,7 +1,7 @@
 {
  "season": "20262027",
  "seasonGames": 84,
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "cohort": {
   "years": [
    2008,
@@ -3858,12 +3858,12 @@
     {
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 28,
+     "gp": 29,
      "g": 14,
-     "a": 20,
-     "pts": 34,
+     "a": 21,
+     "pts": 35,
      "pm": 9,
-     "pim": 28,
+     "pim": 30,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -3899,12 +3899,12 @@
       {
        "league": "OHL",
        "team": "Peterborough Petes",
-       "gp": 28,
+       "gp": 29,
        "g": 14,
-       "a": 20,
-       "pts": 34,
+       "a": 21,
+       "pts": 35,
        "pm": 9,
-       "pim": 28,
+       "pim": 30,
        "gaa": null,
        "svp": null,
        "w": null,
@@ -3923,19 +3923,19 @@
     "table": "OHL",
     "coef": 0.144,
     "team": "Peterborough Petes",
-    "gp": 28,
+    "gp": 29,
     "g": 14,
-    "a": 20,
-    "pts": 34,
-    "pgp": 1.214,
-    "lineGp": 28,
-    "nhle": 0.175,
-    "nhlePace": 14.7,
+    "a": 21,
+    "pts": 35,
+    "pgp": 1.207,
+    "lineGp": 29,
+    "nhle": 0.174,
+    "nhlePace": 14.6,
     "lines": [
      "OHL"
     ],
-    "feature": 0.152,
-    "feature1": 0.175,
+    "feature": 0.1513,
+    "feature1": 0.174,
     "featureSeasons": 2
    },
    "league": {
@@ -3961,8 +3961,8 @@
      "season": "2026-2027",
      "ageBucket": "U19",
      "cohortN": 86,
-     "gp": 28,
-     "value": 1.2143,
+     "gp": 29,
+     "value": 1.2069,
      "percentile": 93.0,
      "percentileAllAges": 91.3,
      "allAgesN": 1875
@@ -3970,12 +3970,12 @@
    },
    "ceiling": {
     "n": 50,
-    "expected": 16.8,
+    "expected": 17.3,
     "median": 0.0,
     "p75": 37.0,
-    "p90": 62.4,
+    "p90": 74.5,
     "pRegular": 0.32,
-    "pTopLine": 0.08,
+    "pTopLine": 0.1,
     "pAboveAvg": 0.18,
     "pElite": 0.02,
     "poolN": 1362,
@@ -3985,20 +3985,10 @@
     "tier": "below average",
     "pCeiling": 0.3,
     "featureBand": [
-     0.132,
+     0.126,
      0.172
     ],
     "examples": [
-     {
-      "name": "Noah Gregor",
-      "year": 2016,
-      "pick": 111,
-      "league": "WHL",
-      "feature": 0.1557,
-      "peak": 36.1,
-      "tier": "below average",
-      "nhlGp": 330
-     },
      {
       "name": "Michal Tepl\u00fd",
       "year": 2019,
@@ -4020,14 +4010,14 @@
       "nhlGp": 232
      },
      {
-      "name": "Allan McShane",
-      "year": 2018,
-      "pick": 97,
-      "league": "OHL",
-      "feature": 0.1537,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
+      "name": "Noah Gregor",
+      "year": 2016,
+      "pick": 111,
+      "league": "WHL",
+      "feature": 0.1557,
+      "peak": 36.1,
+      "tier": "below average",
+      "nhlGp": 330
      },
      {
       "name": "Matthew Strome",
@@ -4050,21 +4040,31 @@
       "nhlGp": 0
      },
      {
-      "name": "Maxim Shalunov",
-      "year": 2011,
-      "pick": 109,
-      "league": "MHL",
-      "feature": 0.1607,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
       "name": "Zach Stepan",
       "year": 2012,
       "pick": 112,
       "league": "USHL",
       "feature": 0.1447,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Adam Ruzicka",
+      "year": 2017,
+      "pick": 109,
+      "league": "OHL",
+      "feature": 0.1423,
+      "peak": 47.3,
+      "tier": "below average",
+      "nhlGp": 117
+     },
+     {
+      "name": "Allan McShane",
+      "year": 2018,
+      "pick": 97,
+      "league": "OHL",
+      "feature": 0.1537,
       "peak": null,
       "tier": "did not stick",
       "nhlGp": 0
@@ -4088,8 +4088,8 @@
     "w": 0.5,
     "sinceDraft": 0,
     "pedigreeExpected": 13.4,
-    "cohortExpected": 16.8,
-    "expected": 15.1,
+    "cohortExpected": 17.3,
+    "expected": 15.4,
     "tier": "replacement level"
    },
    "trajectory": {
@@ -4102,19 +4102,19 @@
     "to": {
      "season": "2026-2027",
      "league": "OHL",
-     "feature": 0.175,
-     "gp": 28
+     "feature": 0.174,
+     "gp": 29
     },
-    "delta": 0.069
+    "delta": 0.068
    },
    "nhlSample": null,
    "nhlUsage": null,
    "availability": {
-    "gp": 28,
+    "gp": 29,
     "season": "2026-2027"
    },
    "rank": 11,
-   "score": 15.1,
+   "score": 15.4,
    "rankStart": 18,
    "rankStartDate": "2026-10-06"
   },
@@ -5234,357 +5234,6 @@
    "rankStartDate": "2026-10-06"
   },
   {
-   "epId": "750559",
-   "nhlId": 8486324,
-   "name": "Myles Brosnan",
-   "slug": "myles-brosnan",
-   "group": "D",
-   "position": "D",
-   "birthDate": "2007-10-19",
-   "age": 18,
-   "height": "6'0\"",
-   "weight": 194,
-   "shoots": "R",
-   "catches": null,
-   "contract": null,
-   "rights": "unsigned",
-   "draft": {
-    "year": 2026,
-    "overall": 196,
-    "round": 7
-   },
-   "status": {
-    "prospect": true,
-    "rookieEligible": true,
-    "inWindow": true,
-    "window": "draft+0",
-    "draftYear": 2026,
-    "onNhlRoster": false
-   },
-   "scouting": null,
-   "currentLines": [
-    {
-     "league": "QMJHL",
-     "team": "Moncton Wildcats",
-     "gp": 31,
-     "g": 5,
-     "a": 13,
-     "pts": 18,
-     "pm": -10,
-     "pim": 16,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.113,
-     "status": "rostered"
-    }
-   ],
-   "lastLines": [
-    {
-     "league": "USHS-Prep",
-     "team": "Dexter Southfield School",
-     "gp": 30,
-     "g": 7,
-     "a": 44,
-     "pts": 51,
-     "pm": null,
-     "pim": null,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.028,
-     "status": "rostered"
-    },
-    {
-     "league": "18U AAA",
-     "team": "Brookline Whalers 18U AAA",
-     "gp": 18,
-     "g": 6,
-     "a": 10,
-     "pts": 16,
-     "pm": 0,
-     "pim": 0,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.031,
-     "status": "rostered"
-    },
-    {
-     "league": "BEAST 18U",
-     "team": "Brookline Whalers 18U AAA",
-     "gp": 3,
-     "g": 1,
-     "a": 1,
-     "pts": 2,
-     "pm": null,
-     "pim": 0,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": null,
-     "status": "rostered"
-    },
-    {
-     "league": "NTDP",
-     "team": "U.S. National U18 Team",
-     "gp": 2,
-     "g": 0,
-     "a": 0,
-     "pts": 0,
-     "pm": -1,
-     "pim": 2,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.121,
-     "status": "rostered"
-    },
-    {
-     "league": "USHL",
-     "team": "Sioux City Musketeers",
-     "gp": 2,
-     "g": 0,
-     "a": 0,
-     "pts": 0,
-     "pm": 0,
-     "pim": 0,
-     "gaa": null,
-     "svp": null,
-     "w": null,
-     "l": null,
-     "so": null,
-     "coef": 0.143,
-     "status": "rostered"
-    }
-   ],
-   "seasons": [
-    {
-     "season": "2026-2027",
-     "lines": [
-      {
-       "league": "QMJHL",
-       "team": "Moncton Wildcats",
-       "gp": 31,
-       "g": 5,
-       "a": 13,
-       "pts": 18,
-       "pm": -10,
-       "pim": 16,
-       "gaa": null,
-       "svp": null,
-       "w": null,
-       "l": null,
-       "so": null,
-       "coef": 0.113,
-       "status": "rostered"
-      }
-     ]
-    }
-   ],
-   "anchor": {
-    "season": "2026-2027",
-    "league": "QMJHL",
-    "leagueSlug": "qmjhl",
-    "table": "QMJHL",
-    "coef": 0.113,
-    "team": "Moncton Wildcats",
-    "gp": 31,
-    "g": 5,
-    "a": 13,
-    "pts": 18,
-    "pgp": 0.581,
-    "lineGp": 31,
-    "nhle": 0.066,
-    "nhlePace": 5.5,
-    "lines": [
-     "QMJHL"
-    ],
-    "feature": 0.0563,
-    "feature1": 0.066,
-    "featureSeasons": 2
-   },
-   "league": {
-    "name": "QMJHL",
-    "table": "QMJHL",
-    "coef": 0.113,
-    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
-   },
-   "performance": {
-    "last": null,
-    "current": {
-     "league": "qmjhl",
-     "season": "2026-2027",
-     "ageBucket": "U20",
-     "cohortN": 37,
-     "gp": 31,
-     "value": 0.5806,
-     "percentile": 75.7,
-     "percentileAllAges": 85.2,
-     "allAgesN": 903
-    }
-   },
-   "ceiling": {
-    "n": 50,
-    "expected": 11.9,
-    "median": 0.0,
-    "p75": 0.0,
-    "p90": 62.6,
-    "pRegular": 0.18,
-    "pTopLine": 0.08,
-    "pAboveAvg": 0.16,
-    "pElite": 0.02,
-    "poolN": 837,
-    "group": "D",
-    "age": 18,
-    "pickWeight": 1.0,
-    "tier": "replacement level",
-    "pCeiling": 0.18,
-    "featureBand": [
-     0.039,
-     0.07
-    ],
-    "examples": [
-     {
-      "name": "Radim Salda",
-      "year": 2018,
-      "pick": 206,
-      "league": "QMJHL",
-      "feature": 0.0553,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Jocktan Chainey",
-      "year": 2017,
-      "pick": 191,
-      "league": "QMJHL",
-      "feature": 0.0633,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Matt Brassard",
-      "year": 2017,
-      "pick": 188,
-      "league": "OHL",
-      "feature": 0.0563,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Olivier LeBlanc",
-      "year": 2014,
-      "pick": 197,
-      "league": "QMJHL",
-      "feature": 0.0663,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Justin Hach\u00e9",
-      "year": 2012,
-      "pick": 208,
-      "league": "QMJHL",
-      "feature": 0.048,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Henrik T\u00f6mmernes",
-      "year": 2011,
-      "pick": 210,
-      "league": "J20 SuperElit",
-      "feature": 0.057,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Jo\u00ebl Chouinard",
-      "year": 2008,
-      "pick": 167,
-      "league": "QMJHL",
-      "feature": 0.0603,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 0
-     },
-     {
-      "name": "Maxence Gu\u00e9nette",
-      "year": 2019,
-      "pick": 187,
-      "league": "QMJHL",
-      "feature": 0.0663,
-      "peak": null,
-      "tier": "did not stick",
-      "nhlGp": 8
-     }
-    ]
-   },
-   "pedigree": {
-    "n": 380,
-    "expected": 7.0,
-    "median": 0.0,
-    "p75": 0.0,
-    "p90": 36.0,
-    "pRegular": 0.15,
-    "pTopLine": 0.03,
-    "pAboveAvg": 0.07,
-    "pElite": 0.01,
-    "band": "121-300",
-    "group": "D"
-   },
-   "blend": {
-    "w": 0.5,
-    "sinceDraft": 0,
-    "pedigreeExpected": 7.0,
-    "cohortExpected": 11.9,
-    "expected": 9.4,
-    "tier": "replacement level"
-   },
-   "trajectory": {
-    "from": {
-     "season": "2025-2026",
-     "league": "USHS-Prep",
-     "feature": 0.037,
-     "gp": 30
-    },
-    "to": {
-     "season": "2026-2027",
-     "league": "QMJHL",
-     "feature": 0.066,
-     "gp": 31
-    },
-    "delta": 0.029
-   },
-   "nhlSample": null,
-   "nhlUsage": null,
-   "availability": {
-    "gp": 31,
-    "season": "2026-2027"
-   },
-   "rank": 15,
-   "score": 9.4,
-   "rankStart": 22,
-   "rankStartDate": "2026-10-06"
-  },
-  {
    "epId": "702620",
    "nhlId": 8485103,
    "name": "Fisher Scott",
@@ -5916,9 +5565,360 @@
     "gp": 20,
     "season": "2026-2027"
    },
-   "rank": 16,
+   "rank": 15,
    "score": 9.2,
    "rankStart": 28,
+   "rankStartDate": "2026-10-06"
+  },
+  {
+   "epId": "750559",
+   "nhlId": 8486324,
+   "name": "Myles Brosnan",
+   "slug": "myles-brosnan",
+   "group": "D",
+   "position": "D",
+   "birthDate": "2007-10-19",
+   "age": 18,
+   "height": "6'0\"",
+   "weight": 194,
+   "shoots": "R",
+   "catches": null,
+   "contract": null,
+   "rights": "unsigned",
+   "draft": {
+    "year": 2026,
+    "overall": 196,
+    "round": 7
+   },
+   "status": {
+    "prospect": true,
+    "rookieEligible": true,
+    "inWindow": true,
+    "window": "draft+0",
+    "draftYear": 2026,
+    "onNhlRoster": false
+   },
+   "scouting": null,
+   "currentLines": [
+    {
+     "league": "QMJHL",
+     "team": "Moncton Wildcats",
+     "gp": 32,
+     "g": 5,
+     "a": 13,
+     "pts": 18,
+     "pm": -13,
+     "pim": 18,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.113,
+     "status": "rostered"
+    }
+   ],
+   "lastLines": [
+    {
+     "league": "USHS-Prep",
+     "team": "Dexter Southfield School",
+     "gp": 30,
+     "g": 7,
+     "a": 44,
+     "pts": 51,
+     "pm": null,
+     "pim": null,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.028,
+     "status": "rostered"
+    },
+    {
+     "league": "18U AAA",
+     "team": "Brookline Whalers 18U AAA",
+     "gp": 18,
+     "g": 6,
+     "a": 10,
+     "pts": 16,
+     "pm": 0,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.031,
+     "status": "rostered"
+    },
+    {
+     "league": "BEAST 18U",
+     "team": "Brookline Whalers 18U AAA",
+     "gp": 3,
+     "g": 1,
+     "a": 1,
+     "pts": 2,
+     "pm": null,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": null,
+     "status": "rostered"
+    },
+    {
+     "league": "NTDP",
+     "team": "U.S. National U18 Team",
+     "gp": 2,
+     "g": 0,
+     "a": 0,
+     "pts": 0,
+     "pm": -1,
+     "pim": 2,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.121,
+     "status": "rostered"
+    },
+    {
+     "league": "USHL",
+     "team": "Sioux City Musketeers",
+     "gp": 2,
+     "g": 0,
+     "a": 0,
+     "pts": 0,
+     "pm": 0,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.143,
+     "status": "rostered"
+    }
+   ],
+   "seasons": [
+    {
+     "season": "2026-2027",
+     "lines": [
+      {
+       "league": "QMJHL",
+       "team": "Moncton Wildcats",
+       "gp": 32,
+       "g": 5,
+       "a": 13,
+       "pts": 18,
+       "pm": -13,
+       "pim": 18,
+       "gaa": null,
+       "svp": null,
+       "w": null,
+       "l": null,
+       "so": null,
+       "coef": 0.113,
+       "status": "rostered"
+      }
+     ]
+    }
+   ],
+   "anchor": {
+    "season": "2026-2027",
+    "league": "QMJHL",
+    "leagueSlug": "qmjhl",
+    "table": "QMJHL",
+    "coef": 0.113,
+    "team": "Moncton Wildcats",
+    "gp": 32,
+    "g": 5,
+    "a": 13,
+    "pts": 18,
+    "pgp": 0.562,
+    "lineGp": 32,
+    "nhle": 0.064,
+    "nhlePace": 5.4,
+    "lines": [
+     "QMJHL"
+    ],
+    "feature": 0.055,
+    "feature1": 0.064,
+    "featureSeasons": 2
+   },
+   "league": {
+    "name": "QMJHL",
+    "table": "QMJHL",
+    "coef": 0.113,
+    "source": "https://hockeystats.com/methodology/nhle (Patrick Bacon, Network NHLe, points)"
+   },
+   "performance": {
+    "last": null,
+    "current": {
+     "league": "qmjhl",
+     "season": "2026-2027",
+     "ageBucket": "U20",
+     "cohortN": 37,
+     "gp": 32,
+     "value": 0.5625,
+     "percentile": 75.7,
+     "percentileAllAges": 85.2,
+     "allAgesN": 903
+    }
+   },
+   "ceiling": {
+    "n": 50,
+    "expected": 10.5,
+    "median": 0.0,
+    "p75": 0.0,
+    "p90": 61.1,
+    "pRegular": 0.16,
+    "pTopLine": 0.06,
+    "pAboveAvg": 0.14,
+    "pElite": 0.02,
+    "poolN": 837,
+    "group": "D",
+    "age": 18,
+    "pickWeight": 1.0,
+    "tier": "replacement level",
+    "pCeiling": 0.16,
+    "featureBand": [
+     0.039,
+     0.07
+    ],
+    "examples": [
+     {
+      "name": "Radim Salda",
+      "year": 2018,
+      "pick": 206,
+      "league": "QMJHL",
+      "feature": 0.0553,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Jocktan Chainey",
+      "year": 2017,
+      "pick": 191,
+      "league": "QMJHL",
+      "feature": 0.0633,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Justin Hach\u00e9",
+      "year": 2012,
+      "pick": 208,
+      "league": "QMJHL",
+      "feature": 0.048,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Chaz Reddekopp",
+      "year": 2015,
+      "pick": 187,
+      "league": "WHL",
+      "feature": 0.0537,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Petter Hansson",
+      "year": 2015,
+      "pick": 202,
+      "league": "J20 SuperElit",
+      "feature": 0.0527,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Wyatt Kalynuk",
+      "year": 2017,
+      "pick": 196,
+      "league": "USHL",
+      "feature": 0.0517,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 26
+     },
+     {
+      "name": "Matt Brassard",
+      "year": 2017,
+      "pick": 188,
+      "league": "OHL",
+      "feature": 0.0563,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     },
+     {
+      "name": "Konrad Abeltshauser",
+      "year": 2010,
+      "pick": 163,
+      "league": "QMJHL",
+      "feature": 0.0517,
+      "peak": null,
+      "tier": "did not stick",
+      "nhlGp": 0
+     }
+    ]
+   },
+   "pedigree": {
+    "n": 380,
+    "expected": 7.0,
+    "median": 0.0,
+    "p75": 0.0,
+    "p90": 36.0,
+    "pRegular": 0.15,
+    "pTopLine": 0.03,
+    "pAboveAvg": 0.07,
+    "pElite": 0.01,
+    "band": "121-300",
+    "group": "D"
+   },
+   "blend": {
+    "w": 0.5,
+    "sinceDraft": 0,
+    "pedigreeExpected": 7.0,
+    "cohortExpected": 10.5,
+    "expected": 8.8,
+    "tier": "replacement level"
+   },
+   "trajectory": {
+    "from": {
+     "season": "2025-2026",
+     "league": "USHS-Prep",
+     "feature": 0.037,
+     "gp": 30
+    },
+    "to": {
+     "season": "2026-2027",
+     "league": "QMJHL",
+     "feature": 0.064,
+     "gp": 32
+    },
+    "delta": 0.027
+   },
+   "nhlSample": null,
+   "nhlUsage": null,
+   "availability": {
+    "gp": 32,
+    "season": "2026-2027"
+   },
+   "rank": 16,
+   "score": 8.8,
+   "rankStart": 22,
    "rankStartDate": "2026-10-06"
   },
   {
@@ -15108,11 +15108,11 @@
     {
      "league": "SHL",
      "team": "Malm\u00f6 Redhawks",
-     "gp": 22,
+     "gp": 23,
      "g": 1,
      "a": 2,
      "pts": 3,
-     "pm": 4,
+     "pm": 3,
      "pim": 14,
      "gaa": null,
      "svp": null,
@@ -15166,11 +15166,11 @@
       {
        "league": "SHL",
        "team": "Malm\u00f6 Redhawks",
-       "gp": 22,
+       "gp": 23,
        "g": 1,
        "a": 2,
        "pts": 3,
-       "pm": 4,
+       "pm": 3,
        "pim": 14,
        "gaa": null,
        "svp": null,
@@ -16439,15 +16439,15 @@
     {
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 4,
+     "gp": 5,
      "g": 0,
      "a": 0,
      "pts": null,
      "pm": null,
      "pim": 0,
-     "gaa": "1.47",
-     "svp": ".942",
-     "w": 2,
+     "gaa": "1.35",
+     "svp": ".946",
+     "w": 3,
      "l": 0,
      "so": 1,
      "coef": 1.0,
@@ -16514,15 +16514,15 @@
       {
        "league": "NHL",
        "team": "Detroit Red Wings",
-       "gp": 4,
+       "gp": 5,
        "g": 0,
        "a": 0,
        "pts": null,
        "pm": null,
        "pim": 0,
-       "gaa": "1.47",
-       "svp": ".942",
-       "w": 2,
+       "gaa": "1.35",
+       "svp": ".946",
+       "w": 3,
        "l": 0,
        "so": 1,
        "coef": 1.0,

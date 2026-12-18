@@ -31,12 +31,12 @@
   {
    "league": "OHL",
    "team": "Peterborough Petes",
-   "gp": 28,
+   "gp": 29,
    "g": 14,
-   "a": 20,
-   "pts": 34,
+   "a": 21,
+   "pts": 35,
    "pm": 9,
-   "pim": 28,
+   "pim": 30,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "OHL",
      "team": "Peterborough Petes",
-     "gp": 28,
+     "gp": 29,
      "g": 14,
-     "a": 20,
-     "pts": 34,
+     "a": 21,
+     "pts": 35,
      "pm": 9,
-     "pim": 28,
+     "pim": 30,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -96,19 +96,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Peterborough Petes",
-  "gp": 28,
+  "gp": 29,
   "g": 14,
-  "a": 20,
-  "pts": 34,
-  "pgp": 1.214,
-  "lineGp": 28,
-  "nhle": 0.175,
-  "nhlePace": 14.7,
+  "a": 21,
+  "pts": 35,
+  "pgp": 1.207,
+  "lineGp": 29,
+  "nhle": 0.174,
+  "nhlePace": 14.6,
   "lines": [
    "OHL"
   ],
-  "feature": 0.152,
-  "feature1": 0.175,
+  "feature": 0.1513,
+  "feature1": 0.174,
   "featureSeasons": 2
  },
  "league": {
@@ -134,8 +134,8 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 28,
-   "value": 1.2143,
+   "gp": 29,
+   "value": 1.2069,
    "percentile": 93.0,
    "percentileAllAges": 91.3,
    "allAgesN": 1875
@@ -143,12 +143,12 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 16.8,
+  "expected": 17.3,
   "median": 0.0,
   "p75": 37.0,
-  "p90": 62.4,
+  "p90": 74.5,
   "pRegular": 0.32,
-  "pTopLine": 0.08,
+  "pTopLine": 0.1,
   "pAboveAvg": 0.18,
   "pElite": 0.02,
   "poolN": 1362,
@@ -158,20 +158,10 @@
   "tier": "below average",
   "pCeiling": 0.3,
   "featureBand": [
-   0.132,
+   0.126,
    0.172
   ],
   "examples": [
-   {
-    "name": "Noah Gregor",
-    "year": 2016,
-    "pick": 111,
-    "league": "WHL",
-    "feature": 0.1557,
-    "peak": 36.1,
-    "tier": "below average",
-    "nhlGp": 330
-   },
    {
     "name": "Michal Tepl\u00fd",
     "year": 2019,
@@ -193,14 +183,14 @@
     "nhlGp": 232
    },
    {
-    "name": "Allan McShane",
-    "year": 2018,
-    "pick": 97,
-    "league": "OHL",
-    "feature": 0.1537,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "name": "Noah Gregor",
+    "year": 2016,
+    "pick": 111,
+    "league": "WHL",
+    "feature": 0.1557,
+    "peak": 36.1,
+    "tier": "below average",
+    "nhlGp": 330
    },
    {
     "name": "Matthew Strome",
@@ -223,21 +213,31 @@
     "nhlGp": 0
    },
    {
-    "name": "Maxim Shalunov",
-    "year": 2011,
-    "pick": 109,
-    "league": "MHL",
-    "feature": 0.1607,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Zach Stepan",
     "year": 2012,
     "pick": 112,
     "league": "USHL",
     "feature": 0.1447,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Adam Ruzicka",
+    "year": 2017,
+    "pick": 109,
+    "league": "OHL",
+    "feature": 0.1423,
+    "peak": 47.3,
+    "tier": "below average",
+    "nhlGp": 117
+   },
+   {
+    "name": "Allan McShane",
+    "year": 2018,
+    "pick": 97,
+    "league": "OHL",
+    "feature": 0.1537,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -261,8 +261,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 16.8,
-  "expected": 15.1,
+  "cohortExpected": 17.3,
+  "expected": 15.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -275,19 +275,19 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.175,
-   "gp": 28
+   "feature": 0.174,
+   "gp": 29
   },
-  "delta": 0.069
+  "delta": 0.068
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 28,
+  "gp": 29,
   "season": "2026-2027"
  },
  "rank": 11,
- "score": 15.1,
+ "score": 15.4,
  "rankStart": 18,
  "rankStartDate": "2026-10-06"
 }
