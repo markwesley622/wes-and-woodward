@@ -31,11 +31,11 @@
   {
    "league": "QMJHL",
    "team": "Moncton Wildcats",
-   "gp": 32,
+   "gp": 33,
    "g": 5,
-   "a": 13,
-   "pts": 18,
-   "pm": -13,
+   "a": 14,
+   "pts": 19,
+   "pm": -9,
    "pim": 18,
    "gaa": null,
    "svp": null,
@@ -140,11 +140,11 @@
     {
      "league": "QMJHL",
      "team": "Moncton Wildcats",
-     "gp": 32,
+     "gp": 33,
      "g": 5,
-     "a": 13,
-     "pts": 18,
-     "pm": -13,
+     "a": 14,
+     "pts": 19,
+     "pm": -9,
      "pim": 18,
      "gaa": null,
      "svp": null,
@@ -164,19 +164,19 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Moncton Wildcats",
-  "gp": 32,
+  "gp": 33,
   "g": 5,
-  "a": 13,
-  "pts": 18,
-  "pgp": 0.562,
-  "lineGp": 32,
-  "nhle": 0.064,
-  "nhlePace": 5.4,
+  "a": 14,
+  "pts": 19,
+  "pgp": 0.576,
+  "lineGp": 33,
+  "nhle": 0.065,
+  "nhlePace": 5.5,
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.055,
-  "feature1": 0.064,
+  "feature": 0.0557,
+  "feature1": 0.065,
   "featureSeasons": 2
  },
  "league": {
@@ -192,8 +192,8 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 37,
-   "gp": 32,
-   "value": 0.5625,
+   "gp": 33,
+   "value": 0.5758,
    "percentile": 75.7,
    "percentileAllAges": 85.2,
    "allAgesN": 903
@@ -201,20 +201,20 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 10.5,
+  "expected": 11.9,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 61.1,
-  "pRegular": 0.16,
-  "pTopLine": 0.06,
-  "pAboveAvg": 0.14,
+  "p90": 62.6,
+  "pRegular": 0.18,
+  "pTopLine": 0.08,
+  "pAboveAvg": 0.16,
   "pElite": 0.02,
   "poolN": 837,
   "group": "D",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.16,
+  "pCeiling": 0.18,
   "featureBand": [
    0.039,
    0.07
@@ -251,6 +251,26 @@
     "nhlGp": 0
    },
    {
+    "name": "Matt Brassard",
+    "year": 2017,
+    "pick": 188,
+    "league": "OHL",
+    "feature": 0.0563,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Olivier LeBlanc",
+    "year": 2014,
+    "pick": 197,
+    "league": "QMJHL",
+    "feature": 0.0663,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Chaz Reddekopp",
     "year": 2015,
     "pick": 187,
@@ -271,31 +291,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Wyatt Kalynuk",
-    "year": 2017,
-    "pick": 196,
-    "league": "USHL",
-    "feature": 0.0517,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 26
-   },
-   {
-    "name": "Matt Brassard",
-    "year": 2017,
-    "pick": 188,
-    "league": "OHL",
-    "feature": 0.0563,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Konrad Abeltshauser",
-    "year": 2010,
-    "pick": 163,
-    "league": "QMJHL",
-    "feature": 0.0517,
+    "name": "Henrik T\u00f6mmernes",
+    "year": 2011,
+    "pick": 210,
+    "league": "J20 SuperElit",
+    "feature": 0.057,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -319,8 +319,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 10.5,
-  "expected": 8.8,
+  "cohortExpected": 11.9,
+  "expected": 9.4,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -333,19 +333,19 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.064,
-   "gp": 32
+   "feature": 0.065,
+   "gp": 33
   },
-  "delta": 0.027
+  "delta": 0.028
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 32,
+  "gp": 33,
   "season": "2026-2027"
  },
- "rank": 16,
- "score": 8.8,
+ "rank": 15,
+ "score": 9.4,
  "rankStart": 22,
  "rankStartDate": "2026-10-06"
 }

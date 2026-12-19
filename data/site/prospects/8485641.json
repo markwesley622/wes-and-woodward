@@ -31,11 +31,11 @@
   {
    "league": "QMJHL",
    "team": "Cape Breton Eagles",
-   "gp": 18,
+   "gp": 19,
    "g": 1,
    "a": 4,
    "pts": 5,
-   "pm": 5,
+   "pm": 4,
    "pim": 22,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "QMJHL",
      "team": "Cape Breton Eagles",
-     "gp": 18,
+     "gp": 19,
      "g": 1,
      "a": 4,
      "pts": 5,
-     "pm": 5,
+     "pm": 4,
      "pim": 22,
      "gaa": null,
      "svp": null,
@@ -118,19 +118,19 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Cape Breton Eagles",
-  "gp": 18,
+  "gp": 19,
   "g": 1,
   "a": 4,
   "pts": 5,
-  "pgp": 0.278,
-  "lineGp": 18,
-  "nhle": 0.031,
-  "nhlePace": 2.6,
+  "pgp": 0.263,
+  "lineGp": 19,
+  "nhle": 0.03,
+  "nhlePace": 2.5,
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.0287,
-  "feature1": 0.031,
+  "feature": 0.028,
+  "feature1": 0.03,
   "featureSeasons": 2
  },
  "league": {
@@ -195,11 +195,41 @@
     "nhlGp": 0
    },
    {
+    "name": "Rasmus Rissanen",
+    "year": 2009,
+    "pick": 178,
+    "league": "WHL",
+    "feature": 0.0253,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 6
+   },
+   {
+    "name": "Reilly Webb",
+    "year": 2017,
+    "pick": 164,
+    "league": "OHL",
+    "feature": 0.0263,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
     "name": "Sebastian Owuya",
     "year": 2010,
     "pick": 169,
     "league": "ECHL",
     "feature": 0.0297,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Mark Shoemaker",
+    "year": 2016,
+    "pick": 180,
+    "league": "OHL",
+    "feature": 0.026,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -215,41 +245,11 @@
     "nhlGp": 1
    },
    {
-    "name": "Rasmus Rissanen",
-    "year": 2009,
-    "pick": 178,
-    "league": "WHL",
-    "feature": 0.0253,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 6
-   },
-   {
-    "name": "Kendall McFaull",
-    "year": 2010,
-    "pick": 155,
-    "league": "WHL",
-    "feature": 0.03,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Reilly Webb",
-    "year": 2017,
-    "pick": 164,
+    "name": "Patrick Sanvido",
+    "year": 2014,
+    "pick": 195,
     "league": "OHL",
-    "feature": 0.0263,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Mark Shoemaker",
-    "year": 2016,
-    "pick": 180,
-    "league": "OHL",
-    "feature": 0.026,
+    "feature": 0.0283,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -287,15 +287,15 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.031,
-   "gp": 18
+   "feature": 0.03,
+   "gp": 19
   },
-  "delta": 0.007
+  "delta": 0.006
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 18,
+  "gp": 19,
   "season": "2026-2027"
  },
  "rank": 30,

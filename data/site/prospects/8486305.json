@@ -31,11 +31,11 @@
   {
    "league": "OHL",
    "team": "Erie Otters",
-   "gp": 27,
+   "gp": 28,
    "g": 10,
    "a": 5,
    "pts": 15,
-   "pm": -8,
+   "pm": -9,
    "pim": 6,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "OHL",
      "team": "Erie Otters",
-     "gp": 27,
+     "gp": 28,
      "g": 10,
      "a": 5,
      "pts": 15,
-     "pm": -8,
+     "pm": -9,
      "pim": 6,
      "gaa": null,
      "svp": null,
@@ -164,19 +164,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Erie Otters",
-  "gp": 27,
+  "gp": 28,
   "g": 10,
   "a": 5,
   "pts": 15,
-  "pgp": 0.556,
-  "lineGp": 27,
-  "nhle": 0.08,
-  "nhlePace": 6.7,
+  "pgp": 0.536,
+  "lineGp": 28,
+  "nhle": 0.077,
+  "nhlePace": 6.5,
   "lines": [
    "OHL"
   ],
-  "feature": 0.0707,
-  "feature1": 0.08,
+  "feature": 0.0687,
+  "feature1": 0.077,
   "featureSeasons": 2
  },
  "league": {
@@ -192,29 +192,29 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 27,
-   "value": 0.5556,
-   "percentile": 58.1,
-   "percentileAllAges": 58.5,
+   "gp": 28,
+   "value": 0.5357,
+   "percentile": 53.5,
+   "percentileAllAges": 55.9,
    "allAgesN": 1875
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 6.0,
+  "expected": 8.1,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 26.5,
-  "pRegular": 0.18,
-  "pTopLine": 0.02,
-  "pAboveAvg": 0.06,
+  "p90": 31.0,
+  "pRegular": 0.22,
+  "pTopLine": 0.04,
+  "pAboveAvg": 0.08,
   "pElite": 0.0,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.18,
+  "pCeiling": 0.22,
   "featureBand": [
    0.058,
    0.083
@@ -241,14 +241,34 @@
     "nhlGp": 27
    },
    {
-    "name": "Drew Czerwonka",
-    "year": 2010,
-    "pick": 166,
-    "league": "WHL",
-    "feature": 0.0707,
+    "name": "Stephen Johnston",
+    "year": 2008,
+    "pick": 181,
+    "league": "OHL",
+    "feature": 0.067,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
+   },
+   {
+    "name": "Cam Darcy",
+    "year": 2014,
+    "pick": 185,
+    "league": "USHL",
+    "feature": 0.0677,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Eric Wellwood",
+    "year": 2009,
+    "pick": 172,
+    "league": "OHL",
+    "feature": 0.0647,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 31
    },
    {
     "name": "Roy Radke",
@@ -256,26 +276,6 @@
     "pick": 164,
     "league": "OHL",
     "feature": 0.07,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Avery Peterson",
-    "year": 2013,
-    "pick": 167,
-    "league": "USHL",
-    "feature": 0.073,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Stephen Johnston",
-    "year": 2008,
-    "pick": 181,
-    "league": "OHL",
-    "feature": 0.067,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -291,14 +291,14 @@
     "nhlGp": 27
    },
    {
-    "name": "Steven Lorentz",
-    "year": 2015,
-    "pick": 186,
-    "league": "OHL",
-    "feature": 0.0733,
-    "peak": 18.0,
-    "tier": "replacement level",
-    "nhlGp": 381
+    "name": "Kristians Pelss",
+    "year": 2010,
+    "pick": 181,
+    "league": "WHL",
+    "feature": 0.066,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -319,8 +319,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 6.0,
-  "expected": 6.8,
+  "cohortExpected": 8.1,
+  "expected": 7.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -333,19 +333,19 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.08,
-   "gp": 27
+   "feature": 0.077,
+   "gp": 28
   },
-  "delta": 0.028
+  "delta": 0.025
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 27,
+  "gp": 28,
   "season": "2026-2027"
  },
- "rank": 19,
- "score": 6.8,
+ "rank": 18,
+ "score": 7.8,
  "rankStart": 21,
  "rankStartDate": "2026-10-06"
 }

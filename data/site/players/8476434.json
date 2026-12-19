@@ -27,7 +27,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 18,
+  "gp": 19,
   "goals": null,
   "assists": null,
   "points": null,
@@ -38,59 +38,59 @@
   "toiPerGame": null,
   "ppPoints": null,
   "wins": 5,
-  "losses": 10,
+  "losses": 11,
   "otLosses": 1,
-  "gaa": 3.398899,
-  "savePct": 0.861183,
+  "gaa": 3.493881,
+  "savePct": 0.856098,
   "shutouts": 1
  },
  "score": {
-  "value": 22.7,
-  "low": 9.7,
-  "high": 44.4,
-  "gsax": -8.6,
-  "xGoals": 45.4,
-  "goals": 54.0,
-  "minutes": 953,
-  "pool": 56,
-  "rank": 50,
-  "percentile": 10.7,
-  "reliability": 0.39,
+  "value": 18.4,
+  "low": 7.7,
+  "high": 37.8,
+  "gsax": -10.9,
+  "xGoals": 48.1,
+  "goals": 59.0,
+  "minutes": 1013,
+  "pool": 57,
+  "rank": 54,
+  "percentile": 5.3,
+  "reliability": 0.4,
   "group": "goalies",
   "neighbors": [
    {
-    "rank": 48,
-    "name": "Spencer Knight",
-    "value": 29.9,
-    "gsax": -5.8,
+    "rank": 52,
+    "name": "Leevi Merilinen",
+    "value": 19.6,
+    "gsax": -10.3,
     "isMe": false
    },
    {
-    "rank": 49,
-    "name": "Darcy Kuemper",
-    "value": 23.4,
-    "gsax": -8.3,
+    "rank": 53,
+    "name": "Sebastian Cossa",
+    "value": 19.5,
+    "gsax": -10.3,
     "isMe": false
    },
    {
-    "rank": 50,
+    "rank": 54,
     "name": "John Gibson",
-    "value": 22.7,
-    "gsax": -8.6,
+    "value": 18.4,
+    "gsax": -10.9,
     "isMe": true
    },
    {
-    "rank": 51,
-    "name": "Jake Allen",
-    "value": 19.2,
-    "gsax": -10.2,
+    "rank": 55,
+    "name": "Lukas Dostal",
+    "value": 14.7,
+    "gsax": -12.9,
     "isMe": false
    },
    {
-    "rank": 52,
-    "name": "Leevi Merilinen",
-    "value": 19.0,
-    "gsax": -10.3,
+    "rank": 56,
+    "name": "Jordan Binnington",
+    "value": 11.5,
+    "gsax": -15.0,
     "isMe": false
    }
   ],
@@ -100,16 +100,16 @@
   "playerId": 8476434,
   "name": "John Gibson",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8476434.png",
-  "gamesPlayed": 18,
-  "gamesStarted": 17,
+  "gamesPlayed": 19,
+  "gamesStarted": 18,
   "wins": 5,
-  "losses": 10,
+  "losses": 11,
   "otLosses": 1,
-  "savePct": 0.861183,
-  "gaa": 3.398899,
+  "savePct": 0.856098,
+  "gaa": 3.493881,
   "shutouts": 1,
-  "gsax": -8.62,
-  "pctl_gsax": 10.7,
+  "gsax": -10.87,
+  "pctl_gsax": 5.3,
   "qualifiesForPercentiles": true
  },
  "gameLog": [
@@ -346,6 +346,19 @@
    "savePct": 0.818182,
    "shutout": 0,
    "toi": 32.2
+  },
+  {
+   "gameId": 2026020562,
+   "date": "2026-12-18",
+   "opponent": "PHI",
+   "home": false,
+   "started": 1,
+   "decision": "L",
+   "shotsAgainst": 21,
+   "goalsAgainst": 5,
+   "savePct": 0.761905,
+   "shutout": 0,
+   "toi": 60.0
   }
  ],
  "gameScore": null,
@@ -356,7 +369,7 @@
  "myComponents": null,
  "hsc": {},
  "note": null,
- "detGames": 18,
+ "detGames": 19,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -369,5 +382,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-18T09:53:33-08:00"
+ "updatedAt": "2026-12-19T05:37:47-08:00"
 }

@@ -31,7 +31,7 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 28,
+   "gp": 29,
    "g": 4,
    "a": 4,
    "pts": 8,
@@ -72,7 +72,7 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 28,
+     "gp": 29,
      "g": 4,
      "a": 4,
      "pts": 8,
@@ -230,19 +230,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 28,
+  "gp": 29,
   "g": 4,
   "a": 4,
   "pts": 8,
-  "pgp": 0.286,
-  "lineGp": 28,
-  "nhle": 0.111,
-  "nhlePace": 9.3,
+  "pgp": 0.276,
+  "lineGp": 29,
+  "nhle": 0.107,
+  "nhlePace": 9.0,
   "lines": [
    "AHL"
   ],
-  "feature": 0.137,
-  "feature1": 0.111,
+  "feature": 0.1343,
+  "feature1": 0.107,
   "featureSeasons": 2
  },
  "league": {
@@ -268,8 +268,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 28,
-   "value": 0.2857,
+   "gp": 29,
+   "value": 0.2759,
    "percentile": 48.8,
    "percentileAllAges": 38.0,
    "allAgesN": 642
@@ -277,11 +277,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 3.0,
+  "expected": 2.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 14.9,
-  "pRegular": 0.2,
+  "p90": 12.9,
+  "pRegular": 0.16,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -290,12 +290,42 @@
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.2,
+  "pCeiling": 0.16,
   "featureBand": [
    0.109,
-   0.16
+   0.156
   ],
   "examples": [
+   {
+    "name": "Kevin Sundher",
+    "year": 2010,
+    "pick": 75,
+    "league": "AHL",
+    "feature": 0.131,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Alexander Khovanov",
+    "year": 2018,
+    "pick": 86,
+    "league": "AHL",
+    "feature": 0.1337,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Stanislav Galiyev",
+    "year": 2010,
+    "pick": 86,
+    "league": "AHL",
+    "feature": 0.1333,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 26
+   },
    {
     "name": "Sampo Ranta",
     "year": 2018,
@@ -337,16 +367,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Kevin Sundher",
-    "year": 2010,
-    "pick": 75,
-    "league": "AHL",
-    "feature": 0.131,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Joonas N\u00e4ttinen",
     "year": 2009,
     "pick": 65,
@@ -355,26 +375,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 1
-   },
-   {
-    "name": "Alexander Khovanov",
-    "year": 2018,
-    "pick": 86,
-    "league": "AHL",
-    "feature": 0.1337,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Stanislav Galiyev",
-    "year": 2010,
-    "pick": 86,
-    "league": "AHL",
-    "feature": 0.1333,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 26
    }
   ]
  },
@@ -395,8 +395,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 3.0,
-  "expected": 4.3,
+  "cohortExpected": 2.3,
+  "expected": 3.7,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -409,19 +409,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.111,
-   "gp": 28
+   "feature": 0.107,
+   "gp": 29
   },
-  "delta": -0.078
+  "delta": -0.082
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 28,
+  "gp": 29,
   "season": "2026-2027"
  },
- "rank": 26,
- "score": 4.3,
+ "rank": 27,
+ "score": 3.7,
  "rankStart": 12,
  "rankStartDate": "2026-10-06"
 }
