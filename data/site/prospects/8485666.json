@@ -31,12 +31,12 @@
   {
    "league": "NCAA",
    "team": "Dartmouth College",
-   "gp": 12,
+   "gp": 13,
    "g": 3,
    "a": 1,
    "pts": 4,
-   "pm": 3,
-   "pim": 0,
+   "pm": 2,
+   "pim": 2,
    "gaa": null,
    "svp": null,
    "w": null,
@@ -72,12 +72,12 @@
     {
      "league": "NCAA",
      "team": "Dartmouth College",
-     "gp": 12,
+     "gp": 13,
      "g": 3,
      "a": 1,
      "pts": 4,
-     "pm": 3,
-     "pim": 0,
+     "pm": 2,
+     "pim": 2,
      "gaa": null,
      "svp": null,
      "w": null,
@@ -118,19 +118,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Dartmouth College",
-  "gp": 12,
+  "gp": 13,
   "g": 3,
   "a": 1,
   "pts": 4,
-  "pgp": 0.333,
-  "lineGp": 12,
-  "nhle": 0.065,
-  "nhlePace": 5.5,
+  "pgp": 0.308,
+  "lineGp": 13,
+  "nhle": 0.06,
+  "nhlePace": 5.0,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.051,
-  "feature1": 0.065,
+  "feature": 0.0477,
+  "feature1": 0.06,
   "featureSeasons": 2
  },
  "league": {
@@ -156,10 +156,10 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 56,
-   "gp": 12,
-   "value": 0.3333,
-   "percentile": 33.9,
-   "percentileAllAges": 36.2,
+   "gp": 13,
+   "value": 0.3077,
+   "percentile": 32.1,
+   "percentileAllAges": 36.0,
    "allAgesN": 2233
   }
  },
@@ -190,6 +190,16 @@
     "pick": 202,
     "league": "NCAA",
     "feature": 0.0477,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Riley Hughes",
+    "year": 2018,
+    "pick": 216,
+    "league": "NCAA",
+    "feature": 0.0447,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -235,31 +245,21 @@
     "nhlGp": 0
    },
    {
-    "name": "Dylan Sikura",
-    "year": 2014,
-    "pick": 178,
-    "league": "NCAA",
-    "feature": 0.0537,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 58
-   },
-   {
-    "name": "Riley Hughes",
+    "name": "Luke Loheit",
     "year": 2018,
-    "pick": 216,
+    "pick": 194,
     "league": "NCAA",
-    "feature": 0.0447,
+    "feature": 0.0383,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Patrick Johnson",
-    "year": 2008,
-    "pick": 206,
+    "name": "Christian Isackson",
+    "year": 2010,
+    "pick": 203,
     "league": "NCAA",
-    "feature": 0.06,
+    "feature": 0.036,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -297,15 +297,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.065,
-   "gp": 12
+   "feature": 0.06,
+   "gp": 13
   },
-  "delta": 0.042
+  "delta": 0.037
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 12,
+  "gp": 13,
   "season": "2026-2027"
  },
  "rank": 26,

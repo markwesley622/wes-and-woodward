@@ -75,8 +75,8 @@
    "onIceXgPct": 0.51,
    "onIceCorsiPct": 0.5,
    "ixgPer60": 0.825,
-   "pctl_onIceXgPct": 49.1,
-   "pctl_ixgPer60": 73.1,
+   "pctl_onIceXgPct": 47.6,
+   "pctl_ixgPer60": 72.9,
    "qualifiesForPercentiles": true
   }
  },
@@ -99,15 +99,15 @@
   }
  },
  "score": {
-  "value": 30.2,
-  "low": 21.0,
-  "high": 41.3,
+  "value": 30.0,
+  "low": 20.9,
+  "high": 41.0,
   "isolated": 28.3,
-  "production": 31.2,
+  "production": 30.9,
   "weightIsolated": 0.298,
   "sustainable": 34.0,
-  "results": 22.7,
-  "percentile": 19.7,
+  "results": 22.8,
+  "percentile": 19.2,
   "goalsBlended": -1.6,
   "goalsSustainable": -0.9,
   "goalsResults": -2.6,
@@ -121,11 +121,11 @@
    "results": 0.47
   },
   "k": {
-   "EVO": 1541,
-   "EVD": 1756,
-   "PPO": 2258,
-   "SHD": 5344,
-   "Pens": 1150
+   "EVO": 1540,
+   "EVD": 1754,
+   "PPO": 2260,
+   "SHD": 5318,
+   "Pens": 1152
   },
   "kGameScore": 293,
   "refToi": 1036,
@@ -134,13 +134,13 @@
    "EVO": 0.463,
    "EVD": 0.431,
    "PPO": 0.371,
-   "SHD": 0.199,
+   "SHD": 0.2,
    "Pens": 0.536
   },
   "reliability": 0.171,
   "reliabilityProduction": 0.573,
-  "pool": 702,
-  "minGp": 9,
+  "pool": 693,
+  "minGp": 10,
   "group": "skaters",
   "position": "F",
   "components": [
@@ -177,7 +177,7 @@
     "sustainable": -0.8,
     "results": -1.1,
     "shrink": 0.07,
-    "repeat": 0.199,
+    "repeat": 0.2,
     "counted": -0.9
    },
    {
@@ -210,70 +210,70 @@
    "CF/60": 2.19,
    "CA/60": 0.31
   },
-  "rank": 564,
+  "rank": 560,
   "neighbors": [
    {
-    "rank": 562,
-    "name": "Nico Myatovic",
-    "team": "ANA",
-    "gp": 9,
-    "pos": "L",
-    "value": 30.2,
-    "isolated": 41.5,
-    "production": 29.3,
-    "weight": 0.09,
-    "isMe": false
-   },
-   {
-    "rank": 563,
-    "name": "Sheldon Dries",
-    "team": "DET",
-    "gp": 16,
-    "pos": "C",
-    "value": 30.2,
-    "isolated": 40.0,
-    "production": 29.0,
-    "weight": 0.14,
-    "isMe": false
-   },
-   {
-    "rank": 564,
-    "name": "Michael Rasmussen",
-    "team": "DET",
-    "gp": 28,
-    "pos": "C",
-    "value": 30.2,
-    "isolated": 28.3,
-    "production": 31.2,
-    "weight": 0.3,
-    "isMe": true
-   },
-   {
-    "rank": 565,
+    "rank": 558,
     "name": "Frederick Gaudreau",
     "team": "SEA",
     "gp": 34,
     "pos": "C",
-    "value": 30.2,
+    "value": 30.0,
     "isolated": 30.8,
-    "production": 30.0,
+    "production": 29.7,
     "weight": 0.4,
     "isMe": false
    },
    {
-    "rank": 566,
+    "rank": 559,
+    "name": "Roger McQueen",
+    "team": "ANA",
+    "gp": 23,
+    "pos": "C",
+    "value": 30.0,
+    "isolated": 31.5,
+    "production": 29.8,
+    "weight": 0.23,
+    "isMe": false
+   },
+   {
+    "rank": 560,
+    "name": "Michael Rasmussen",
+    "team": "DET",
+    "gp": 28,
+    "pos": "C",
+    "value": 30.0,
+    "isolated": 28.3,
+    "production": 30.9,
+    "weight": 0.3,
+    "isMe": true
+   },
+   {
+    "rank": 561,
+    "name": "Eric Pohlkamp",
+    "team": "S.J",
+    "gp": 11,
+    "pos": "D",
+    "value": 30.0,
+    "isolated": 43.9,
+    "production": 27.9,
+    "weight": 0.16,
+    "isMe": false
+   },
+   {
+    "rank": 562,
     "name": "Carter Mazur",
     "team": "DET",
     "gp": 23,
     "pos": "L",
-    "value": 30.2,
+    "value": 29.9,
     "isolated": 30.2,
-    "production": 30.3,
+    "production": 30.1,
     "weight": 0.18,
     "isMe": false
    }
   ],
-  "method": "A 0-100 rating, not a percentile, positionless: 50 is the average NHL skater (9+ GP, forwards and defensemen together, the full-season gate of 20 GP scaled to the share of the schedule played so far) and each standard deviation is about 23 points. Two halves, each standardized over the same pool: isolated impact (Evolving-Hockey xGAR and GAR blended 60/40: EV offense, EV defense, power play, penalty kill, penalties) and production (season W&W game score, the same number as the game log). The isolated half carries 60% of the headline at a typical full-season workload (1036 minutes) and less before that, in proportion to its measured reliability at the player's minutes; production carries the rest. Nothing is regressed; the likely range is the 80% band from each half's reliability."
+  "method": "A 0-100 rating, not a percentile, positionless: 50 is the average NHL skater (10+ GP, forwards and defensemen together, the full-season gate of 20 GP scaled to the share of the schedule played so far) and each standard deviation is about 23 points. Two halves, each standardized over the same pool: isolated impact (Evolving-Hockey xGAR and GAR blended 60/40: EV offense, EV defense, power play, penalty kill, penalties) and production (season W&W game score, the same number as the game log). The isolated half carries 60% of the headline at a typical full-season workload (1036 minutes) and less before that, in proportion to its measured reliability at the player's minutes; production carries the rest. Nothing is regressed; the likely range is the 80% band from each half's reliability."
  },
  "standIn": null,
  "impact": [
@@ -294,16 +294,6 @@
    "off": 0.077,
    "def": 0.079,
    "toi": 549,
-   "det": false,
-   "me": false
-  },
-  {
-   "name": "Adam Beckman",
-   "team": "COL",
-   "pos": "L",
-   "off": -0.018,
-   "def": 0.025,
-   "toi": 89,
    "det": false,
    "me": false
   },
@@ -1298,16 +1288,6 @@
    "me": false
   },
   {
-   "name": "Brennan Othmann",
-   "team": "CGY",
-   "pos": "L",
-   "off": -0.037,
-   "def": 0.001,
-   "toi": 85,
-   "det": false,
-   "me": false
-  },
-  {
    "name": "Brent Burns",
    "team": "COL",
    "pos": "D",
@@ -2144,16 +2124,6 @@
    "off": -0.058,
    "def": -0.152,
    "toi": 557,
-   "det": false,
-   "me": false
-  },
-  {
-   "name": "Dominic James",
-   "team": "T.B",
-   "pos": "C",
-   "off": -0.097,
-   "def": -0.256,
-   "toi": 111,
    "det": false,
    "me": false
   },
@@ -3878,16 +3848,6 @@
    "me": false
   },
   {
-   "name": "Kevin Korchinski",
-   "team": "CHI",
-   "pos": "D",
-   "off": 0.031,
-   "def": -0.174,
-   "toi": 84,
-   "det": false,
-   "me": false
-  },
-  {
    "name": "Kevin Stenlund",
    "team": "UTA",
    "pos": "C",
@@ -5118,16 +5078,6 @@
    "me": false
   },
   {
-   "name": "Nico Myatovic",
-   "team": "ANA",
-   "pos": "L",
-   "off": -0.117,
-   "def": 0.018,
-   "toi": 99,
-   "det": false,
-   "me": false
-  },
-  {
    "name": "Nico Sturm",
    "team": "MIN",
    "pos": "C",
@@ -6088,16 +6038,6 @@
    "me": false
   },
   {
-   "name": "Sammy Blais",
-   "team": "OTT",
-   "pos": "L",
-   "off": -0.042,
-   "def": 0.092,
-   "toi": 67,
-   "det": false,
-   "me": false
-  },
-  {
    "name": "Samuel Girard",
    "team": "PIT",
    "pos": "D",
@@ -6448,16 +6388,6 @@
    "me": false
   },
   {
-   "name": "Taylor Makar",
-   "team": "COL",
-   "pos": "L",
-   "off": -0.031,
-   "def": -0.018,
-   "toi": 63,
-   "det": false,
-   "me": false
-  },
-  {
    "name": "Taylor Raddysh",
    "team": "NYR",
    "pos": "R",
@@ -6674,16 +6604,6 @@
    "off": -0.105,
    "def": -0.058,
    "toi": 511,
-   "det": false,
-   "me": false
-  },
-  {
-   "name": "Trey Taylor",
-   "team": "DAL",
-   "pos": "D",
-   "off": -0.077,
-   "def": 0.042,
-   "toi": 96,
    "det": false,
    "me": false
   },
@@ -6984,16 +6904,6 @@
    "off": 0.179,
    "def": 0.107,
    "toi": 541,
-   "det": false,
-   "me": false
-  },
-  {
-   "name": "Vinni Lettieri",
-   "team": "TOR",
-   "pos": "C",
-   "off": -0.142,
-   "def": -0.06,
-   "toi": 79,
    "det": false,
    "me": false
   },
@@ -7442,51 +7352,51 @@
  ],
  "comps": [
   {
+   "name": "Pius Suter",
+   "team": "STL",
+   "pos": "C",
+   "gp": 37,
+   "distance": 0.75,
+   "value": 33.6,
+   "goals": -0.7,
+   "components": {
+    "EVO": -1.2,
+    "EVD": 0.7,
+    "PPO": 0.2,
+    "SHD": -0.8,
+    "Pens": 0.3
+   }
+  },
+  {
    "name": "Kevin Stenlund",
    "team": "UTA",
    "pos": "C",
-   "gp": 37,
-   "distance": 0.79,
-   "value": 35.1,
+   "gp": 38,
+   "distance": 0.87,
+   "value": 35.2,
    "goals": -0.4,
    "components": {
-    "EVO": -1.3,
-    "EVD": 1.1,
+    "EVO": -1.4,
+    "EVD": 1.2,
     "PPO": 0.0,
-    "SHD": -1.1,
+    "SHD": -1.0,
     "Pens": 0.8
    }
   },
   {
-   "name": "Pius Suter",
-   "team": "STL",
+   "name": "Teddy Blueger",
+   "team": "TOR",
    "pos": "C",
-   "gp": 36,
-   "distance": 0.94,
-   "value": 35.7,
-   "goals": -0.3,
+   "gp": 37,
+   "distance": 1.02,
+   "value": 29.7,
+   "goals": -1.3,
    "components": {
-    "EVO": -1.0,
-    "EVD": 0.9,
-    "PPO": 0.2,
-    "SHD": -0.8,
-    "Pens": 0.2
-   }
-  },
-  {
-   "name": "Jean-Gabriel Pageau",
-   "team": "NYI",
-   "pos": "C",
-   "gp": 32,
-   "distance": 1.16,
-   "value": 31.4,
-   "goals": -1.0,
-   "components": {
-    "EVO": 0.7,
-    "EVD": -0.9,
-    "PPO": -0.1,
-    "SHD": -1.2,
-    "Pens": 0.5
+    "EVO": -0.1,
+    "EVD": -0.4,
+    "PPO": 0.0,
+    "SHD": -0.9,
+    "Pens": 0.0
    }
   }
  ],
@@ -8201,5 +8111,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-19T05:35:43-08:00"
+ "updatedAt": "2026-12-20T05:12:17-08:00"
 }

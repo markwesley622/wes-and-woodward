@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 30,
+   "gp": 31,
    "g": 8,
    "a": 8,
    "pts": 16,
-   "pm": 6,
+   "pm": 5,
    "pim": 15,
    "gaa": null,
    "svp": null,
@@ -89,11 +89,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 30,
+     "gp": 31,
      "g": 8,
      "a": 8,
      "pts": 16,
-     "pm": 6,
+     "pm": 5,
      "pim": 15,
      "gaa": null,
      "svp": null,
@@ -218,19 +218,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 30,
+  "gp": 31,
   "g": 8,
   "a": 8,
   "pts": 16,
-  "pgp": 0.533,
-  "lineGp": 30,
-  "nhle": 0.207,
-  "nhlePace": 17.4,
+  "pgp": 0.516,
+  "lineGp": 31,
+  "nhle": 0.201,
+  "nhlePace": 16.9,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1933,
-  "feature1": 0.207,
+  "feature": 0.1893,
+  "feature1": 0.201,
   "featureSeasons": 2
  },
  "league": {
@@ -256,8 +256,8 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 30,
-   "value": 0.5333,
+   "gp": 31,
+   "value": 0.5161,
    "percentile": 59.6,
    "percentileAllAges": 61.4,
    "allAgesN": 642
@@ -265,9 +265,9 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 13.1,
+  "expected": 13.9,
   "median": 0.0,
-  "p75": 16.0,
+  "p75": 16.2,
   "p90": 51.7,
   "pRegular": 0.38,
   "pTopLine": 0.04,
@@ -280,7 +280,7 @@
   "tier": "replacement level",
   "pCeiling": 0.38,
   "featureBand": [
-   0.165,
+   0.156,
    0.22
   ],
   "examples": [
@@ -305,16 +305,6 @@
     "nhlGp": 77
    },
    {
-    "name": "Maxime Sauv\u00e9",
-    "year": 2008,
-    "pick": 47,
-    "league": "AHL",
-    "feature": 0.197,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
     "name": "Teodors Blugers",
     "year": 2012,
     "pick": 52,
@@ -325,14 +315,14 @@
     "nhlGp": 456
    },
    {
-    "name": "Connor Brickley",
-    "year": 2010,
-    "pick": 50,
+    "name": "Maxime Sauv\u00e9",
+    "year": 2008,
+    "pick": 47,
     "league": "AHL",
-    "feature": 0.1953,
-    "peak": 21.8,
-    "tier": "replacement level",
-    "nhlGp": 81
+    "feature": 0.197,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
    },
    {
     "name": "Jason Dickinson",
@@ -345,24 +335,34 @@
     "nhlGp": 566
    },
    {
-    "name": "Nicklas Jensen",
-    "year": 2011,
-    "pick": 29,
+    "name": "Connor Brickley",
+    "year": 2010,
+    "pick": 50,
     "league": "AHL",
-    "feature": 0.198,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 31
+    "feature": 0.1953,
+    "peak": 21.8,
+    "tier": "replacement level",
+    "nhlGp": 81
    },
    {
-    "name": "Akil Thomas",
-    "year": 2018,
-    "pick": 51,
+    "name": "Curtis Hamilton",
+    "year": 2010,
+    "pick": 48,
     "league": "AHL",
-    "feature": 0.2013,
+    "feature": 0.1783,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 32
+    "nhlGp": 1
+   },
+   {
+    "name": "Adam Tambellini",
+    "year": 2013,
+    "pick": 65,
+    "league": "AHL",
+    "feature": 0.1867,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -383,8 +383,8 @@
   "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 13.1,
-  "expected": 14.4,
+  "cohortExpected": 13.9,
+  "expected": 15.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -397,19 +397,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.207,
-   "gp": 30
+   "feature": 0.201,
+   "gp": 31
   },
-  "delta": 0.041
+  "delta": 0.035
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 30,
+  "gp": 31,
   "season": "2026-2027"
  },
- "rank": 12,
- "score": 14.4,
+ "rank": 11,
+ "score": 15.1,
  "rankStart": 20,
  "rankStartDate": "2026-10-06"
 }

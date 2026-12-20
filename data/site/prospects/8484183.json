@@ -31,7 +31,7 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 30,
+   "gp": 31,
    "g": 10,
    "a": 12,
    "pts": 22,
@@ -89,7 +89,7 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 30,
+     "gp": 31,
      "g": 10,
      "a": 12,
      "pts": 22,
@@ -298,19 +298,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 30,
+  "gp": 31,
   "g": 10,
   "a": 12,
   "pts": 22,
-  "pgp": 0.733,
-  "lineGp": 30,
-  "nhle": 0.285,
-  "nhlePace": 23.9,
+  "pgp": 0.71,
+  "lineGp": 31,
+  "nhle": 0.276,
+  "nhlePace": 23.2,
   "lines": [
    "AHL"
   ],
-  "feature": 0.2667,
-  "feature1": 0.285,
+  "feature": 0.2607,
+  "feature1": 0.276,
   "featureSeasons": 2
  },
  "league": {
@@ -336,34 +336,44 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 30,
-   "value": 0.7333,
+   "gp": 31,
+   "value": 0.7097,
    "percentile": 78.0,
-   "percentileAllAges": 73.2,
+   "percentileAllAges": 72.4,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 21.0,
-  "median": 3.0,
-  "p75": 38.8,
-  "p90": 61.7,
-  "pRegular": 0.54,
-  "pTopLine": 0.08,
-  "pAboveAvg": 0.18,
+  "expected": 23.1,
+  "median": 6.0,
+  "p75": 47.3,
+  "p90": 83.6,
+  "pRegular": 0.56,
+  "pTopLine": 0.1,
+  "pAboveAvg": 0.22,
   "pElite": 0.06,
   "poolN": 1122,
   "group": "F",
   "age": 21,
   "pickWeight": 0.25,
   "tier": "below average",
-  "pCeiling": 0.34,
+  "pCeiling": 0.38,
   "featureBand": [
-   0.233,
-   0.302
+   0.225,
+   0.288
   ],
   "examples": [
+   {
+    "name": "Reilly Smith",
+    "year": 2009,
+    "pick": 69,
+    "league": "AHL",
+    "feature": 0.258,
+    "peak": 89.0,
+    "tier": "elite",
+    "nhlGp": 988
+   },
    {
     "name": "Vitaly Abramov",
     "year": 2016,
@@ -373,16 +383,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 5
-   },
-   {
-    "name": "Nikita Alexandrov",
-    "year": 2019,
-    "pick": 62,
-    "league": "AHL",
-    "feature": 0.2687,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 51
    },
    {
     "name": "David Gustafsson",
@@ -405,36 +405,6 @@
     "nhlGp": 832
    },
    {
-    "name": "Reilly Smith",
-    "year": 2009,
-    "pick": 69,
-    "league": "AHL",
-    "feature": 0.258,
-    "peak": 89.0,
-    "tier": "elite",
-    "nhlGp": 988
-   },
-   {
-    "name": "Peter Cehl\u00e1rik",
-    "year": 2013,
-    "pick": 90,
-    "league": "AHL",
-    "feature": 0.2687,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 40
-   },
-   {
-    "name": "Sven Andrighetto",
-    "year": 2013,
-    "pick": 86,
-    "league": "AHL",
-    "feature": 0.2717,
-    "peak": 49.5,
-    "tier": "below average",
-    "nhlGp": 216
-   },
-   {
     "name": "William Karlsson",
     "year": 2011,
     "pick": 53,
@@ -443,6 +413,36 @@
     "peak": 91.3,
     "tier": "elite",
     "nhlGp": 755
+   },
+   {
+    "name": "Nikita Alexandrov",
+    "year": 2019,
+    "pick": 62,
+    "league": "AHL",
+    "feature": 0.2687,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 51
+   },
+   {
+    "name": "Andr\u00e9 Petersson",
+    "year": 2008,
+    "pick": 109,
+    "league": "AHL",
+    "feature": 0.2603,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Patrik Puistola",
+    "year": 2019,
+    "pick": 73,
+    "league": "Liiga",
+    "feature": 0.259,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -463,8 +463,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 21.0,
-  "expected": 20.1,
+  "cohortExpected": 23.1,
+  "expected": 21.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -477,19 +477,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.285,
-   "gp": 30
+   "feature": 0.276,
+   "gp": 31
   },
-  "delta": 0.055
+  "delta": 0.046
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 30,
+  "gp": 31,
   "season": "2026-2027"
  },
- "rank": 10,
- "score": 20.1,
+ "rank": 9,
+ "score": 21.9,
  "rankStart": 9,
  "rankStartDate": "2026-10-06"
 }

@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 29,
+   "gp": 30,
    "g": 4,
    "a": 4,
    "pts": 8,
-   "pm": -4,
+   "pm": -3,
    "pim": 8,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 29,
+     "gp": 30,
      "g": 4,
      "a": 4,
      "pts": 8,
-     "pm": -4,
+     "pm": -3,
      "pim": 8,
      "gaa": null,
      "svp": null,
@@ -230,19 +230,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 29,
+  "gp": 30,
   "g": 4,
   "a": 4,
   "pts": 8,
-  "pgp": 0.276,
-  "lineGp": 29,
-  "nhle": 0.107,
-  "nhlePace": 9.0,
+  "pgp": 0.267,
+  "lineGp": 30,
+  "nhle": 0.104,
+  "nhlePace": 8.7,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1343,
-  "feature1": 0.107,
+  "feature": 0.1323,
+  "feature1": 0.104,
   "featureSeasons": 2
  },
  "league": {
@@ -268,8 +268,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 29,
-   "value": 0.2759,
+   "gp": 30,
+   "value": 0.2667,
    "percentile": 48.8,
    "percentileAllAges": 38.0,
    "allAgesN": 642
@@ -292,8 +292,8 @@
   "tier": "replacement level",
   "pCeiling": 0.16,
   "featureBand": [
-   0.109,
-   0.156
+   0.106,
+   0.155
   ],
   "examples": [
    {
@@ -307,6 +307,16 @@
     "nhlGp": 0
    },
    {
+    "name": "Stanislav Galiyev",
+    "year": 2010,
+    "pick": 86,
+    "league": "AHL",
+    "feature": 0.1333,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 26
+   },
+   {
     "name": "Alexander Khovanov",
     "year": 2018,
     "pick": 86,
@@ -317,14 +327,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Stanislav Galiyev",
-    "year": 2010,
-    "pick": 86,
+    "name": "Carsen Twarynski",
+    "year": 2016,
+    "pick": 82,
     "league": "AHL",
-    "feature": 0.1333,
+    "feature": 0.127,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 26
+    "nhlGp": 22
    },
    {
     "name": "Sampo Ranta",
@@ -347,6 +357,16 @@
     "nhlGp": 34
    },
    {
+    "name": "Jonas R\u00f8ndbjerg",
+    "year": 2017,
+    "pick": 65,
+    "league": "AHL",
+    "feature": 0.126,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 80
+   },
+   {
     "name": "Oskar B\u00e4ck",
     "year": 2018,
     "pick": 75,
@@ -355,26 +375,6 @@
     "peak": 12.9,
     "tier": "replacement level",
     "nhlGp": 148
-   },
-   {
-    "name": "Ryan Kujawinski",
-    "year": 2013,
-    "pick": 73,
-    "league": "AHL",
-    "feature": 0.1433,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Joonas N\u00e4ttinen",
-    "year": 2009,
-    "pick": 65,
-    "league": "AHL",
-    "feature": 0.1407,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
    }
   ]
  },
@@ -409,15 +409,15 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.107,
-   "gp": 29
+   "feature": 0.104,
+   "gp": 30
   },
-  "delta": -0.082
+  "delta": -0.085
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 29,
+  "gp": 30,
   "season": "2026-2027"
  },
  "rank": 27,

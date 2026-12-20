@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 27,
+   "gp": 28,
    "g": 8,
-   "a": 17,
-   "pts": 25,
-   "pm": 8,
+   "a": 16,
+   "pts": 24,
+   "pm": 7,
    "pim": 18,
    "gaa": null,
    "svp": null,
@@ -89,11 +89,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 27,
+     "gp": 28,
      "g": 8,
-     "a": 17,
-     "pts": 25,
-     "pm": 8,
+     "a": 16,
+     "pts": 24,
+     "pm": 7,
      "pim": 18,
      "gaa": null,
      "svp": null,
@@ -152,19 +152,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 27,
+  "gp": 28,
   "g": 8,
-  "a": 17,
-  "pts": 25,
-  "pgp": 0.926,
-  "lineGp": 27,
-  "nhle": 0.36,
-  "nhlePace": 30.2,
+  "a": 16,
+  "pts": 24,
+  "pgp": 0.857,
+  "lineGp": 28,
+  "nhle": 0.333,
+  "nhlePace": 28.0,
   "lines": [
    "AHL"
   ],
-  "feature": 0.3057,
-  "feature1": 0.36,
+  "feature": 0.2877,
+  "feature1": 0.333,
   "featureSeasons": 2
  },
  "league": {
@@ -190,44 +190,34 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 30,
-   "gp": 27,
-   "value": 0.9259,
+   "gp": 28,
+   "value": 0.8571,
    "percentile": 90.0,
-   "percentileAllAges": 84.9,
+   "percentileAllAges": 84.4,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 59.7,
+  "expected": 58.5,
   "median": 68.0,
   "p75": 89.1,
   "p90": 95.8,
-  "pRegular": 0.84,
-  "pTopLine": 0.46,
-  "pAboveAvg": 0.68,
-  "pElite": 0.28,
+  "pRegular": 0.8,
+  "pTopLine": 0.44,
+  "pAboveAvg": 0.7,
+  "pElite": 0.26,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "elite",
-  "pCeiling": 0.28,
+  "pCeiling": 0.26,
   "featureBand": [
-   0.209,
-   0.362
+   0.203,
+   0.358
   ],
   "examples": [
-   {
-    "name": "Filip Forsberg",
-    "year": 2012,
-    "pick": 11,
-    "league": "AHL",
-    "feature": 0.308,
-    "peak": 95.8,
-    "tier": "elite",
-    "nhlGp": 864
-   },
    {
     "name": "Kevin Fiala",
     "year": 2014,
@@ -239,14 +229,34 @@
     "nhlGp": 707
    },
    {
-    "name": "Kyle Connor",
-    "year": 2015,
-    "pick": 17,
+    "name": "Filip Forsberg",
+    "year": 2012,
+    "pick": 11,
     "league": "AHL",
-    "feature": 0.3253,
-    "peak": 98.0,
+    "feature": 0.308,
+    "peak": 95.8,
     "tier": "elite",
-    "nhlGp": 698
+    "nhlGp": 864
+   },
+   {
+    "name": "Christian Fischer",
+    "year": 2015,
+    "pick": 32,
+    "league": "AHL",
+    "feature": 0.2873,
+    "peak": 45.1,
+    "tier": "below average",
+    "nhlGp": 523
+   },
+   {
+    "name": "Zach Boychuk",
+    "year": 2008,
+    "pick": 14,
+    "league": "AHL",
+    "feature": 0.2497,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 127
    },
    {
     "name": "Connor McMichael",
@@ -259,26 +269,6 @@
     "nhlGp": 317
    },
    {
-    "name": "Martin Ne\u010das",
-    "year": 2017,
-    "pick": 12,
-    "league": "AHL",
-    "feature": 0.3387,
-    "peak": 98.3,
-    "tier": "elite",
-    "nhlGp": 521
-   },
-   {
-    "name": "Joel Armia",
-    "year": 2011,
-    "pick": 16,
-    "league": "SM-liiga",
-    "feature": 0.3253,
-    "peak": 56.8,
-    "tier": "above average",
-    "nhlGp": 655
-   },
-   {
     "name": "Marko Dano",
     "year": 2013,
     "pick": 27,
@@ -289,14 +279,24 @@
     "nhlGp": 141
    },
    {
-    "name": "Jakub Vr\u00e1na",
-    "year": 2014,
-    "pick": 13,
+    "name": "Kyle Connor",
+    "year": 2015,
+    "pick": 17,
     "league": "AHL",
-    "feature": 0.3493,
-    "peak": 82.0,
-    "tier": "top-line",
-    "nhlGp": 406
+    "feature": 0.3253,
+    "peak": 98.0,
+    "tier": "elite",
+    "nhlGp": 698
+   },
+   {
+    "name": "Arthur Kaliyev",
+    "year": 2019,
+    "pick": 33,
+    "league": "AHL",
+    "feature": 0.296,
+    "peak": 52.7,
+    "tier": "above average",
+    "nhlGp": 204
    }
   ]
  },
@@ -317,8 +317,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 65.9,
-  "cohortExpected": 59.7,
-  "expected": 61.3,
+  "cohortExpected": 58.5,
+  "expected": 60.4,
   "tier": "above average"
  },
  "trajectory": {
@@ -331,19 +331,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.36,
-   "gp": 27
+   "feature": 0.333,
+   "gp": 28
   },
-  "delta": 0.163
+  "delta": 0.136
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 27,
+  "gp": 28,
   "season": "2026-2027"
  },
  "rank": 1,
- "score": 61.3,
+ "score": 60.4,
  "rankStart": 1,
  "rankStartDate": "2026-10-06"
 }

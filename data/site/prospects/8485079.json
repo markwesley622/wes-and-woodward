@@ -48,7 +48,7 @@
   {
    "league": "SHL",
    "team": "Bryn\u00e4s IF",
-   "gp": 5,
+   "gp": 6,
    "g": 0,
    "a": 1,
    "pts": 1,
@@ -123,7 +123,7 @@
     {
      "league": "SHL",
      "team": "Bryn\u00e4s IF",
-     "gp": 5,
+     "gp": 6,
      "g": 0,
      "a": 1,
      "pts": 1,
@@ -225,20 +225,20 @@
   "table": "Allsvenskan",
   "coef": 0.351,
   "team": "Almtuna IS",
-  "gp": 33,
+  "gp": 34,
   "g": 5,
   "a": 10,
   "pts": 15,
   "pgp": 0.536,
   "lineGp": 28,
-  "nhle": 0.177,
-  "nhlePace": 14.9,
+  "nhle": 0.171,
+  "nhlePace": 14.4,
   "lines": [
    "SHL",
    "HockeyAllsvenskan"
   ],
-  "feature": 0.1497,
-  "feature1": 0.177,
+  "feature": 0.1457,
+  "feature1": 0.171,
   "featureSeasons": 2
  },
  "league": {
@@ -273,11 +273,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 8.2,
+  "expected": 8.3,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 23.2,
-  "pRegular": 0.18,
+  "p90": 33.4,
+  "pRegular": 0.16,
   "pTopLine": 0.08,
   "pAboveAvg": 0.08,
   "pElite": 0.02,
@@ -286,10 +286,10 @@
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.18,
+  "pCeiling": 0.16,
   "featureBand": [
-   0.125,
-   0.176
+   0.118,
+   0.167
   ],
   "examples": [
    {
@@ -301,26 +301,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Matej Stransky",
-    "year": 2011,
-    "pick": 165,
-    "league": "AHL",
-    "feature": 0.1473,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Eric Wellwood",
-    "year": 2009,
-    "pick": 172,
-    "league": "AHL",
-    "feature": 0.1543,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 31
    },
    {
     "name": "Yegor Serdyuk",
@@ -338,6 +318,16 @@
     "pick": 189,
     "league": "HockeyAllsvenskan",
     "feature": 0.1377,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Matej Stransky",
+    "year": 2011,
+    "pick": 165,
+    "league": "AHL",
+    "feature": 0.1473,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -363,14 +353,24 @@
     "nhlGp": 0
    },
    {
-    "name": "Tim Gettinger",
-    "year": 2016,
-    "pick": 141,
+    "name": "Daniel Audette",
+    "year": 2014,
+    "pick": 147,
     "league": "AHL",
-    "feature": 0.153,
+    "feature": 0.1437,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 16
+    "nhlGp": 0
+   },
+   {
+    "name": "Calvin Th\u00fcrkauf",
+    "year": 2016,
+    "pick": 185,
+    "league": "AHL",
+    "feature": 0.1397,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 3
    }
   ]
  },
@@ -391,8 +391,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 8.2,
-  "expected": 8.1,
+  "cohortExpected": 8.3,
+  "expected": 8.2,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -405,10 +405,10 @@
   "to": {
    "season": "2026-2027",
    "league": "HockeyAllsvenskan",
-   "feature": 0.177,
+   "feature": 0.171,
    "gp": 28
   },
-  "delta": 0.082
+  "delta": 0.076
  },
  "nhlSample": null,
  "nhlUsage": null,
@@ -417,7 +417,7 @@
   "season": "2026-2027"
  },
  "rank": 17,
- "score": 8.1,
+ "score": 8.2,
  "rankStart": 27,
  "rankStartDate": "2026-10-06"
 }
