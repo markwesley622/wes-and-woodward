@@ -75,8 +75,8 @@
    "onIceXgPct": 0.48,
    "onIceCorsiPct": 0.5,
    "ixgPer60": 0.132,
-   "pctl_onIceXgPct": 34.3,
-   "pctl_ixgPer60": 24.3,
+   "pctl_onIceXgPct": 34.1,
+   "pctl_ixgPer60": 25.4,
    "qualifiesForPercentiles": true
   }
  },
@@ -86,15 +86,15 @@
    "percentile": 11
   },
   "Offense": {
-   "value": -1.7,
-   "percentile": 27
+   "value": -1.6,
+   "percentile": 28
   },
   "Defense": {
-   "value": -3.1,
+   "value": -3.2,
    "percentile": 3
   },
   "Net": {
-   "value": -4.7,
+   "value": -4.8,
    "percentile": 4
   }
  },
@@ -107,7 +107,7 @@
   "weightIsolated": 0.463,
   "sustainable": 31.3,
   "results": 22.8,
-  "percentile": 7.8,
+  "percentile": 7.9,
   "goalsBlended": -1.9,
   "goalsSustainable": -1.4,
   "goalsResults": -2.6,
@@ -210,8 +210,20 @@
    "CF/60": 1.2,
    "CA/60": 3.3
   },
-  "rank": 639,
+  "rank": 638,
   "neighbors": [
+   {
+    "rank": 636,
+    "name": "Nino Niederreiter",
+    "team": "WPG",
+    "gp": 12,
+    "pos": "R",
+    "value": 24.9,
+    "isolated": 29.1,
+    "production": 24.7,
+    "weight": 0.11,
+    "isMe": false
+   },
    {
     "rank": 637,
     "name": "Joel Hanley",
@@ -226,18 +238,6 @@
    },
    {
     "rank": 638,
-    "name": "Tyler Seguin",
-    "team": "DAL",
-    "gp": 33,
-    "pos": "C",
-    "value": 24.6,
-    "isolated": 12.6,
-    "production": 34.6,
-    "weight": 0.35,
-    "isMe": false
-   },
-   {
-    "rank": 639,
     "name": "Ben Chiarot",
     "team": "DET",
     "gp": 35,
@@ -249,27 +249,27 @@
     "isMe": true
    },
    {
-    "rank": 640,
-    "name": "Kyle Burroughs",
+    "rank": 639,
+    "name": "Tyler Seguin",
     "team": "DAL",
-    "gp": 16,
-    "pos": "D",
-    "value": 24.6,
-    "isolated": 30.4,
-    "production": 23.9,
-    "weight": 0.17,
+    "gp": 33,
+    "pos": "C",
+    "value": 24.5,
+    "isolated": 12.6,
+    "production": 34.4,
+    "weight": 0.35,
     "isMe": false
    },
    {
-    "rank": 641,
-    "name": "Nicolas Deslauriers",
-    "team": "CAR",
-    "gp": 18,
-    "pos": "L",
+    "rank": 640,
+    "name": "Daemon Hunt",
+    "team": "MIN",
+    "gp": 11,
+    "pos": "D",
     "value": 24.5,
-    "isolated": 22.6,
-    "production": 25.2,
-    "weight": 0.14,
+    "isolated": 37.6,
+    "production": 24.9,
+    "weight": 0.13,
     "isMe": false
    }
   ],
@@ -8369,5 +8369,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:13:02-08:00"
+ "updatedAt": "2026-12-21T07:59:23-08:00"
 }

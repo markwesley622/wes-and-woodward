@@ -31,7 +31,7 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 30,
+   "gp": 31,
    "g": 4,
    "a": 4,
    "pts": 8,
@@ -72,7 +72,7 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 30,
+     "gp": 31,
      "g": 4,
      "a": 4,
      "pts": 8,
@@ -230,19 +230,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 30,
+  "gp": 31,
   "g": 4,
   "a": 4,
   "pts": 8,
-  "pgp": 0.267,
-  "lineGp": 30,
-  "nhle": 0.104,
-  "nhlePace": 8.7,
+  "pgp": 0.258,
+  "lineGp": 31,
+  "nhle": 0.1,
+  "nhlePace": 8.4,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1323,
-  "feature1": 0.104,
+  "feature": 0.1297,
+  "feature1": 0.1,
   "featureSeasons": 2
  },
  "league": {
@@ -268,8 +268,8 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 41,
-   "gp": 30,
-   "value": 0.2667,
+   "gp": 31,
+   "value": 0.2581,
    "percentile": 48.8,
    "percentileAllAges": 38.0,
    "allAgesN": 642
@@ -277,11 +277,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 2.3,
+  "expected": 1.6,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 12.9,
-  "pRegular": 0.16,
+  "p90": 10.8,
+  "pRegular": 0.12,
   "pTopLine": 0.0,
   "pAboveAvg": 0.0,
   "pElite": 0.0,
@@ -290,10 +290,10 @@
   "age": 21,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.16,
+  "pCeiling": 0.12,
   "featureBand": [
-   0.106,
-   0.155
+   0.102,
+   0.154
   ],
   "examples": [
    {
@@ -302,26 +302,6 @@
     "pick": 75,
     "league": "AHL",
     "feature": 0.131,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Stanislav Galiyev",
-    "year": 2010,
-    "pick": 86,
-    "league": "AHL",
-    "feature": 0.1333,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 26
-   },
-   {
-    "name": "Alexander Khovanov",
-    "year": 2018,
-    "pick": 86,
-    "league": "AHL",
-    "feature": 0.1337,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -337,26 +317,6 @@
     "nhlGp": 22
    },
    {
-    "name": "Sampo Ranta",
-    "year": 2018,
-    "pick": 78,
-    "league": "AHL",
-    "feature": 0.14,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 16
-   },
-   {
-    "name": "Yevgeni Grachyov",
-    "year": 2008,
-    "pick": 75,
-    "league": "AHL",
-    "feature": 0.1413,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 34
-   },
-   {
     "name": "Jonas R\u00f8ndbjerg",
     "year": 2017,
     "pick": 65,
@@ -367,14 +327,54 @@
     "nhlGp": 80
    },
    {
-    "name": "Oskar B\u00e4ck",
-    "year": 2018,
-    "pick": 75,
+    "name": "Logan Shaw",
+    "year": 2011,
+    "pick": 76,
     "league": "AHL",
-    "feature": 0.142,
+    "feature": 0.123,
     "peak": 12.9,
     "tier": "replacement level",
-    "nhlGp": 148
+    "nhlGp": 232
+   },
+   {
+    "name": "Stanislav Galiyev",
+    "year": 2010,
+    "pick": 86,
+    "league": "AHL",
+    "feature": 0.1333,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 26
+   },
+   {
+    "name": "Luke Henman",
+    "year": 2018,
+    "pick": 96,
+    "league": "AHL",
+    "feature": 0.13,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Alexander Khovanov",
+    "year": 2018,
+    "pick": 86,
+    "league": "AHL",
+    "feature": 0.1337,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Alex Beaucage",
+    "year": 2019,
+    "pick": 78,
+    "league": "AHL",
+    "feature": 0.121,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -395,8 +395,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 2.3,
-  "expected": 3.7,
+  "cohortExpected": 1.6,
+  "expected": 3.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -409,19 +409,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.104,
-   "gp": 30
+   "feature": 0.1,
+   "gp": 31
   },
-  "delta": -0.085
+  "delta": -0.089
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 30,
+  "gp": 31,
   "season": "2026-2027"
  },
  "rank": 27,
- "score": 3.7,
+ "score": 3.1,
  "rankStart": 12,
  "rankStartDate": "2026-10-06"
 }

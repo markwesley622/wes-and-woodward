@@ -51,11 +51,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 14,
+   "gp": 15,
    "goals": 10,
    "assists": 4,
    "points": 14,
-   "plusMinus": 1,
+   "plusMinus": 0,
    "pim": 8
   }
  ],
@@ -79,15 +79,15 @@
    "onIceXgPct": 0.46,
    "onIceCorsiPct": 0.45,
    "ixgPer60": 0.64,
-   "pctl_onIceXgPct": 21.8,
-   "pctl_ixgPer60": 32.5,
+   "pctl_onIceXgPct": 20.7,
+   "pctl_ixgPer60": 31.7,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
    "value": 0.04,
-   "percentile": 31
+   "percentile": 30
   },
   "Offense": {
    "value": -2.4,
@@ -98,20 +98,20 @@
    "percentile": 59
   },
   "Net": {
-   "value": -2.3,
+   "value": -2.4,
    "percentile": 23
   }
  },
  "score": {
-  "value": 30.0,
+  "value": 29.9,
   "low": 19.8,
-  "high": 42.7,
+  "high": 42.6,
   "isolated": 40.1,
-  "production": 28.7,
+  "production": 28.6,
   "weightIsolated": 0.139,
   "sustainable": 40.8,
   "results": 40.7,
-  "percentile": 19.6,
+  "percentile": 18.9,
   "goalsBlended": 0.4,
   "goalsSustainable": 0.3,
   "goalsResults": 0.5,
@@ -214,66 +214,66 @@
    "CF/60": -1.39,
    "CA/60": 0.28
   },
-  "rank": 557,
+  "rank": 562,
   "neighbors": [
    {
-    "rank": 555,
+    "rank": 560,
+    "name": "Isac Lundestrom",
+    "team": "CBJ",
+    "gp": 14,
+    "pos": "C",
+    "value": 30.1,
+    "isolated": 37.7,
+    "production": 29.5,
+    "weight": 0.1,
+    "isMe": false
+   },
+   {
+    "rank": 561,
     "name": "Dmitri Voronkov",
     "team": "CBJ",
     "gp": 22,
     "pos": "L",
-    "value": 30.1,
+    "value": 30.0,
     "isolated": 24.8,
-    "production": 31.6,
+    "production": 31.5,
     "weight": 0.19,
     "isMe": false
    },
    {
-    "rank": 556,
-    "name": "Kirby Dach",
-    "team": "DET",
-    "gp": 12,
-    "pos": "C",
-    "value": 30.0,
-    "isolated": 41.3,
-    "production": 31.4,
-    "weight": 0.14,
-    "isMe": false
-   },
-   {
-    "rank": 557,
+    "rank": 562,
     "name": "Sheldon Dries",
     "team": "DET",
     "gp": 16,
     "pos": "C",
-    "value": 30.0,
+    "value": 29.9,
     "isolated": 40.1,
-    "production": 28.7,
+    "production": 28.6,
     "weight": 0.14,
     "isMe": true
    },
    {
-    "rank": 558,
-    "name": "Frederick Gaudreau",
-    "team": "SEA",
-    "gp": 34,
-    "pos": "C",
-    "value": 30.0,
-    "isolated": 30.8,
-    "production": 29.7,
-    "weight": 0.4,
-    "isMe": false
-   },
-   {
-    "rank": 559,
+    "rank": 563,
     "name": "Roger McQueen",
     "team": "ANA",
     "gp": 23,
     "pos": "C",
-    "value": 30.0,
+    "value": 29.9,
     "isolated": 31.5,
-    "production": 29.8,
+    "production": 29.7,
     "weight": 0.23,
+    "isMe": false
+   },
+   {
+    "rank": 564,
+    "name": "Eric Pohlkamp",
+    "team": "S.J",
+    "gp": 11,
+    "pos": "D",
+    "value": 29.9,
+    "isolated": 43.9,
+    "production": 27.8,
+    "weight": 0.16,
     "isMe": false
    }
   ],
@@ -7812,5 +7812,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-20T05:10:58-08:00"
+ "updatedAt": "2026-12-21T06:37:44-08:00"
 }

@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 35,
+  "gp": 36,
   "goals": 1,
-  "assists": 19,
-  "points": 20,
-  "plusMinus": -11,
+  "assists": 20,
+  "points": 21,
+  "plusMinus": -9,
   "pim": 19,
-  "shots": 79,
-  "shootingPct": 0.012658,
-  "toiPerGame": "25:43",
+  "shots": 81,
+  "shootingPct": 0.012346,
+  "toiPerGame": "25:34",
   "ppPoints": 6,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 35,
+   "gp": 36,
    "goals": 1,
-   "assists": 19,
-   "points": 20,
-   "plusMinus": -11,
+   "assists": 20,
+   "points": 21,
+   "plusMinus": -9,
    "pim": 19
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Moritz Seider",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png",
-  "gamesPlayed": 35,
+  "gamesPlayed": 36,
   "goals": 1,
-  "assists": 19,
-  "points": 20,
-  "shots": 79,
-  "shootingPct": 0.012658,
-  "toiPerGame": 1542.9,
-  "ixG": 3.64,
-  "goalsAboveExpected": -2.64,
-  "gameScore": 23.88,
+  "assists": 20,
+  "points": 21,
+  "shots": 81,
+  "shootingPct": 0.012346,
+  "toiPerGame": 1534.2,
+  "ixG": 3.67,
+  "goalsAboveExpected": -2.67,
+  "gameScore": 25.57,
   "fiveOnFive": {
-   "icetimeMinutes": 676.0,
+   "icetimeMinutes": 692.2,
    "onIceXgPct": 0.48,
    "onIceCorsiPct": 0.53,
    "ixgPer60": 0.131,
-   "pctl_onIceXgPct": 34.3,
-   "pctl_ixgPer60": 23.8,
+   "pctl_onIceXgPct": 34.1,
+   "pctl_ixgPer60": 23.2,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.22,
-   "percentile": 43
+   "value": 0.3,
+   "percentile": 49
   },
   "Offense": {
-   "value": -0.5,
-   "percentile": 56
+   "value": -0.2,
+   "percentile": 62
   },
   "Defense": {
-   "value": -0.1,
-   "percentile": 55
+   "value": 0.4,
+   "percentile": 67
   },
   "Net": {
-   "value": -0.5,
-   "percentile": 57
+   "value": 0.2,
+   "percentile": 64
   }
  },
  "score": {
-  "value": 51.0,
-  "low": 40.4,
-  "high": 61.4,
+  "value": 52.8,
+  "low": 42.2,
+  "high": 63.1,
   "isolated": 47.3,
-  "production": 54.0,
+  "production": 57.8,
   "weightIsolated": 0.548,
   "sustainable": 44.3,
   "results": 52.8,
-  "percentile": 59.9,
+  "percentile": 62.9,
   "goalsBlended": 1.5,
   "goalsSustainable": 0.9,
   "goalsResults": 2.3,
-  "gameScore": 15.84,
+  "gameScore": 18.26,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": 1.07,
    "CA/60": -1.69
   },
-  "rank": 278,
+  "rank": 257,
   "neighbors": [
    {
-    "rank": 276,
-    "name": "Phillip Danault",
-    "team": "MTL",
-    "gp": 37,
-    "pos": "C",
-    "value": 51.0,
-    "isolated": 47.4,
-    "production": 52.5,
-    "weight": 0.42,
+    "rank": 255,
+    "name": "Danila Yurov",
+    "team": "MIN",
+    "gp": 32,
+    "pos": "R",
+    "value": 53.0,
+    "isolated": 54.9,
+    "production": 50.8,
+    "weight": 0.35,
     "isMe": false
    },
    {
-    "rank": 277,
-    "name": "Jiri Kulich",
-    "team": "BUF",
-    "gp": 27,
-    "pos": "C",
-    "value": 51.0,
-    "isolated": 52.0,
-    "production": 49.6,
-    "weight": 0.31,
+    "rank": 256,
+    "name": "Ian Moore",
+    "team": "ANA",
+    "gp": 17,
+    "pos": "D",
+    "value": 52.8,
+    "isolated": 75.4,
+    "production": 43.6,
+    "weight": 0.25,
     "isMe": false
    },
    {
-    "rank": 278,
+    "rank": 257,
     "name": "Moritz Seider",
     "team": "DET",
     "gp": 35,
     "pos": "D",
-    "value": 51.0,
+    "value": 52.8,
     "isolated": 47.3,
-    "production": 54.0,
+    "production": 57.8,
     "weight": 0.55,
     "isMe": true
    },
    {
-    "rank": 279,
-    "name": "Peyton Krebs",
-    "team": "BUF",
+    "rank": 258,
+    "name": "Jalen Chatfield",
+    "team": "CAR",
     "gp": 35,
-    "pos": "C",
-    "value": 50.9,
-    "isolated": 44.9,
-    "production": 53.4,
-    "weight": 0.37,
+    "pos": "D",
+    "value": 52.8,
+    "isolated": 48.4,
+    "production": 55.3,
+    "weight": 0.47,
     "isMe": false
    },
    {
-    "rank": 280,
-    "name": "Pavel Buchnevich",
-    "team": "STL",
-    "gp": 32,
-    "pos": "L",
-    "value": 50.7,
-    "isolated": 44.9,
-    "production": 53.4,
-    "weight": 0.39,
+    "rank": 259,
+    "name": "Tyler Kleven",
+    "team": "OTT",
+    "gp": 36,
+    "pos": "D",
+    "value": 52.8,
+    "isolated": 51.7,
+    "production": 52.3,
+    "weight": 0.44,
     "isMe": false
    }
   ],
@@ -8217,12 +8217,36 @@
     "moneypuck": 1.25,
     "hockeystatcards": -1.56
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 1,
+   "points": 1,
+   "plusMinus": 2,
+   "shots": 2,
+   "pim": 0,
+   "toi": 20.5,
+   "ixg": 0.03,
+   "xgf": 0.64,
+   "xga": 0.22,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 3.0,
+   "gameScore": 2.42,
+   "gameScoreParts": {
+    "moneypuck": 1.7,
+    "hockeystatcards": 3.15
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.45,
-  "games": 35,
+  "average": 0.51,
+  "games": 36,
   "best": {
    "date": "2026-10-09",
    "opponent": "SEA",
@@ -8233,10 +8257,10 @@
    "opponent": "BOS",
    "value": -2.08
   },
-  "above2": 5,
+  "above2": 6,
   "below0": 15
  },
- "detGames": 35,
+ "detGames": 36,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8249,5 +8273,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:14:12-08:00"
+ "updatedAt": "2026-12-21T08:18:31-08:00"
 }

@@ -26,16 +26,16 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 34,
+  "gp": 35,
   "goals": 2,
-  "assists": 8,
-  "points": 10,
+  "assists": 10,
+  "points": 12,
   "plusMinus": -5,
   "pim": 14,
   "shots": 23,
   "shootingPct": 0.086957,
   "toiPerGame": "11:42",
-  "ppPoints": 2,
+  "ppPoints": 4,
   "wins": null,
   "losses": null,
   "otLosses": null,
@@ -57,10 +57,10 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 12,
+   "gp": 13,
    "goals": 0,
-   "assists": 2,
-   "points": 2,
+   "assists": 4,
+   "points": 4,
    "plusMinus": -4,
    "pim": 4
   }
@@ -70,58 +70,58 @@
   "name": "Kirby Dach",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481523.png",
-  "gamesPlayed": 12,
+  "gamesPlayed": 13,
   "goals": 0,
-  "assists": 2,
-  "points": 2,
+  "assists": 4,
+  "points": 4,
   "shots": 4,
   "shootingPct": 0.0,
-  "toiPerGame": 800.4,
-  "ixG": 4.39,
-  "goalsAboveExpected": -4.39,
-  "gameScore": 4.98,
+  "toiPerGame": 788.8,
+  "ixG": 4.41,
+  "goalsAboveExpected": -4.41,
+  "gameScore": 6.09,
   "fiveOnFive": {
-   "icetimeMinutes": 373.6,
-   "onIceXgPct": 0.44,
+   "icetimeMinutes": 383.5,
+   "onIceXgPct": 0.43,
    "onIceCorsiPct": 0.45,
-   "ixgPer60": 0.557,
-   "pctl_onIceXgPct": 12.0,
-   "pctl_ixgPer60": 18.0,
+   "ixgPer60": 0.546,
+   "pctl_onIceXgPct": 9.1,
+   "pctl_ixgPer60": 16.9,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.02,
-   "percentile": 28
+   "value": 0.07,
+   "percentile": 32
   },
   "Offense": {
-   "value": -2.3,
-   "percentile": 17
+   "value": -2.2,
+   "percentile": 19
   },
   "Defense": {
-   "value": -1.7,
-   "percentile": 12
+   "value": -1.4,
+   "percentile": 16
   },
   "Net": {
-   "value": -4.0,
-   "percentile": 7
+   "value": -3.6,
+   "percentile": 10
   }
  },
  "score": {
-  "value": 30.1,
-  "low": 19.9,
-  "high": 42.7,
+  "value": 32.0,
+  "low": 21.4,
+  "high": 45.0,
   "isolated": 23.3,
-  "production": 31.4,
+  "production": 33.7,
   "weightIsolated": 0.138,
   "sustainable": 25.4,
   "results": 23.3,
-  "percentile": 19.9,
+  "percentile": 23.5,
   "goalsBlended": -2.6,
   "goalsSustainable": -2.6,
   "goalsResults": -2.5,
-  "gameScore": 2.79,
+  "gameScore": 4.31,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -220,66 +220,66 @@
    "CF/60": -2.46,
    "CA/60": 0.19
   },
-  "rank": 509,
+  "rank": 490,
   "neighbors": [
    {
-    "rank": 507,
-    "name": "Scott Mayfield",
+    "rank": 488,
+    "name": "Mitchell Chaffee",
     "team": "NYI",
-    "gp": 13,
-    "pos": "D",
-    "value": 33.8,
-    "isolated": 44.7,
-    "production": 32.1,
-    "weight": 0.15,
-    "isMe": false
-   },
-   {
-    "rank": 508,
-    "name": "Michael Carcone",
-    "team": "UTA",
-    "gp": 15,
-    "pos": "L",
-    "value": 33.8,
-    "isolated": 32.2,
+    "gp": 20,
+    "pos": "R",
+    "value": 35.5,
+    "isolated": 42.4,
     "production": 34.1,
-    "weight": 0.16,
+    "weight": 0.17,
     "isMe": false
    },
    {
-    "rank": 509,
+    "rank": 489,
+    "name": "Maxim Tsyplakov",
+    "team": "CGY",
+    "gp": 20,
+    "pos": "R",
+    "value": 35.5,
+    "isolated": 45.3,
+    "production": 33.4,
+    "weight": 0.18,
+    "isMe": false
+   },
+   {
+    "rank": 490,
     "name": "Kirby Dach",
     "team": "MTL",
     "gp": 22,
     "pos": "C",
-    "value": 33.4,
+    "value": 35.3,
     "isolated": 41.3,
-    "production": 31.4,
+    "production": 33.7,
     "weight": 0.21,
     "isMe": true
    },
    {
-    "rank": 510,
-    "name": "Simon Benoit",
-    "team": "PHI",
-    "gp": 21,
+    "rank": 491,
+    "name": "Martin Fehervary",
+    "team": "WSH",
+    "gp": 33,
     "pos": "D",
-    "value": 33.2,
-    "isolated": 41.8,
-    "production": 30.8,
-    "weight": 0.23,
+    "value": 35.2,
+    "isolated": 31.5,
+    "production": 38.4,
+    "weight": 0.46,
     "isMe": false
    },
    {
-    "rank": 511,
-    "name": "Jason Dickinson",
-    "team": "EDM",
-    "gp": 28,
-    "pos": "C",
-    "value": 33.2,
-    "isolated": 34.5,
-    "production": 32.8,
-    "weight": 0.28,
+    "rank": 492,
+    "name": "Tom Willander",
+    "team": "VAN",
+    "gp": 33,
+    "pos": "D",
+    "value": 35.2,
+    "isolated": 51.2,
+    "production": 24.4,
+    "weight": 0.44,
     "isMe": false
    }
   ],
@@ -8233,12 +8233,36 @@
     "moneypuck": 1.02,
     "hockeystatcards": 0.85
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 2,
+   "points": 2,
+   "plusMinus": 0,
+   "shots": 0,
+   "pim": 0,
+   "toi": 10.8,
+   "ixg": 0.01,
+   "xgf": 0.04,
+   "xga": 0.16,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 1.52,
+   "gameScoreParts": {
+    "moneypuck": 1.11,
+    "hockeystatcards": 1.92
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.08,
-  "games": 34,
+  "average": 0.12,
+  "games": 35,
   "best": {
    "date": "2026-11-05",
    "opponent": "UTA",
@@ -8252,7 +8276,7 @@
   "above2": 1,
   "below0": 20
  },
- "detGames": 12,
+ "detGames": 13,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8265,5 +8289,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-20T05:14:53-08:00"
+ "updatedAt": "2026-12-21T08:54:44-08:00"
 }

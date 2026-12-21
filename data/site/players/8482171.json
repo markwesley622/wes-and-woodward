@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 21,
+  "gp": 22,
   "goals": 2,
   "assists": 5,
   "points": 7,
-  "plusMinus": 0,
+  "plusMinus": -1,
   "pim": 2,
-  "shots": 21,
-  "shootingPct": 0.095238,
-  "toiPerGame": "15:46",
+  "shots": 22,
+  "shootingPct": 0.090909,
+  "toiPerGame": "15:34",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 21,
+   "gp": 22,
    "goals": 2,
    "assists": 5,
    "points": 7,
-   "plusMinus": 0,
+   "plusMinus": -1,
    "pim": 2
   }
  ],
@@ -60,58 +60,58 @@
   "name": "William Wallinder",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482171.png",
-  "gamesPlayed": 21,
+  "gamesPlayed": 22,
   "goals": 2,
   "assists": 5,
   "points": 7,
-  "shots": 21,
-  "shootingPct": 0.095238,
-  "toiPerGame": 946.1,
+  "shots": 22,
+  "shootingPct": 0.090909,
+  "toiPerGame": 934.2,
   "ixG": 0.7,
   "goalsAboveExpected": 1.3,
-  "gameScore": 6.52,
+  "gameScore": 6.85,
   "fiveOnFive": {
-   "icetimeMinutes": 303.9,
-   "onIceXgPct": 0.51,
-   "onIceCorsiPct": 0.47,
-   "ixgPer60": 0.134,
-   "pctl_onIceXgPct": 49.7,
-   "pctl_ixgPer60": 25.4,
+   "icetimeMinutes": 315.3,
+   "onIceXgPct": 0.5,
+   "onIceCorsiPct": 0.48,
+   "ixgPer60": 0.131,
+   "pctl_onIceXgPct": 45.9,
+   "pctl_ixgPer60": 23.8,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.29,
-   "percentile": 48
+   "value": 0.22,
+   "percentile": 42
   },
   "Offense": {
-   "value": -0.4,
-   "percentile": 58
+   "value": -0.6,
+   "percentile": 52
   },
   "Defense": {
-   "value": 0.6,
-   "percentile": 70
+   "value": 0.4,
+   "percentile": 66
   },
   "Net": {
-   "value": 0.2,
-   "percentile": 64
+   "value": -0.2,
+   "percentile": 60
   }
  },
  "score": {
-  "value": 40.1,
-  "low": 28.7,
-  "high": 52.7,
+  "value": 39.5,
+  "low": 28.2,
+  "high": 52.0,
   "isolated": 48.4,
-  "production": 37.0,
+  "production": 36.2,
   "weightIsolated": 0.259,
   "sustainable": 47.9,
   "results": 49.4,
-  "percentile": 41.0,
+  "percentile": 39.5,
   "goalsBlended": 1.6,
   "goalsSustainable": 1.5,
   "goalsResults": 1.8,
-  "gameScore": 6.25,
+  "gameScore": 5.89,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -1.1,
    "CA/60": 0.48
   },
-  "rank": 409,
+  "rank": 419,
   "neighbors": [
    {
-    "rank": 407,
-    "name": "Alex Carrier",
-    "team": "MTL",
-    "gp": 37,
-    "pos": "D",
-    "value": 40.3,
-    "isolated": 43.5,
-    "production": 36.9,
-    "weight": 0.49,
-    "isMe": false
-   },
-   {
-    "rank": 408,
-    "name": "Marcus Foligno",
-    "team": "MIN",
-    "gp": 24,
+    "rank": 417,
+    "name": "Anthony Duclair",
+    "team": "NYI",
+    "gp": 26,
     "pos": "L",
-    "value": 40.2,
-    "isolated": 45.3,
-    "production": 38.6,
-    "weight": 0.21,
+    "value": 39.6,
+    "isolated": 42.2,
+    "production": 38.3,
+    "weight": 0.27,
     "isMe": false
    },
    {
-    "rank": 409,
+    "rank": 418,
+    "name": "Anton Frondell",
+    "team": "CHI",
+    "gp": 34,
+    "pos": "C",
+    "value": 39.6,
+    "isolated": 29.5,
+    "production": 46.4,
+    "weight": 0.39,
+    "isMe": false
+   },
+   {
+    "rank": 419,
     "name": "William Wallinder",
     "team": "DET",
     "gp": 21,
     "pos": "D",
-    "value": 40.1,
+    "value": 39.5,
     "isolated": 48.4,
-    "production": 37.0,
+    "production": 36.2,
     "weight": 0.26,
     "isMe": true
    },
    {
-    "rank": 410,
-    "name": "Zach Hyman",
-    "team": "EDM",
-    "gp": 14,
-    "pos": "L",
-    "value": 40.1,
-    "isolated": 45.0,
-    "production": 38.6,
-    "weight": 0.2,
+    "rank": 420,
+    "name": "Jonas Brodin",
+    "team": "MIN",
+    "gp": 36,
+    "pos": "D",
+    "value": 39.5,
+    "isolated": 28.3,
+    "production": 51.6,
+    "weight": 0.5,
     "isMe": false
    },
    {
-    "rank": 411,
-    "name": "Jack McBain",
-    "team": "UTA",
-    "gp": 38,
+    "rank": 421,
+    "name": "Gabriel Vilardi",
+    "team": "WPG",
+    "gp": 37,
     "pos": "C",
-    "value": 40.0,
-    "isolated": 28.1,
-    "production": 47.0,
-    "weight": 0.36,
+    "value": 39.5,
+    "isolated": 23.2,
+    "production": 54.9,
+    "weight": 0.45,
     "isMe": false
    }
   ],
@@ -7806,12 +7806,36 @@
     "moneypuck": -0.2,
     "hockeystatcards": 0.4
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -1,
+   "shots": 1,
+   "pim": 0,
+   "toi": 11.4,
+   "ixg": 0.0,
+   "xgf": 0.47,
+   "xga": 0.58,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": -0.36,
+   "gameScoreParts": {
+    "moneypuck": 0.325,
+    "hockeystatcards": -1.05
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.3,
-  "games": 21,
+  "average": 0.27,
+  "games": 22,
   "best": {
    "date": "2026-10-06",
    "opponent": "OTT",
@@ -7823,9 +7847,9 @@
    "value": -1.66
   },
   "above2": 2,
-  "below0": 7
+  "below0": 8
  },
- "detGames": 21,
+ "detGames": 22,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -7838,5 +7862,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:14:25-08:00"
+ "updatedAt": "2026-12-21T08:18:46-08:00"
 }

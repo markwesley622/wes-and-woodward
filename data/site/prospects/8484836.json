@@ -31,10 +31,10 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 29,
+   "gp": 30,
    "g": 4,
-   "a": 13,
-   "pts": 17,
+   "a": 14,
+   "pts": 18,
    "pm": 1,
    "pim": 10,
    "gaa": null,
@@ -72,10 +72,10 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 29,
+     "gp": 30,
      "g": 4,
-     "a": 13,
-     "pts": 17,
+     "a": 14,
+     "pts": 18,
      "pm": 1,
      "pim": 10,
      "gaa": null,
@@ -140,19 +140,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 29,
+  "gp": 30,
   "g": 4,
-  "a": 13,
-  "pts": 17,
-  "pgp": 0.586,
-  "lineGp": 29,
-  "nhle": 0.228,
-  "nhlePace": 19.2,
+  "a": 14,
+  "pts": 18,
+  "pgp": 0.6,
+  "lineGp": 30,
+  "nhle": 0.233,
+  "nhlePace": 19.6,
   "lines": [
    "AHL"
   ],
-  "feature": 0.2127,
-  "feature1": 0.228,
+  "feature": 0.216,
+  "feature1": 0.233,
   "featureSeasons": 2
  },
  "league": {
@@ -178,8 +178,8 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 44,
-   "gp": 29,
-   "value": 0.5862,
+   "gp": 30,
+   "value": 0.6,
    "percentile": 56.8,
    "percentileAllAges": 62.5,
    "allAgesN": 642
@@ -187,9 +187,9 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 15.2,
+  "expected": 14.2,
   "median": 0.0,
-  "p75": 27.9,
+  "p75": 16.0,
   "p90": 61.1,
   "pRegular": 0.4,
   "pTopLine": 0.06,
@@ -199,33 +199,13 @@
   "group": "F",
   "age": 22,
   "pickWeight": 0.25,
-  "tier": "below average",
-  "pCeiling": 0.26,
+  "tier": "replacement level",
+  "pCeiling": 0.4,
   "featureBand": [
-   0.188,
-   0.235
+   0.192,
+   0.239
   ],
   "examples": [
-   {
-    "name": "William Bitten",
-    "year": 2016,
-    "pick": 70,
-    "league": "AHL",
-    "feature": 0.212,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 4
-   },
-   {
-    "name": "Adam Brooks",
-    "year": 2016,
-    "pick": 92,
-    "league": "AHL",
-    "feature": 0.2133,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 43
-   },
    {
     "name": "Oskar Sundqvist",
     "year": 2012,
@@ -247,6 +227,46 @@
     "nhlGp": 288
    },
    {
+    "name": "Nicholas Baptiste",
+    "year": 2013,
+    "pick": 69,
+    "league": "AHL",
+    "feature": 0.2163,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 47
+   },
+   {
+    "name": "Adam Brooks",
+    "year": 2016,
+    "pick": 92,
+    "league": "AHL",
+    "feature": 0.2133,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 43
+   },
+   {
+    "name": "Rem Pitlick",
+    "year": 2016,
+    "pick": 76,
+    "league": "AHL",
+    "feature": 0.2227,
+    "peak": 61.1,
+    "tier": "above average",
+    "nhlGp": 132
+   },
+   {
+    "name": "William Bitten",
+    "year": 2016,
+    "pick": 70,
+    "league": "AHL",
+    "feature": 0.212,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 4
+   },
+   {
     "name": "John Farinacci",
     "year": 2019,
     "pick": 76,
@@ -265,26 +285,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
-   },
-   {
-    "name": "Nicholas Baptiste",
-    "year": 2013,
-    "pick": 69,
-    "league": "AHL",
-    "feature": 0.2163,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 47
-   },
-   {
-    "name": "Mikhail Vorobyov",
-    "year": 2015,
-    "pick": 104,
-    "league": "AHL",
-    "feature": 0.2137,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 35
    }
   ]
  },
@@ -305,8 +305,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 15.2,
-  "expected": 15.0,
+  "cohortExpected": 14.2,
+  "expected": 14.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -319,19 +319,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.228,
-   "gp": 29
+   "feature": 0.233,
+   "gp": 30
   },
-  "delta": 0.046
+  "delta": 0.051
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 29,
+  "gp": 30,
   "season": "2026-2027"
  },
- "rank": 12,
- "score": 15.0,
+ "rank": 13,
+ "score": 14.1,
  "rankStart": 16,
  "rankStartDate": "2026-10-06"
 }

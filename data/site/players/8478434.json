@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 35,
+  "gp": 36,
   "goals": 3,
   "assists": 2,
   "points": 5,
   "plusMinus": -7,
-  "pim": 24,
+  "pim": 26,
   "shots": 19,
   "shootingPct": 0.157895,
-  "toiPerGame": "10:46",
+  "toiPerGame": "10:51",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,12 +47,12 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 35,
+   "gp": 36,
    "goals": 3,
    "assists": 2,
    "points": 5,
    "plusMinus": -7,
-   "pim": 24
+   "pim": 26
   }
  ],
  "moneypuck": {
@@ -60,33 +60,33 @@
   "name": "Keegan Kolesar",
   "position": "R",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8478434.png",
-  "gamesPlayed": 35,
+  "gamesPlayed": 36,
   "goals": 3,
   "assists": 2,
   "points": 5,
   "shots": 19,
   "shootingPct": 0.157895,
-  "toiPerGame": 646.0,
+  "toiPerGame": 650.6,
   "ixG": 2.15,
   "goalsAboveExpected": 0.85,
-  "gameScore": 2.09,
+  "gameScore": 1.59,
   "fiveOnFive": {
-   "icetimeMinutes": 337.6,
-   "onIceXgPct": 0.39,
-   "onIceCorsiPct": 0.45,
-   "ixgPer60": 0.355,
-   "pctl_onIceXgPct": 1.6,
-   "pctl_ixgPer60": 1.6,
+   "icetimeMinutes": 349.3,
+   "onIceXgPct": 0.38,
+   "onIceCorsiPct": 0.44,
+   "ixgPer60": 0.345,
+   "pctl_onIceXgPct": 0.9,
+   "pctl_ixgPer60": 0.9,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
    "value": -0.1,
-   "percentile": 21
+   "percentile": 20
   },
   "Offense": {
-   "value": -5.1,
+   "value": -5.3,
    "percentile": 1
   },
   "Defense": {
@@ -94,24 +94,24 @@
    "percentile": 62
   },
   "Net": {
-   "value": -4.9,
+   "value": -5.1,
    "percentile": 4
   }
  },
  "score": {
-  "value": 28.3,
-  "low": 19.5,
-  "high": 39.2,
+  "value": 27.9,
+  "low": 19.1,
+  "high": 38.7,
   "isolated": 34.2,
-  "production": 26.4,
+  "production": 25.8,
   "weightIsolated": 0.288,
   "sustainable": 34.5,
   "results": 36.2,
-  "percentile": 15.9,
+  "percentile": 15.2,
   "goalsBlended": -0.6,
   "goalsSustainable": -0.8,
   "goalsResults": -0.2,
-  "gameScore": -0.64,
+  "gameScore": -1.03,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -5.02,
    "CA/60": -0.35
   },
-  "rank": 583,
+  "rank": 588,
   "neighbors": [
    {
-    "rank": 581,
-    "name": "Janis Moser",
-    "team": "T.B",
-    "gp": 35,
-    "pos": "D",
-    "value": 28.4,
-    "isolated": 16.8,
-    "production": 41.2,
-    "weight": 0.45,
+    "rank": 586,
+    "name": "Troy Terry",
+    "team": "ANA",
+    "gp": 14,
+    "pos": "R",
+    "value": 27.9,
+    "isolated": 32.1,
+    "production": 27.4,
+    "weight": 0.17,
     "isMe": false
    },
    {
-    "rank": 582,
-    "name": "Justin Brazeau",
-    "team": "PIT",
-    "gp": 10,
-    "pos": "R",
-    "value": 28.3,
-    "isolated": 37.8,
-    "production": 27.7,
-    "weight": 0.09,
-    "isMe": false
-   },
-   {
-    "rank": 583,
-    "name": "Keegan Kolesar",
-    "team": "DET",
-    "gp": 35,
-    "pos": "R",
-    "value": 28.3,
-    "isolated": 34.2,
-    "production": 26.4,
-    "weight": 0.29,
-    "isMe": true
-   },
-   {
-    "rank": 584,
+    "rank": 587,
     "name": "Jeffrey Viel",
     "team": "T.B",
     "gp": 32,
     "pos": "L",
-    "value": 28.2,
+    "value": 27.9,
     "isolated": 22.2,
-    "production": 30.9,
+    "production": 30.4,
     "weight": 0.26,
     "isMe": false
    },
    {
-    "rank": 585,
-    "name": "Sean Durzi",
-    "team": "NYR",
-    "gp": 28,
+    "rank": 588,
+    "name": "Keegan Kolesar",
+    "team": "DET",
+    "gp": 35,
+    "pos": "R",
+    "value": 27.9,
+    "isolated": 34.2,
+    "production": 25.8,
+    "weight": 0.29,
+    "isMe": true
+   },
+   {
+    "rank": 589,
+    "name": "Emil Martinsen Lilleberg",
+    "team": "T.B",
+    "gp": 13,
     "pos": "D",
-    "value": 28.0,
-    "isolated": 28.7,
-    "production": 27.9,
-    "weight": 0.4,
+    "value": 27.8,
+    "isolated": 39.9,
+    "production": 26.2,
+    "weight": 0.15,
+    "isMe": false
+   },
+   {
+    "rank": 590,
+    "name": "Tyson Kozak",
+    "team": "BUF",
+    "gp": 20,
+    "pos": "C",
+    "value": 27.8,
+    "isolated": 26.5,
+    "production": 28.4,
+    "weight": 0.18,
     "isMe": false
    }
   ],
@@ -8247,12 +8247,36 @@
     "moneypuck": 1.675,
     "hockeystatcards": 1.79
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 0,
+   "pim": 2,
+   "toi": 13.5,
+   "ixg": 0.0,
+   "xgf": 0.04,
+   "xga": 0.66,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": -0.39,
+   "gameScoreParts": {
+    "moneypuck": -0.5,
+    "hockeystatcards": -0.27
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": -0.02,
-  "games": 35,
+  "average": -0.03,
+  "games": 36,
   "best": {
    "date": "2026-12-18",
    "opponent": "PHI",
@@ -8264,9 +8288,9 @@
    "value": -1.15
   },
   "above2": 0,
-  "below0": 17
+  "below0": 18
  },
- "detGames": 35,
+ "detGames": 36,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8279,5 +8303,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:11:37-08:00"
+ "updatedAt": "2026-12-21T07:42:50-08:00"
 }

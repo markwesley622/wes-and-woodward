@@ -26,16 +26,16 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 35,
+  "gp": 36,
   "goals": 7,
-  "assists": 10,
-  "points": 17,
-  "plusMinus": -3,
-  "pim": 10,
-  "shots": 54,
-  "shootingPct": 0.12963,
-  "toiPerGame": "18:55",
-  "ppPoints": 4,
+  "assists": 12,
+  "points": 19,
+  "plusMinus": -2,
+  "pim": 12,
+  "shots": 55,
+  "shootingPct": 0.127273,
+  "toiPerGame": "18:57",
+  "ppPoints": 5,
   "wins": null,
   "losses": null,
   "otLosses": null,
@@ -47,12 +47,12 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 35,
+   "gp": 36,
    "goals": 7,
-   "assists": 10,
-   "points": 17,
-   "plusMinus": -3,
-   "pim": 10
+   "assists": 12,
+   "points": 19,
+   "plusMinus": -2,
+   "pim": 12
   }
  ],
  "moneypuck": {
@@ -60,58 +60,58 @@
   "name": "Andrew Copp",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477429.png",
-  "gamesPlayed": 35,
+  "gamesPlayed": 36,
   "goals": 7,
-  "assists": 10,
-  "points": 17,
-  "shots": 54,
-  "shootingPct": 0.12963,
-  "toiPerGame": 1134.7,
-  "ixG": 6.62,
-  "goalsAboveExpected": 0.38,
-  "gameScore": 15.79,
+  "assists": 12,
+  "points": 19,
+  "shots": 55,
+  "shootingPct": 0.127273,
+  "toiPerGame": 1137.4,
+  "ixG": 6.85,
+  "goalsAboveExpected": 0.15,
+  "gameScore": 16.84,
   "fiveOnFive": {
-   "icetimeMinutes": 509.2,
+   "icetimeMinutes": 524.4,
    "onIceXgPct": 0.48,
    "onIceCorsiPct": 0.5,
-   "ixgPer60": 0.625,
-   "pctl_onIceXgPct": 32.5,
-   "pctl_ixgPer60": 29.0,
+   "ixgPer60": 0.629,
+   "pctl_onIceXgPct": 32.3,
+   "pctl_ixgPer60": 28.5,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.24,
-   "percentile": 44
+   "value": 0.27,
+   "percentile": 46
   },
   "Offense": {
-   "value": -1.0,
-   "percentile": 41
+   "value": -0.6,
+   "percentile": 53
   },
   "Defense": {
-   "value": -0.5,
-   "percentile": 42
+   "value": -0.6,
+   "percentile": 36
   },
   "Net": {
-   "value": -1.5,
-   "percentile": 37
+   "value": -1.2,
+   "percentile": 44
   }
  },
  "score": {
-  "value": 35.1,
-  "low": 26.1,
-  "high": 45.3,
+  "value": 36.1,
+  "low": 26.9,
+  "high": 46.4,
   "isolated": 22.4,
-  "production": 47.1,
+  "production": 49.1,
   "weightIsolated": 0.444,
   "sustainable": 22.8,
   "results": 25.3,
-  "percentile": 28.7,
+  "percentile": 31.3,
   "goalsBlended": -2.8,
   "goalsSustainable": -3.2,
   "goalsResults": -2.1,
-  "gameScore": 12.02,
+  "gameScore": 13.3,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -1.71,
    "CA/60": 0.81
   },
-  "rank": 494,
+  "rank": 476,
   "neighbors": [
    {
-    "rank": 492,
-    "name": "Yanni Gourde",
-    "team": "T.B",
-    "gp": 17,
-    "pos": "C",
-    "value": 35.2,
-    "isolated": 43.7,
-    "production": 33.1,
+    "rank": 474,
+    "name": "Chris Kreider",
+    "team": "MTL",
+    "gp": 19,
+    "pos": "L",
+    "value": 36.1,
+    "isolated": 27.2,
+    "production": 38.6,
     "weight": 0.21,
     "isMe": false
    },
    {
-    "rank": 493,
-    "name": "Tom Willander",
-    "team": "VAN",
+    "rank": 475,
+    "name": "William Borgen",
+    "team": "BOS",
     "gp": 33,
     "pos": "D",
-    "value": 35.2,
-    "isolated": 51.2,
-    "production": 24.4,
-    "weight": 0.44,
+    "value": 36.1,
+    "isolated": 27.4,
+    "production": 43.2,
+    "weight": 0.43,
     "isMe": false
    },
    {
-    "rank": 494,
+    "rank": 476,
     "name": "Andrew Copp",
     "team": "DET",
     "gp": 35,
     "pos": "C",
-    "value": 35.1,
+    "value": 36.1,
     "isolated": 22.4,
-    "production": 47.1,
+    "production": 49.1,
     "weight": 0.44,
     "isMe": true
    },
    {
-    "rank": 495,
-    "name": "Arber Xhekaj",
-    "team": "MTL",
-    "gp": 36,
+    "rank": 477,
+    "name": "Parker Wotherspoon",
+    "team": "VGK",
+    "gp": 23,
     "pos": "D",
-    "value": 35.0,
-    "isolated": 33.5,
-    "production": 35.9,
-    "weight": 0.36,
+    "value": 36.1,
+    "isolated": 43.5,
+    "production": 32.8,
+    "weight": 0.31,
     "isMe": false
    },
    {
-    "rank": 496,
-    "name": "Ryan McLeod",
-    "team": "BUF",
-    "gp": 27,
+    "rank": 478,
+    "name": "Yegor Sharangovich",
+    "team": "CGY",
+    "gp": 37,
     "pos": "C",
-    "value": 35.0,
-    "isolated": 36.6,
-    "production": 34.3,
-    "weight": 0.3,
+    "value": 36.1,
+    "isolated": 29.9,
+    "production": 40.8,
+    "weight": 0.43,
     "isMe": false
    }
   ],
@@ -8322,12 +8322,36 @@
     "moneypuck": 0.375,
     "hockeystatcards": -1.24
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 2,
+   "points": 2,
+   "plusMinus": 1,
+   "shots": 1,
+   "pim": 2,
+   "toi": 20.6,
+   "ixg": 0.22,
+   "xgf": 0.87,
+   "xga": 0.76,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": 1.28,
+   "gameScoreParts": {
+    "moneypuck": 1.045,
+    "hockeystatcards": 1.51
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.34,
-  "games": 35,
+  "average": 0.37,
+  "games": 36,
   "best": {
    "date": "2026-12-05",
    "opponent": "BOS",
@@ -8341,7 +8365,7 @@
   "above2": 2,
   "below0": 12
  },
- "detGames": 35,
+ "detGames": 36,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8354,5 +8378,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:10:17-08:00"
+ "updatedAt": "2026-12-21T06:36:56-08:00"
 }

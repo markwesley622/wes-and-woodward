@@ -26,7 +26,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 24,
+  "gp": 25,
   "goals": 0,
   "assists": 5,
   "points": 5,
@@ -34,7 +34,7 @@
   "pim": 4,
   "shots": 29,
   "shootingPct": 0.0,
-  "toiPerGame": "17:16",
+  "toiPerGame": "17:19",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,7 +47,7 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 24,
+   "gp": 25,
    "goals": 0,
    "assists": 5,
    "points": 5,
@@ -60,38 +60,38 @@
   "name": "Albert Johansson",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481607.png",
-  "gamesPlayed": 24,
+  "gamesPlayed": 25,
   "goals": 0,
   "assists": 5,
   "points": 5,
   "shots": 29,
   "shootingPct": 0.0,
-  "toiPerGame": 1036.2,
-  "ixG": 1.46,
-  "goalsAboveExpected": -1.46,
-  "gameScore": 11.37,
+  "toiPerGame": 1039.0,
+  "ixG": 1.47,
+  "goalsAboveExpected": -1.47,
+  "gameScore": 11.17,
   "fiveOnFive": {
-   "icetimeMinutes": 366.6,
+   "icetimeMinutes": 382.1,
    "onIceXgPct": 0.53,
    "onIceCorsiPct": 0.58,
-   "ixgPer60": 0.205,
-   "pctl_onIceXgPct": 65.7,
-   "pctl_ixgPer60": 61.3,
+   "ixgPer60": 0.198,
+   "pctl_onIceXgPct": 65.9,
+   "pctl_ixgPer60": 60.0,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
    "value": 0.31,
-   "percentile": 49
+   "percentile": 50
   },
   "Offense": {
-   "value": -0.5,
-   "percentile": 56
+   "value": -0.8,
+   "percentile": 47
   },
   "Defense": {
-   "value": 1.0,
-   "percentile": 75
+   "value": 1.3,
+   "percentile": 79
   },
   "Net": {
    "value": 0.5,
@@ -99,19 +99,19 @@
   }
  },
  "score": {
-  "value": 45.1,
-  "low": 33.8,
-  "high": 57.0,
+  "value": 45.0,
+  "low": 33.6,
+  "high": 56.9,
   "isolated": 49.7,
-  "production": 42.5,
+  "production": 42.3,
   "weightIsolated": 0.311,
   "sustainable": 50.3,
   "results": 48.7,
-  "percentile": 50.4,
+  "percentile": 50.2,
   "goalsBlended": 1.8,
   "goalsSustainable": 1.9,
   "goalsResults": 1.7,
-  "gameScore": 9.41,
+  "gameScore": 9.46,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": 2.0,
    "CA/60": -3.33
   },
-  "rank": 344,
+  "rank": 345,
   "neighbors": [
    {
-    "rank": 342,
-    "name": "Alex Killorn",
-    "team": "ANA",
-    "gp": 37,
-    "pos": "L",
-    "value": 45.4,
-    "isolated": 41.2,
-    "production": 47.7,
-    "weight": 0.42,
-    "isMe": false
-   },
-   {
     "rank": 343,
-    "name": "Kiefer Sherwood",
-    "team": "S.J",
-    "gp": 31,
-    "pos": "L",
+    "name": "Kyle Palmieri",
+    "team": "NYI",
+    "gp": 23,
+    "pos": "C",
     "value": 45.2,
-    "isolated": 41.6,
-    "production": 46.5,
-    "weight": 0.36,
+    "isolated": 48.2,
+    "production": 43.5,
+    "weight": 0.28,
     "isMe": false
    },
    {
     "rank": 344,
+    "name": "Philip Tomasino",
+    "team": "OTT",
+    "gp": 14,
+    "pos": "R",
+    "value": 45.1,
+    "isolated": 52.4,
+    "production": 43.6,
+    "weight": 0.12,
+    "isMe": false
+   },
+   {
+    "rank": 345,
     "name": "Albert Johansson",
     "team": "DET",
     "gp": 24,
     "pos": "D",
-    "value": 45.1,
+    "value": 45.0,
     "isolated": 49.7,
-    "production": 42.5,
+    "production": 42.3,
     "weight": 0.31,
     "isMe": true
    },
    {
-    "rank": 345,
-    "name": "Nikita Nesterenko",
-    "team": "ANA",
-    "gp": 35,
-    "pos": "C",
-    "value": 45.1,
-    "isolated": 48.8,
-    "production": 43.1,
-    "weight": 0.29,
+    "rank": 346,
+    "name": "Kiefer Sherwood",
+    "team": "S.J",
+    "gp": 31,
+    "pos": "L",
+    "value": 44.9,
+    "isolated": 41.6,
+    "production": 46.2,
+    "weight": 0.36,
     "isMe": false
    },
    {
-    "rank": 346,
-    "name": "Jakob Chychrun",
-    "team": "WSH",
-    "gp": 24,
-    "pos": "D",
-    "value": 45.1,
-    "isolated": 35.1,
-    "production": 51.2,
-    "weight": 0.39,
+    "rank": 347,
+    "name": "Evan Rodrigues",
+    "team": "N.J",
+    "gp": 34,
+    "pos": "C",
+    "value": 44.9,
+    "isolated": 45.5,
+    "production": 43.8,
+    "weight": 0.38,
     "isMe": false
    }
   ],
@@ -7908,12 +7908,36 @@
     "moneypuck": 0.85,
     "hockeystatcards": 0.22
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 0,
+   "pim": 0,
+   "toi": 18.4,
+   "ixg": 0.01,
+   "xgf": 0.35,
+   "xga": 0.47,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 0.05,
+   "gameScoreParts": {
+    "moneypuck": -0.2,
+    "hockeystatcards": 0.3
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.39,
-  "games": 24,
+  "average": 0.38,
+  "games": 25,
   "best": {
    "date": "2026-11-27",
    "opponent": "CBJ",
@@ -7927,7 +7951,7 @@
   "above2": 1,
   "below0": 9
  },
- "detGames": 24,
+ "detGames": 25,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -7940,5 +7964,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:13:30-08:00"
+ "updatedAt": "2026-12-21T07:59:50-08:00"
 }

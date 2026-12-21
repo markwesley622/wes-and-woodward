@@ -26,16 +26,16 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 35,
-  "goals": 5,
-  "assists": 8,
-  "points": 13,
+  "gp": 36,
+  "goals": 6,
+  "assists": 9,
+  "points": 15,
   "plusMinus": 1,
-  "pim": 14,
-  "shots": 57,
-  "shootingPct": 0.087719,
-  "toiPerGame": "21:14",
-  "ppPoints": 4,
+  "pim": 16,
+  "shots": 61,
+  "shootingPct": 0.098361,
+  "toiPerGame": "21:22",
+  "ppPoints": 6,
   "wins": null,
   "losses": null,
   "otLosses": null,
@@ -47,12 +47,12 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 35,
-   "goals": 5,
-   "assists": 8,
-   "points": 13,
+   "gp": 36,
+   "goals": 6,
+   "assists": 9,
+   "points": 15,
    "plusMinus": 1,
-   "pim": 14
+   "pim": 16
   }
  ],
  "moneypuck": {
@@ -60,58 +60,58 @@
   "name": "Justin Faulk",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8475753.png",
-  "gamesPlayed": 35,
-  "goals": 5,
-  "assists": 8,
-  "points": 13,
-  "shots": 57,
-  "shootingPct": 0.087719,
-  "toiPerGame": 1273.7,
-  "ixG": 3.86,
-  "goalsAboveExpected": 1.14,
-  "gameScore": 16.52,
+  "gamesPlayed": 36,
+  "goals": 6,
+  "assists": 9,
+  "points": 15,
+  "shots": 61,
+  "shootingPct": 0.098361,
+  "toiPerGame": 1282.3,
+  "ixG": 3.98,
+  "goalsAboveExpected": 2.02,
+  "gameScore": 17.88,
   "fiveOnFive": {
-   "icetimeMinutes": 624.0,
+   "icetimeMinutes": 645.6,
    "onIceXgPct": 0.53,
    "onIceCorsiPct": 0.51,
-   "ixgPer60": 0.292,
-   "pctl_onIceXgPct": 65.7,
-   "pctl_ixgPer60": 89.5,
+   "ixgPer60": 0.284,
+   "pctl_onIceXgPct": 65.9,
+   "pctl_ixgPer60": 88.1,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.64,
-   "percentile": 74
+   "value": 0.68,
+   "percentile": 76
   },
   "Offense": {
-   "value": 0.4,
+   "value": 0.5,
    "percentile": 70
   },
   "Defense": {
-   "value": 3.1,
-   "percentile": 95
+   "value": 3.4,
+   "percentile": 96
   },
   "Net": {
-   "value": 3.5,
-   "percentile": 85
+   "value": 3.9,
+   "percentile": 86
   }
  },
  "score": {
-  "value": 57.3,
-  "low": 46.8,
-  "high": 67.2,
+  "value": 58.6,
+  "low": 48.1,
+  "high": 68.4,
   "isolated": 52.1,
-  "production": 60.5,
+  "production": 62.7,
   "weightIsolated": 0.482,
   "sustainable": 52.8,
   "results": 50.7,
-  "percentile": 68.4,
+  "percentile": 70.4,
   "goalsBlended": 2.2,
   "goalsSustainable": 2.3,
   "goalsResults": 2.0,
-  "gameScore": 19.5,
+  "gameScore": 21.16,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -0.68,
    "CA/60": -1.76
   },
-  "rank": 219,
+  "rank": 205,
   "neighbors": [
    {
-    "rank": 217,
-    "name": "Zemgus Girgensons",
-    "team": "T.B",
-    "gp": 30,
-    "pos": "C",
-    "value": 57.4,
-    "isolated": 61.5,
-    "production": 54.0,
-    "weight": 0.34,
-    "isMe": false
-   },
-   {
-    "rank": 218,
-    "name": "Ondrej Palat",
-    "team": "NYI",
+    "rank": 203,
+    "name": "Anton Lundell",
+    "team": "FLA",
     "gp": 35,
-    "pos": "L",
-    "value": 57.3,
-    "isolated": 68.2,
-    "production": 50.2,
-    "weight": 0.34,
+    "pos": "C",
+    "value": 59.2,
+    "isolated": 53.3,
+    "production": 61.6,
+    "weight": 0.41,
     "isMe": false
    },
    {
-    "rank": 219,
+    "rank": 204,
+    "name": "Dylan Cozens",
+    "team": "OTT",
+    "gp": 37,
+    "pos": "C",
+    "value": 58.7,
+    "isolated": 44.9,
+    "production": 67.0,
+    "weight": 0.43,
+    "isMe": false
+   },
+   {
+    "rank": 205,
     "name": "Justin Faulk",
     "team": "DET",
     "gp": 35,
     "pos": "D",
-    "value": 57.3,
+    "value": 58.6,
     "isolated": 52.1,
-    "production": 60.5,
+    "production": 62.7,
     "weight": 0.48,
     "isMe": true
    },
    {
-    "rank": 220,
-    "name": "Jayden Struble",
-    "team": "NSH",
-    "gp": 31,
+    "rank": 206,
+    "name": "Josh Morrissey",
+    "team": "WPG",
+    "gp": 22,
     "pos": "D",
-    "value": 57.0,
-    "isolated": 76.4,
-    "production": 42.4,
-    "weight": 0.38,
+    "value": 58.6,
+    "isolated": 59.4,
+    "production": 56.7,
+    "weight": 0.37,
     "isMe": false
    },
    {
-    "rank": 221,
-    "name": "Aaron Ekblad",
-    "team": "FLA",
-    "gp": 34,
-    "pos": "D",
-    "value": 56.8,
-    "isolated": 48.2,
-    "production": 62.8,
-    "weight": 0.48,
+    "rank": 207,
+    "name": "Ben Kindel",
+    "team": "PIT",
+    "gp": 33,
+    "pos": "C",
+    "value": 58.6,
+    "isolated": 53.6,
+    "production": 60.4,
+    "weight": 0.41,
     "isMe": false
    }
   ],
@@ -8367,12 +8367,36 @@
     "moneypuck": 0.475,
     "hockeystatcards": -0.75
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 1,
+   "assists": 1,
+   "points": 2,
+   "plusMinus": 0,
+   "shots": 4,
+   "pim": 2,
+   "toi": 26.4,
+   "ixg": 0.1,
+   "xgf": 0.78,
+   "xga": 0.87,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 1.66,
+   "gameScoreParts": {
+    "moneypuck": 1.35,
+    "hockeystatcards": 1.97
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.56,
-  "games": 35,
+  "average": 0.59,
+  "games": 36,
   "best": {
    "date": "2026-10-06",
    "opponent": "OTT",
@@ -8386,7 +8410,7 @@
   "above2": 1,
   "below0": 11
  },
- "detGames": 35,
+ "detGames": 36,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8399,5 +8423,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:13:16-08:00"
+ "updatedAt": "2026-12-21T07:59:37-08:00"
 }

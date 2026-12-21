@@ -4039,7 +4039,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "America/Detroit",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -4087,7 +4087,7 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TBL/20262027/TBL-radio.m3u8"
+    "score": 1
    },
    "homeTeam": {
     "id": 17,
@@ -4105,15 +4105,38 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 4
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/080064EED8068019?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM20",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED8068019?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM20",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8485545,
+    "firstInitial": {
+     "default": "M."
+    },
+    "lastName": {
+     "default": "Postava"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8482762,
+    "firstInitial": {
+     "default": "S."
+    },
+    "lastName": {
+     "default": "Edvinsson"
+    }
+   },
+   "threeMinRecap": "/video/tbl-at-det-recap-6409971395112",
+   "threeMinRecapFr": "/fr/video/tbl-vs-det-20-12-2026-resume-6409970316112",
+   "condensedGame": "/video/tbl-at-det-condensed-game-6409969833112",
+   "condensedGameFr": "/fr/video/match-condense-lightning-red-wings-20-12-2026-6409970790112",
    "gameCenterLink": "/gamecenter/tbl-vs-det/2026/12/20/2026020578"
   },
   {

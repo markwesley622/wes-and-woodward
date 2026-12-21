@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 35,
+  "gp": 36,
   "goals": 12,
-  "assists": 7,
-  "points": 19,
-  "plusMinus": 3,
+  "assists": 8,
+  "points": 20,
+  "plusMinus": 4,
   "pim": 14,
-  "shots": 67,
-  "shootingPct": 0.179104,
-  "toiPerGame": "18:18",
+  "shots": 69,
+  "shootingPct": 0.173913,
+  "toiPerGame": "18:19",
   "ppPoints": 4,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 35,
+   "gp": 36,
    "goals": 12,
-   "assists": 7,
-   "points": 19,
-   "plusMinus": 3,
+   "assists": 8,
+   "points": 20,
+   "plusMinus": 4,
    "pim": 14
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Emmitt Finnie",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png",
-  "gamesPlayed": 35,
+  "gamesPlayed": 36,
   "goals": 12,
-  "assists": 7,
-  "points": 19,
-  "shots": 67,
-  "shootingPct": 0.179104,
-  "toiPerGame": 1098.3,
-  "ixG": 10.88,
-  "goalsAboveExpected": 1.12,
-  "gameScore": 22.3,
+  "assists": 8,
+  "points": 20,
+  "shots": 69,
+  "shootingPct": 0.173913,
+  "toiPerGame": 1099.2,
+  "ixG": 10.95,
+  "goalsAboveExpected": 1.05,
+  "gameScore": 23.84,
   "fiveOnFive": {
-   "icetimeMinutes": 502.4,
+   "icetimeMinutes": 517.4,
    "onIceXgPct": 0.54,
-   "onIceCorsiPct": 0.52,
-   "ixgPer60": 0.783,
-   "pctl_onIceXgPct": 68.8,
-   "pctl_ixgPer60": 68.1,
+   "onIceCorsiPct": 0.53,
+   "ixgPer60": 0.769,
+   "pctl_onIceXgPct": 68.3,
+   "pctl_ixgPer60": 65.5,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.78,
+   "value": 0.79,
    "percentile": 81
   },
   "Offense": {
    "value": 2.4,
-   "percentile": 84
+   "percentile": 83
   },
   "Defense": {
-   "value": 0.7,
-   "percentile": 71
+   "value": 1.0,
+   "percentile": 75
   },
   "Net": {
-   "value": 3.2,
-   "percentile": 83
+   "value": 3.3,
+   "percentile": 84
   }
  },
  "score": {
-  "value": 71.8,
-  "low": 62.4,
-  "high": 79.7,
+  "value": 72.7,
+  "low": 63.3,
+  "high": 80.3,
   "isolated": 72.6,
-  "production": 69.1,
+  "production": 70.5,
   "weightIsolated": 0.434,
   "sustainable": 75.1,
   "results": 64.6,
-  "percentile": 83.3,
+  "percentile": 84.6,
   "goalsBlended": 5.5,
   "goalsSustainable": 6.4,
   "goalsResults": 4.1,
-  "gameScore": 24.79,
+  "gameScore": 26.1,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": 0.45,
    "CA/60": 0.65
   },
-  "rank": 116,
+  "rank": 107,
   "neighbors": [
    {
-    "rank": 114,
-    "name": "Matvei Michkov",
-    "team": "PHI",
+    "rank": 105,
+    "name": "Casey Mittelstadt",
+    "team": "BOS",
     "gp": 35,
-    "pos": "R",
-    "value": 71.9,
-    "isolated": 78.8,
-    "production": 64.5,
-    "weight": 0.4,
-    "isMe": false
-   },
-   {
-    "rank": 115,
-    "name": "Leo Carlsson",
-    "team": "ANA",
-    "gp": 32,
     "pos": "C",
-    "value": 71.9,
-    "isolated": 69.1,
-    "production": 71.8,
-    "weight": 0.43,
+    "value": 73.1,
+    "isolated": 76.2,
+    "production": 69.1,
+    "weight": 0.37,
     "isMe": false
    },
    {
-    "rank": 116,
+    "rank": 106,
+    "name": "Troy Stecher",
+    "team": "TOR",
+    "gp": 37,
+    "pos": "D",
+    "value": 72.8,
+    "isolated": 84.3,
+    "production": 56.7,
+    "weight": 0.47,
+    "isMe": false
+   },
+   {
+    "rank": 107,
     "name": "Emmitt Finnie",
     "team": "DET",
     "gp": 35,
     "pos": "C",
-    "value": 71.8,
+    "value": 72.7,
     "isolated": 72.6,
-    "production": 69.1,
+    "production": 70.5,
     "weight": 0.43,
     "isMe": true
    },
    {
-    "rank": 117,
-    "name": "Brayden Point",
-    "team": "T.B",
-    "gp": 32,
-    "pos": "C",
-    "value": 71.8,
-    "isolated": 61.0,
-    "production": 76.5,
-    "weight": 0.42,
+    "rank": 108,
+    "name": "Justin Barron",
+    "team": "STL",
+    "gp": 34,
+    "pos": "D",
+    "value": 72.5,
+    "isolated": 80.7,
+    "production": 63.6,
+    "weight": 0.4,
     "isMe": false
    },
    {
-    "rank": 118,
-    "name": "Connor Brown",
+    "rank": 109,
+    "name": "Brett Pesce",
     "team": "N.J",
     "gp": 28,
-    "pos": "R",
-    "value": 71.0,
-    "isolated": 64.6,
-    "production": 72.3,
-    "weight": 0.34,
+    "pos": "D",
+    "value": 72.5,
+    "isolated": 73.7,
+    "production": 69.5,
+    "weight": 0.41,
     "isMe": false
    }
   ],
@@ -8157,12 +8157,36 @@
     "moneypuck": 0.665,
     "hockeystatcards": -0.22
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 1,
+   "points": 1,
+   "plusMinus": 1,
+   "shots": 2,
+   "pim": 0,
+   "toi": 18.8,
+   "ixg": 0.08,
+   "xgf": 0.62,
+   "xga": 0.55,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 1.0,
+   "gameScore": 1.31,
+   "gameScoreParts": {
+    "moneypuck": 1.54,
+    "hockeystatcards": 1.09
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.71,
-  "games": 35,
+  "average": 0.73,
+  "games": 36,
   "best": {
    "date": "2026-10-13",
    "opponent": "NJD",
@@ -8176,7 +8200,7 @@
   "above2": 4,
   "below0": 9
  },
- "detGames": 35,
+ "detGames": 36,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8189,5 +8213,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:11:10-08:00"
+ "updatedAt": "2026-12-21T06:37:57-08:00"
 }

@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 18,
+  "gp": 19,
   "goals": 2,
   "assists": 5,
   "points": 7,
   "plusMinus": -2,
-  "pim": 5,
+  "pim": 7,
   "shots": 34,
   "shootingPct": 0.058824,
-  "toiPerGame": "14:07",
+  "toiPerGame": "13:57",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,12 +47,12 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 18,
+   "gp": 19,
    "goals": 2,
    "assists": 5,
    "points": 7,
    "plusMinus": -2,
-   "pim": 5
+   "pim": 7
   }
  ],
  "moneypuck": {
@@ -60,23 +60,23 @@
   "name": "Marco Kasper",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483464.png",
-  "gamesPlayed": 18,
+  "gamesPlayed": 19,
   "goals": 2,
   "assists": 5,
   "points": 7,
   "shots": 34,
   "shootingPct": 0.058824,
-  "toiPerGame": 846.7,
-  "ixG": 3.42,
-  "goalsAboveExpected": -1.42,
-  "gameScore": 10.26,
+  "toiPerGame": 837.1,
+  "ixG": 3.54,
+  "goalsAboveExpected": -1.54,
+  "gameScore": 10.46,
   "fiveOnFive": {
-   "icetimeMinutes": 226.5,
-   "onIceXgPct": 0.57,
+   "icetimeMinutes": 235.3,
+   "onIceXgPct": 0.56,
    "onIceCorsiPct": 0.56,
-   "ixgPer60": 0.729,
-   "pctl_onIceXgPct": 83.0,
-   "pctl_ixgPer60": 55.5,
+   "ixgPer60": 0.706,
+   "pctl_onIceXgPct": 79.3,
+   "pctl_ixgPer60": 49.5,
    "qualifiesForPercentiles": false
   }
  },
@@ -107,11 +107,11 @@
   "weightIsolated": 0.207,
   "sustainable": 49.7,
   "results": 63.3,
-  "percentile": 54.3,
+  "percentile": 53.5,
   "goalsBlended": 2.6,
   "goalsSustainable": 1.8,
   "goalsResults": 3.9,
-  "gameScore": 10.71,
+  "gameScore": 10.89,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,34 +210,34 @@
    "CF/60": 4.23,
    "CA/60": -0.78
   },
-  "rank": 317,
+  "rank": 322,
   "neighbors": [
    {
-    "rank": 315,
-    "name": "Mathieu Joseph",
-    "team": "EDM",
-    "gp": 38,
-    "pos": "R",
-    "value": 47.8,
-    "isolated": 61.9,
-    "production": 39.3,
-    "weight": 0.36,
+    "rank": 320,
+    "name": "Juuso Valimaki",
+    "team": "CAR",
+    "gp": 10,
+    "pos": "D",
+    "value": 47.6,
+    "isolated": 67.7,
+    "production": 43.9,
+    "weight": 0.13,
     "isMe": false
    },
    {
-    "rank": 316,
-    "name": "Declan Chisholm",
-    "team": "N.J",
-    "gp": 33,
+    "rank": 321,
+    "name": "Mason Lohrei",
+    "team": "BOS",
+    "gp": 34,
     "pos": "D",
     "value": 47.5,
-    "isolated": 58.1,
-    "production": 41.3,
-    "weight": 0.34,
+    "isolated": 55.5,
+    "production": 41.0,
+    "weight": 0.42,
     "isMe": false
    },
    {
-    "rank": 317,
+    "rank": 322,
     "name": "Marco Kasper",
     "team": "DET",
     "gp": 18,
@@ -249,27 +249,27 @@
     "isMe": true
    },
    {
-    "rank": 318,
+    "rank": 323,
     "name": "Gavin McKenna",
     "team": "TOR",
     "gp": 35,
     "pos": "L",
-    "value": 47.4,
+    "value": 47.2,
     "isolated": 49.4,
-    "production": 45.5,
+    "production": 45.1,
     "weight": 0.36,
     "isMe": false
    },
    {
-    "rank": 319,
-    "name": "Ian Cole",
-    "team": "CHI",
-    "gp": 35,
+    "rank": 324,
+    "name": "Mikey Anderson",
+    "team": "L.A",
+    "gp": 33,
     "pos": "D",
-    "value": 47.4,
-    "isolated": 57.2,
-    "production": 38.2,
-    "weight": 0.46,
+    "value": 47.1,
+    "isolated": 59.4,
+    "production": 36.9,
+    "weight": 0.44,
     "isMe": false
    }
   ],
@@ -7779,12 +7779,36 @@
     "moneypuck": 0.125,
     "hockeystatcards": -0.81
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 0,
+   "pim": 2,
+   "toi": 11.1,
+   "ixg": 0.12,
+   "xgf": 0.32,
+   "xga": 0.36,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 0.18,
+   "gameScoreParts": {
+    "moneypuck": 0.2,
+    "hockeystatcards": 0.17
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.6,
-  "games": 18,
+  "average": 0.57,
+  "games": 19,
   "best": {
    "date": "2026-11-12",
    "opponent": "FLA",
@@ -7798,7 +7822,7 @@
   "above2": 0,
   "below0": 3
  },
- "detGames": 18,
+ "detGames": 19,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -7811,5 +7835,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:11:25-08:00"
+ "updatedAt": "2026-12-21T07:42:35-08:00"
 }

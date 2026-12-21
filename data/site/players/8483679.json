@@ -26,14 +26,14 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 33,
+  "gp": 34,
   "goals": 2,
   "assists": 4,
   "points": 6,
-  "plusMinus": -4,
+  "plusMinus": -5,
   "pim": 20,
-  "shots": 36,
-  "shootingPct": 0.055556,
+  "shots": 37,
+  "shootingPct": 0.054054,
   "toiPerGame": "13:31",
   "ppPoints": 0,
   "wins": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 33,
+   "gp": 34,
    "goals": 2,
    "assists": 4,
    "points": 6,
-   "plusMinus": -4,
+   "plusMinus": -5,
    "pim": 20
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Anton Johansson",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483679.png",
-  "gamesPlayed": 33,
+  "gamesPlayed": 34,
   "goals": 2,
   "assists": 4,
   "points": 6,
-  "shots": 36,
-  "shootingPct": 0.055556,
-  "toiPerGame": 811.3,
-  "ixG": 1.32,
-  "goalsAboveExpected": 0.68,
-  "gameScore": 5.2,
+  "shots": 37,
+  "shootingPct": 0.054054,
+  "toiPerGame": 810.6,
+  "ixG": 1.34,
+  "goalsAboveExpected": 0.66,
+  "gameScore": 5.33,
   "fiveOnFive": {
-   "icetimeMinutes": 424.8,
+   "icetimeMinutes": 436.8,
    "onIceXgPct": 0.41,
    "onIceCorsiPct": 0.49,
-   "ixgPer60": 0.186,
-   "pctl_onIceXgPct": 3.9,
-   "pctl_ixgPer60": 54.7,
+   "ixgPer60": 0.184,
+   "pctl_onIceXgPct": 3.8,
+   "pctl_ixgPer60": 53.0,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": -0.44,
+   "value": -0.47,
    "percentile": 6
   },
   "Offense": {
-   "value": -1.9,
-   "percentile": 22
+   "value": -2.1,
+   "percentile": 19
   },
   "Defense": {
-   "value": -4.0,
+   "value": -4.4,
    "percentile": 1
   },
   "Net": {
-   "value": -6.0,
-   "percentile": 2
+   "value": -6.5,
+   "percentile": 1
   }
  },
  "score": {
-  "value": 18.5,
-  "low": 12.4,
-  "high": 26.6,
+  "value": 18.0,
+  "low": 12.0,
+  "high": 25.9,
   "isolated": 14.9,
-  "production": 21.2,
+  "production": 20.4,
   "weightIsolated": 0.33,
   "sustainable": 14.7,
   "results": 19.2,
-  "percentile": 1.9,
+  "percentile": 1.6,
   "goalsBlended": -4.6,
   "goalsSustainable": -5.4,
   "goalsResults": -3.4,
-  "gameScore": -4.62,
+  "gameScore": -5.32,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,43 +210,19 @@
    "CF/60": -1.51,
    "CA/60": 2.02
   },
-  "rank": 680,
+  "rank": 682,
   "neighbors": [
    {
-    "rank": 678,
-    "name": "Scott Laughton",
-    "team": "L.A",
-    "gp": 30,
-    "pos": "C",
-    "value": 19.5,
-    "isolated": 12.9,
-    "production": 23.6,
-    "weight": 0.29,
-    "isMe": false
-   },
-   {
-    "rank": 679,
-    "name": "Bokondji Imama",
-    "team": "FLA",
-    "gp": 33,
-    "pos": "L",
-    "value": 19.5,
-    "isolated": 25.3,
-    "production": 18.7,
-    "weight": 0.2,
-    "isMe": false
-   },
-   {
     "rank": 680,
-    "name": "Anton Johansson",
-    "team": "DET",
-    "gp": 33,
-    "pos": "D",
-    "value": 18.5,
-    "isolated": 14.9,
-    "production": 21.2,
-    "weight": 0.33,
-    "isMe": true
+    "name": "Sam Steel",
+    "team": "DAL",
+    "gp": 31,
+    "pos": "C",
+    "value": 18.7,
+    "isolated": 13.0,
+    "production": 23.4,
+    "weight": 0.35,
+    "isMe": false
    },
    {
     "rank": 681,
@@ -262,14 +238,38 @@
    },
    {
     "rank": 682,
+    "name": "Anton Johansson",
+    "team": "DET",
+    "gp": 33,
+    "pos": "D",
+    "value": 18.0,
+    "isolated": 14.9,
+    "production": 20.4,
+    "weight": 0.33,
+    "isMe": true
+   },
+   {
+    "rank": 683,
     "name": "Dmitry Kulikov",
     "team": "FLA",
     "gp": 35,
     "pos": "D",
     "value": 17.8,
     "isolated": 18.1,
-    "production": 18.4,
+    "production": 18.5,
     "weight": 0.37,
+    "isMe": false
+   },
+   {
+    "rank": 684,
+    "name": "Jacob Middleton",
+    "team": "CGY",
+    "gp": 37,
+    "pos": "D",
+    "value": 17.8,
+    "isolated": 20.5,
+    "production": 16.5,
+    "weight": 0.47,
     "isMe": false
    }
   ],
@@ -8094,12 +8094,36 @@
     "moneypuck": 0.5,
     "hockeystatcards": 0.31
    }
+  },
+  {
+   "gameId": 2026020578,
+   "date": "2026-12-20",
+   "opponent": "TBL",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -1,
+   "shots": 1,
+   "pim": 0,
+   "toi": 13.1,
+   "ixg": 0.02,
+   "xgf": 0.44,
+   "xga": 0.78,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 2.0,
+   "gameScore": -0.7,
+   "gameScoreParts": {
+    "moneypuck": 0.125,
+    "hockeystatcards": -1.53
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": -0.14,
-  "games": 33,
+  "average": -0.16,
+  "games": 34,
   "best": {
    "date": "2026-10-22",
    "opponent": "VAN",
@@ -8111,9 +8135,9 @@
    "value": -1.84
   },
   "above2": 0,
-  "below0": 19
+  "below0": 20
  },
- "detGames": 33,
+ "detGames": 34,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8126,5 +8150,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-20T05:13:43-08:00"
+ "updatedAt": "2026-12-21T08:00:03-08:00"
 }
