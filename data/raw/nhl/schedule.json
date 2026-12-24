@@ -4152,7 +4152,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "America/Detroit",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -4186,9 +4186,9 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TOR/20262027/TOR-radio.m3u8",
     "hotelLink": "https://marriott.com/search/findHotels.mi?destinationAddress.destination=LITTLE+CAESARS+ARENA,+DETROIT,+MICHIGAN,+USA&cid=DIS_GLB000791Q_GLE000HJ7H_GLF0017UWA",
-    "hotelDesc": "Book Now"
+    "hotelDesc": "Book Now",
+    "score": 3
    },
    "homeTeam": {
     "id": 17,
@@ -4206,15 +4206,37 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 6
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/080064EED80B801D?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM21",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED80B801D?brand=redwings&artistid=805938&wt.mc_id=NHL_TEAM_DET_SCHEDULE_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_DET&utm_content=SCHEDULE_GM21",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8485545,
+    "firstInitial": {
+     "default": "M."
+    },
+    "lastName": {
+     "default": "Postava"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8477429,
+    "firstInitial": {
+     "default": "A."
+    },
+    "lastName": {
+     "default": "Copp"
+    }
+   },
+   "threeMinRecap": "/video/tor-at-det-recap-6410072137112",
+   "threeMinRecapFr": "/fr/video/tor-vs-det-22-12-2026-resume-6410073120112",
+   "condensedGame": "/video/tor-at-det-condensed-game-6410071544112",
    "gameCenterLink": "/gamecenter/tor-vs-det/2026/12/22/2026020595"
   },
   {
@@ -5312,6 +5334,13 @@
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
+     "id": 324,
+     "market": "N",
+     "countryCode": "US",
+     "network": "NHLN",
+     "sequenceNumber": 35
+    },
+    {
      "id": 282,
      "market": "N",
      "countryCode": "CA",
@@ -5561,6 +5590,13 @@
      "countryCode": "CA",
      "network": "SN",
      "sequenceNumber": 21
+    },
+    {
+     "id": 324,
+     "market": "N",
+     "countryCode": "US",
+     "network": "NHLN",
+     "sequenceNumber": 35
     },
     {
      "id": 645,
