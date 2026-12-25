@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 57.5,
-  "low": 47.0,
-  "high": 67.4,
-  "isolated": 52.3,
+  "value": 57.2,
+  "low": 46.7,
+  "high": 67.1,
+  "isolated": 51.8,
   "production": 60.9,
   "weightIsolated": 0.504,
   "sustainable": 52.9,
-  "results": 50.7,
-  "percentile": 69.0,
+  "results": 49.6,
+  "percentile": 68.0,
   "goalsBlended": 2.2,
   "goalsSustainable": 2.4,
-  "goalsResults": 2.0,
+  "goalsResults": 1.9,
   "gameScore": 20.47,
   "blend": {
    "sustainable": 0.6,
@@ -148,46 +148,46 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -1.5,
-    "results": -0.2,
+    "results": -0.5,
     "shrink": 0.34,
     "repeat": 0.464,
-    "counted": -1.0
+    "counted": -1.1
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 3.0,
-    "results": 3.3,
+    "results": 3.0,
     "shrink": 0.31,
     "repeat": 0.431,
-    "counted": 3.1
+    "counted": 3.0
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 1.5,
-    "results": -0.2,
+    "results": 0.3,
     "shrink": 0.26,
     "repeat": 0.371,
-    "counted": 0.8
+    "counted": 1.0
    },
    {
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": -0.5,
-    "results": -1.0,
+    "results": -0.8,
     "shrink": 0.13,
     "repeat": 0.199,
-    "counted": -0.7
+    "counted": -0.6
    },
    {
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": -0.1,
-    "results": 0.1,
+    "results": -0.1,
     "shrink": 0.41,
     "repeat": 0.536,
-    "counted": -0.0
+    "counted": -0.1
    }
   ],
   "raw": {
@@ -210,66 +210,66 @@
    "CF/60": -1.1,
    "CA/60": -1.52
   },
-  "rank": 217,
+  "rank": 224,
   "neighbors": [
    {
-    "rank": 215,
-    "name": "Ross Colton",
-    "team": "NSH",
-    "gp": 37,
+    "rank": 222,
+    "name": "Morgan Barron",
+    "team": "WPG",
+    "gp": 39,
     "pos": "C",
-    "value": 57.7,
-    "isolated": 60.0,
-    "production": 55.1,
-    "weight": 0.35,
+    "value": 57.3,
+    "isolated": 58.7,
+    "production": 54.8,
+    "weight": 0.41,
     "isMe": false
    },
    {
-    "rank": 216,
-    "name": "Esa Lindell",
-    "team": "DAL",
-    "gp": 31,
+    "rank": 223,
+    "name": "Moritz Seider",
+    "team": "DET",
+    "gp": 37,
     "pos": "D",
-    "value": 57.7,
-    "isolated": 58.9,
-    "production": 55.0,
-    "weight": 0.46,
+    "value": 57.3,
+    "isolated": 54.3,
+    "production": 59.1,
+    "weight": 0.57,
     "isMe": false
    },
    {
-    "rank": 217,
+    "rank": 224,
     "name": "Justin Faulk",
     "team": "DET",
     "gp": 37,
     "pos": "D",
-    "value": 57.5,
-    "isolated": 52.3,
+    "value": 57.2,
+    "isolated": 51.8,
     "production": 60.9,
     "weight": 0.5,
     "isMe": true
    },
    {
-    "rank": 218,
-    "name": "Travis Sanheim",
-    "team": "PHI",
-    "gp": 39,
+    "rank": 225,
+    "name": "Olen Zellweger",
+    "team": "BUF",
+    "gp": 36,
     "pos": "D",
-    "value": 57.4,
-    "isolated": 61.9,
-    "production": 49.3,
-    "weight": 0.57,
+    "value": 57.2,
+    "isolated": 66.4,
+    "production": 47.8,
+    "weight": 0.44,
     "isMe": false
    },
    {
-    "rank": 219,
-    "name": "Denton Mateychuk",
-    "team": "CBJ",
-    "gp": 32,
-    "pos": "D",
-    "value": 57.3,
-    "isolated": 61.8,
-    "production": 52.1,
-    "weight": 0.44,
+    "rank": 226,
+    "name": "Anton Lundell",
+    "team": "FLA",
+    "gp": 36,
+    "pos": "C",
+    "value": 57.1,
+    "isolated": 52.2,
+    "production": 59.2,
+    "weight": 0.42,
     "isMe": false
    }
   ],
@@ -7529,11 +7529,11 @@
    "gp": 37,
    "toi": 793,
    "components": {
-    "EVO": -1.0,
-    "EVD": 3.1,
-    "PPO": 0.8,
-    "SHD": -0.7,
-    "Pens": -0.0
+    "EVO": -1.1,
+    "EVD": 3.0,
+    "PPO": 1.0,
+    "SHD": -0.6,
+    "Pens": -0.1
    },
    "total": 2.2,
    "xGAR": 2.5,
@@ -7542,15 +7542,31 @@
  ],
  "comps": [
   {
+   "name": "Oliver Bonk",
+   "team": "PHI",
+   "pos": "D",
+   "gp": 27,
+   "distance": 1.47,
+   "value": 38.7,
+   "goals": 0.2,
+   "components": {
+    "EVO": -1.8,
+    "EVD": 1.0,
+    "PPO": 0.8,
+    "SHD": 0.0,
+    "Pens": 0.1
+   }
+  },
+  {
    "name": "Denton Mateychuk",
    "team": "CBJ",
    "pos": "D",
    "gp": 32,
-   "distance": 1.16,
-   "value": 61.8,
-   "goals": 3.7,
+   "distance": 1.58,
+   "value": 62.4,
+   "goals": 3.9,
    "components": {
-    "EVO": 0.5,
+    "EVO": 0.8,
     "EVD": 3.4,
     "PPO": 0.2,
     "SHD": -0.7,
@@ -7558,44 +7574,28 @@
    }
   },
   {
-   "name": "Brayden McNabb",
-   "team": "VGK",
+   "name": "Erik Gustafsson (D)",
+   "team": "L.A",
    "pos": "D",
-   "gp": 38,
-   "distance": 1.44,
-   "value": 51.4,
-   "goals": 2.1,
+   "gp": 22,
+   "distance": 1.65,
+   "value": 50.3,
+   "goals": 2.0,
    "components": {
-    "EVO": 0.2,
-    "EVD": 2.6,
-    "PPO": 0.0,
-    "SHD": -0.6,
-    "Pens": -0.1
-   }
-  },
-  {
-   "name": "Parker Wotherspoon",
-   "team": "VGK",
-   "pos": "D",
-   "gp": 25,
-   "distance": 1.51,
-   "value": 46.6,
-   "goals": 1.4,
-   "components": {
-    "EVO": -1.7,
-    "EVD": 3.1,
-    "PPO": 0.0,
-    "SHD": -0.3,
-    "Pens": 0.3
+    "EVO": -0.5,
+    "EVD": 1.0,
+    "PPO": 1.0,
+    "SHD": 0.0,
+    "Pens": 0.5
    }
   }
  ],
  "myComponents": {
-  "EVO": -1.0,
-  "EVD": 3.1,
-  "PPO": 0.8,
-  "SHD": -0.7,
-  "Pens": -0.0
+  "EVO": -1.1,
+  "EVD": 3.0,
+  "PPO": 1.0,
+  "SHD": -0.6,
+  "Pens": -0.1
  },
  "gameLog": [
   {
@@ -8517,5 +8517,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:45:22-08:00"
+ "updatedAt": "2026-12-25T06:51:27-08:00"
 }

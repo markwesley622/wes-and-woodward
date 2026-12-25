@@ -102,15 +102,15 @@
   "value": 27.2,
   "low": 18.2,
   "high": 38.6,
-  "isolated": 36.4,
+  "isolated": 36.1,
   "production": 26.7,
   "weightIsolated": 0.082,
   "sustainable": 40.0,
-  "results": 32.5,
+  "results": 31.8,
   "percentile": 13.4,
   "goalsBlended": -0.2,
   "goalsSustainable": 0.2,
-  "goalsResults": -0.8,
+  "goalsResults": -0.9,
   "gameScore": -0.3,
   "blend": {
    "sustainable": 0.6,
@@ -157,10 +157,10 @@
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -0.3,
-    "results": 0.1,
+    "results": 0.0,
     "shrink": 0.05,
     "repeat": 0.431,
-    "counted": -0.1
+    "counted": -0.2
    },
    {
     "key": "PPO",
@@ -7374,12 +7374,12 @@
    "toi": 91,
    "components": {
     "EVO": -0.6,
-    "EVD": -0.1,
+    "EVD": -0.2,
     "PPO": 0.0,
     "SHD": 0.2,
     "Pens": 0.4
    },
-   "total": -0.1,
+   "total": -0.2,
    "xGAR": 0.2,
    "GAR": -0.8
   }
@@ -7390,11 +7390,11 @@
    "team": "DET",
    "pos": "C",
    "gp": 16,
-   "distance": 0.32,
-   "value": 39.3,
+   "distance": 0.31,
+   "value": 39.2,
    "goals": 0.3,
    "components": {
-    "EVO": -0.7,
+    "EVO": -0.6,
     "EVD": 0.3,
     "PPO": 0.0,
     "SHD": 0.2,
@@ -7406,12 +7406,12 @@
    "team": "NSH",
    "pos": "C",
    "gp": 14,
-   "distance": 0.36,
-   "value": 31.1,
+   "distance": 0.35,
+   "value": 31.3,
    "goals": -1.1,
    "components": {
     "EVO": -1.1,
-    "EVD": -0.3,
+    "EVD": -0.2,
     "PPO": -0.2,
     "SHD": 0.0,
     "Pens": 0.4
@@ -7422,21 +7422,21 @@
    "team": "VAN",
    "pos": "C",
    "gp": 11,
-   "distance": 0.39,
-   "value": 37.3,
-   "goals": -0.1,
+   "distance": 0.42,
+   "value": 37.7,
+   "goals": 0.0,
    "components": {
-    "EVO": -0.7,
-    "EVD": 0.3,
+    "EVO": -0.8,
+    "EVD": 0.4,
     "PPO": 0.0,
-    "SHD": 0.0,
+    "SHD": 0.1,
     "Pens": 0.4
    }
   }
  ],
  "myComponents": {
   "EVO": -0.6,
-  "EVD": -0.1,
+  "EVD": -0.2,
   "PPO": 0.0,
   "SHD": 0.2,
   "Pens": 0.4
@@ -7665,5 +7665,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T06:30:09-08:00"
+ "updatedAt": "2026-12-25T05:16:45-08:00"
 }

@@ -112,12 +112,12 @@
   "value": 31.2,
   "low": 21.3,
   "high": 43.2,
-  "isolated": 37.7,
+  "isolated": 37.6,
   "production": 30.8,
   "weightIsolated": 0.08,
   "sustainable": 41.2,
-  "results": 33.7,
-  "percentile": 22.2,
+  "results": 33.5,
+  "percentile": 22.3,
   "goalsBlended": -0.0,
   "goalsSustainable": 0.4,
   "goalsResults": -0.6,
@@ -7291,32 +7291,16 @@
  ],
  "comps": [
   {
-   "name": "Mario Ferraro",
-   "team": "WPG",
-   "pos": "D",
-   "gp": 39,
-   "distance": 0.27,
-   "value": 39.1,
-   "goals": 0.2,
-   "components": {
-    "EVO": 0.5,
-    "EVD": -0.3,
-    "PPO": 0.0,
-    "SHD": -0.0,
-    "Pens": 0.1
-   }
-  },
-  {
    "name": "David Reinbacher",
    "team": "MTL",
    "pos": "D",
    "gp": 11,
-   "distance": 0.31,
-   "value": 32.1,
-   "goals": -0.9,
+   "distance": 0.27,
+   "value": 33.7,
+   "goals": -0.6,
    "components": {
-    "EVO": -0.5,
-    "EVD": -0.2,
+    "EVO": -0.4,
+    "EVD": -0.0,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": -0.2
@@ -7328,14 +7312,30 @@
    "pos": "D",
    "gp": 31,
    "distance": 0.37,
-   "value": 39.8,
-   "goals": 0.3,
+   "value": 40.2,
+   "goals": 0.4,
    "components": {
     "EVO": 0.5,
     "EVD": 0.2,
     "PPO": 0.0,
-    "SHD": -0.0,
+    "SHD": 0.0,
     "Pens": -0.3
+   }
+  },
+  {
+   "name": "Mario Ferraro",
+   "team": "WPG",
+   "pos": "D",
+   "gp": 39,
+   "distance": 0.37,
+   "value": 39.4,
+   "goals": 0.3,
+   "components": {
+    "EVO": 0.6,
+    "EVD": -0.4,
+    "PPO": 0.0,
+    "SHD": 0.0,
+    "Pens": 0.1
    }
   }
  ],
@@ -7546,5 +7546,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:45:57-08:00"
+ "updatedAt": "2026-12-25T06:51:59-08:00"
 }

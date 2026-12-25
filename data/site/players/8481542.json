@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 55.0,
-  "low": 44.3,
-  "high": 65.2,
-  "isolated": 50.3,
+  "value": 57.3,
+  "low": 46.6,
+  "high": 67.3,
+  "isolated": 54.3,
   "production": 59.1,
   "weightIsolated": 0.566,
   "sustainable": 48.8,
-  "results": 52.8,
-  "percentile": 66.0,
-  "goalsBlended": 1.9,
+  "results": 62.6,
+  "percentile": 68.1,
+  "goalsBlended": 2.6,
   "goalsSustainable": 1.7,
-  "goalsResults": 2.3,
+  "goalsResults": 3.9,
   "gameScore": 19.4,
   "blend": {
    "sustainable": 0.6,
@@ -148,52 +148,52 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -3.4,
-    "results": -1.6,
+    "results": -1.0,
     "shrink": 0.38,
     "repeat": 0.464,
-    "counted": -2.7
+    "counted": -2.4
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 2.6,
-    "results": 1.4,
+    "results": 1.8,
     "shrink": 0.35,
     "repeat": 0.431,
-    "counted": 2.1
+    "counted": 2.3
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 0.1,
-    "results": 0.4,
+    "results": 0.5,
     "shrink": 0.29,
     "repeat": 0.371,
-    "counted": 0.2
+    "counted": 0.3
    },
    {
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 1.5,
-    "results": 1.4,
+    "results": 1.7,
     "shrink": 0.15,
     "repeat": 0.199,
-    "counted": 1.5
+    "counted": 1.6
    },
    {
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.9,
-    "results": 0.7,
+    "results": 0.9,
     "shrink": 0.45,
     "repeat": 0.536,
-    "counted": 0.8
+    "counted": 0.9
    }
   ],
   "raw": {
    "xGAR": 1.8,
-   "GAR": 2.3,
-   "WAR": 0.4,
+   "GAR": 3.8,
+   "WAR": 0.6,
    "xWAR": 0.3,
    "toiAll": 945.9
   },
@@ -210,66 +210,66 @@
    "CF/60": 0.94,
    "CA/60": -1.92
   },
-  "rank": 238,
+  "rank": 223,
   "neighbors": [
    {
-    "rank": 236,
-    "name": "William Karlsson",
-    "team": "VGK",
-    "gp": 38,
-    "pos": "C",
-    "value": 55.0,
-    "isolated": 39.8,
-    "production": 65.7,
-    "weight": 0.45,
-    "isMe": false
-   },
-   {
-    "rank": 237,
-    "name": "Jayden Struble",
-    "team": "NSH",
-    "gp": 33,
+    "rank": 221,
+    "name": "Artem Zub",
+    "team": "OTT",
+    "gp": 30,
     "pos": "D",
-    "value": 55.0,
-    "isolated": 74.5,
-    "production": 39.5,
-    "weight": 0.4,
+    "value": 57.4,
+    "isolated": 57.4,
+    "production": 55.9,
+    "weight": 0.41,
     "isMe": false
    },
    {
-    "rank": 238,
+    "rank": 222,
+    "name": "Morgan Barron",
+    "team": "WPG",
+    "gp": 39,
+    "pos": "C",
+    "value": 57.3,
+    "isolated": 58.7,
+    "production": 54.8,
+    "weight": 0.41,
+    "isMe": false
+   },
+   {
+    "rank": 223,
     "name": "Moritz Seider",
     "team": "DET",
     "gp": 37,
     "pos": "D",
-    "value": 55.0,
-    "isolated": 50.3,
+    "value": 57.3,
+    "isolated": 54.3,
     "production": 59.1,
     "weight": 0.57,
     "isMe": true
    },
    {
-    "rank": 239,
-    "name": "Thomas Chabot",
-    "team": "OTT",
-    "gp": 34,
+    "rank": 224,
+    "name": "Justin Faulk",
+    "team": "DET",
+    "gp": 37,
     "pos": "D",
-    "value": 54.9,
-    "isolated": 41.5,
-    "production": 66.2,
+    "value": 57.2,
+    "isolated": 51.8,
+    "production": 60.9,
     "weight": 0.5,
     "isMe": false
    },
    {
-    "rank": 240,
-    "name": "Marco Rossi",
-    "team": "VAN",
-    "gp": 37,
-    "pos": "C",
-    "value": 54.7,
-    "isolated": 55.9,
-    "production": 52.5,
-    "weight": 0.43,
+    "rank": 225,
+    "name": "Olen Zellweger",
+    "team": "BUF",
+    "gp": 36,
+    "pos": "D",
+    "value": 57.2,
+    "isolated": 66.4,
+    "production": 47.8,
+    "weight": 0.44,
     "isMe": false
    }
   ],
@@ -7379,15 +7379,15 @@
    "gp": 37,
    "toi": 946,
    "components": {
-    "EVO": -2.7,
-    "EVD": 2.1,
-    "PPO": 0.2,
-    "SHD": 1.5,
-    "Pens": 0.8
+    "EVO": -2.4,
+    "EVD": 2.3,
+    "PPO": 0.3,
+    "SHD": 1.6,
+    "Pens": 0.9
    },
-   "total": 1.9,
+   "total": 2.7,
    "xGAR": 1.8,
-   "GAR": 2.3
+   "GAR": 3.8
   }
  ],
  "comps": [
@@ -7396,31 +7396,15 @@
    "team": "DAL",
    "pos": "D",
    "gp": 31,
-   "distance": 1.37,
-   "value": 58.9,
-   "goals": 3.2,
+   "distance": 1.38,
+   "value": 60.6,
+   "goals": 3.6,
    "components": {
-    "EVO": 0.0,
-    "EVD": 1.6,
+    "EVO": 0.1,
+    "EVD": 1.8,
     "PPO": -0.1,
-    "SHD": 0.9,
+    "SHD": 1.0,
     "Pens": 0.7
-   }
-  },
-  {
-   "name": "Yan Kuznetsov",
-   "team": "CGY",
-   "pos": "D",
-   "gp": 37,
-   "distance": 1.42,
-   "value": 46.7,
-   "goals": 1.4,
-   "components": {
-    "EVO": -1.6,
-    "EVD": 1.9,
-    "PPO": 0.0,
-    "SHD": 1.1,
-    "Pens": 0.0
    }
   },
   {
@@ -7428,24 +7412,40 @@
    "team": "NSH",
    "pos": "D",
    "gp": 37,
-   "distance": 1.5,
-   "value": 73.6,
-   "goals": 5.7,
+   "distance": 1.48,
+   "value": 75.4,
+   "goals": 6.2,
    "components": {
-    "EVO": 0.9,
-    "EVD": 2.6,
+    "EVO": 1.0,
+    "EVD": 2.8,
     "PPO": 0.0,
-    "SHD": 1.7,
+    "SHD": 1.8,
     "Pens": 0.6
+   }
+  },
+  {
+   "name": "Yan Kuznetsov",
+   "team": "CGY",
+   "pos": "D",
+   "gp": 37,
+   "distance": 1.51,
+   "value": 47.3,
+   "goals": 1.5,
+   "components": {
+    "EVO": -1.7,
+    "EVD": 2.1,
+    "PPO": 0.0,
+    "SHD": 1.1,
+    "Pens": 0.0
    }
   }
  ],
  "myComponents": {
-  "EVO": -2.7,
-  "EVD": 2.1,
-  "PPO": 0.2,
-  "SHD": 1.5,
-  "Pens": 0.8
+  "EVO": -2.4,
+  "EVD": 2.3,
+  "PPO": 0.3,
+  "SHD": 1.6,
+  "Pens": 0.9
  },
  "gameLog": [
   {
@@ -8367,5 +8367,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:46:18-08:00"
+ "updatedAt": "2026-12-25T07:09:35-08:00"
 }

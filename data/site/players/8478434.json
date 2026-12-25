@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 28.6,
-  "low": 19.8,
-  "high": 39.3,
-  "isolated": 33.9,
+  "value": 28.8,
+  "low": 20.0,
+  "high": 39.6,
+  "isolated": 34.8,
   "production": 26.6,
   "weightIsolated": 0.305,
   "sustainable": 34.0,
-  "results": 36.2,
-  "percentile": 16.0,
-  "goalsBlended": -0.6,
+  "results": 38.4,
+  "percentile": 16.3,
+  "goalsBlended": -0.5,
   "goalsSustainable": -0.9,
-  "goalsResults": -0.2,
+  "goalsResults": 0.2,
   "gameScore": -0.37,
   "blend": {
    "sustainable": 0.6,
@@ -148,10 +148,10 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -2.1,
-    "results": -1.7,
+    "results": -1.4,
     "shrink": 0.21,
     "repeat": 0.464,
-    "counted": -1.9
+    "counted": -1.8
    },
    {
     "key": "EVD",
@@ -175,7 +175,7 @@
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 0.5,
-    "results": 0.7,
+    "results": 0.8,
     "shrink": 0.07,
     "repeat": 0.199,
     "counted": 0.6
@@ -192,7 +192,7 @@
   ],
   "raw": {
    "xGAR": -0.9,
-   "GAR": -0.2,
+   "GAR": 0.2,
    "WAR": 0.0,
    "xWAR": -0.1,
    "toiAll": 403.9
@@ -210,66 +210,66 @@
    "CF/60": -5.02,
    "CA/60": -0.05
   },
-  "rank": 587,
+  "rank": 585,
   "neighbors": [
    {
-    "rank": 585,
-    "name": "Nico Sturm",
-    "team": "MIN",
+    "rank": 583,
+    "name": "Brendan Gallagher",
+    "team": "VAN",
     "gp": 25,
-    "pos": "C",
-    "value": 28.8,
-    "isolated": 28.1,
-    "production": 29.3,
+    "pos": "R",
+    "value": 28.9,
+    "isolated": 29.7,
+    "production": 28.9,
     "weight": 0.21,
     "isMe": false
    },
    {
-    "rank": 586,
-    "name": "Adam Klapka",
-    "team": "CGY",
-    "gp": 38,
+    "rank": 584,
+    "name": "Taylor Raddysh",
+    "team": "NYR",
+    "gp": 19,
     "pos": "R",
-    "value": 28.8,
-    "isolated": 19.7,
-    "production": 34.9,
-    "weight": 0.35,
+    "value": 28.9,
+    "isolated": 35.5,
+    "production": 28.0,
+    "weight": 0.15,
     "isMe": false
    },
    {
-    "rank": 587,
+    "rank": 585,
     "name": "Keegan Kolesar",
     "team": "DET",
     "gp": 37,
     "pos": "R",
-    "value": 28.6,
-    "isolated": 33.9,
+    "value": 28.8,
+    "isolated": 34.8,
     "production": 26.6,
     "weight": 0.31,
     "isMe": true
    },
    {
-    "rank": 588,
-    "name": "Jake McCabe",
-    "team": "TOR",
-    "gp": 39,
-    "pos": "D",
-    "value": 28.5,
-    "isolated": 27.7,
-    "production": 29.8,
-    "weight": 0.51,
+    "rank": 586,
+    "name": "Nick Cousins",
+    "team": "OTT",
+    "gp": 34,
+    "pos": "C",
+    "value": 28.7,
+    "isolated": 32.0,
+    "production": 27.8,
+    "weight": 0.27,
     "isMe": false
    },
    {
-    "rank": 589,
-    "name": "Trevor Zegras",
-    "team": "PHI",
-    "gp": 39,
-    "pos": "C",
-    "value": 28.5,
-    "isolated": 17.6,
-    "production": 40.6,
-    "weight": 0.46,
+    "rank": 587,
+    "name": "Jordan Greenway",
+    "team": "CHI",
+    "gp": 28,
+    "pos": "L",
+    "value": 28.6,
+    "isolated": 27.8,
+    "production": 29.2,
+    "weight": 0.27,
     "isMe": false
    }
   ],
@@ -7409,15 +7409,15 @@
    "gp": 37,
    "toi": 404,
    "components": {
-    "EVO": -1.9,
+    "EVO": -1.8,
     "EVD": 0.9,
     "PPO": 0.0,
     "SHD": 0.6,
     "Pens": -0.2
    },
-   "total": -0.6,
+   "total": -0.5,
    "xGAR": -0.9,
-   "GAR": -0.2
+   "GAR": 0.2
   }
  ],
  "comps": [
@@ -7426,14 +7426,14 @@
    "team": "TOR",
    "pos": "L",
    "gp": 39,
-   "distance": 0.44,
-   "value": 38.4,
-   "goals": 0.1,
+   "distance": 0.39,
+   "value": 38.8,
+   "goals": 0.2,
    "components": {
-    "EVO": -1.4,
-    "EVD": 1.3,
+    "EVO": -1.5,
+    "EVD": 1.4,
     "PPO": 0.0,
-    "SHD": 0.5,
+    "SHD": 0.6,
     "Pens": -0.3
    }
   },
@@ -7442,36 +7442,36 @@
    "team": "CBJ",
    "pos": "R",
    "gp": 22,
-   "distance": 0.82,
-   "value": 34.7,
-   "goals": -0.5,
+   "distance": 0.84,
+   "value": 34.2,
+   "goals": -0.6,
    "components": {
     "EVO": -1.0,
-    "EVD": -0.0,
+    "EVD": -0.1,
     "PPO": 0.0,
     "SHD": 0.5,
     "Pens": 0.0
    }
   },
   {
-   "name": "Erik Haula",
-   "team": "L.A",
+   "name": "Jordan Greenway",
+   "team": "CHI",
    "pos": "L",
-   "gp": 35,
-   "distance": 1.19,
-   "value": 39.7,
-   "goals": 0.3,
+   "gp": 28,
+   "distance": 1.17,
+   "value": 27.8,
+   "goals": -1.7,
    "components": {
-    "EVO": 0.3,
-    "EVD": 0.3,
-    "PPO": -0.2,
-    "SHD": 0.4,
-    "Pens": -0.5
+    "EVO": -1.2,
+    "EVD": -0.8,
+    "PPO": 0.0,
+    "SHD": 0.6,
+    "Pens": -0.2
    }
   }
  ],
  "myComponents": {
-  "EVO": -1.9,
+  "EVO": -1.8,
   "EVD": 0.9,
   "PPO": 0.0,
   "SHD": 0.6,
@@ -8397,5 +8397,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:37:15-08:00"
+ "updatedAt": "2026-12-25T06:03:04-08:00"
 }

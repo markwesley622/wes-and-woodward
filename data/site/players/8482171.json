@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 43.6,
-  "low": 31.9,
-  "high": 56.0,
-  "isolated": 52.6,
+  "value": 43.7,
+  "low": 32.1,
+  "high": 56.1,
+  "isolated": 53.1,
   "production": 39.8,
   "weightIsolated": 0.274,
   "sustainable": 54.1,
-  "results": 49.4,
-  "percentile": 47.8,
-  "goalsBlended": 2.3,
+  "results": 50.9,
+  "percentile": 47.4,
+  "goalsBlended": 2.4,
   "goalsSustainable": 2.6,
-  "goalsResults": 1.8,
+  "goalsResults": 2.1,
   "gameScore": 8.17,
   "blend": {
    "sustainable": 0.6,
@@ -148,19 +148,19 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": 2.4,
-    "results": 1.2,
+    "results": 1.3,
     "shrink": 0.19,
     "repeat": 0.464,
-    "counted": 1.9
+    "counted": 2.0
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 0.9,
-    "results": 1.2,
+    "results": 1.4,
     "shrink": 0.17,
     "repeat": 0.431,
-    "counted": 1.0
+    "counted": 1.1
    },
    {
     "key": "PPO",
@@ -192,7 +192,7 @@
   ],
   "raw": {
    "xGAR": 2.7,
-   "GAR": 1.8,
+   "GAR": 2.1,
    "WAR": 0.3,
    "xWAR": 0.4,
    "toiAll": 353.4
@@ -210,54 +210,18 @@
    "CF/60": -0.12,
    "CA/60": -0.2
   },
-  "rank": 365,
+  "rank": 368,
   "neighbors": [
    {
-    "rank": 363,
-    "name": "Jeremy Lauzon",
-    "team": "VGK",
-    "gp": 38,
-    "pos": "D",
-    "value": 43.9,
-    "isolated": 54.7,
-    "production": 35.2,
-    "weight": 0.44,
-    "isMe": false
-   },
-   {
-    "rank": 364,
+    "rank": 366,
     "name": "Alex Ovechkin",
     "team": "WSH",
     "gp": 34,
     "pos": "L",
-    "value": 43.7,
-    "isolated": 32.7,
+    "value": 43.9,
+    "isolated": 33.3,
     "production": 48.8,
     "weight": 0.33,
-    "isMe": false
-   },
-   {
-    "rank": 365,
-    "name": "William Wallinder",
-    "team": "DET",
-    "gp": 23,
-    "pos": "D",
-    "value": 43.6,
-    "isolated": 52.6,
-    "production": 39.8,
-    "weight": 0.27,
-    "isMe": true
-   },
-   {
-    "rank": 366,
-    "name": "Jack Drury",
-    "team": "NSH",
-    "gp": 37,
-    "pos": "C",
-    "value": 43.5,
-    "isolated": 48.7,
-    "production": 39.2,
-    "weight": 0.42,
     "isMe": false
    },
    {
@@ -266,10 +230,46 @@
     "team": "CGY",
     "gp": 37,
     "pos": "D",
-    "value": 43.5,
-    "isolated": 46.7,
+    "value": 43.7,
+    "isolated": 47.3,
     "production": 40.3,
     "weight": 0.44,
+    "isMe": false
+   },
+   {
+    "rank": 368,
+    "name": "William Wallinder",
+    "team": "DET",
+    "gp": 23,
+    "pos": "D",
+    "value": 43.7,
+    "isolated": 53.1,
+    "production": 39.8,
+    "weight": 0.27,
+    "isMe": true
+   },
+   {
+    "rank": 369,
+    "name": "Marcus Foligno",
+    "team": "MIN",
+    "gp": 25,
+    "pos": "L",
+    "value": 43.6,
+    "isolated": 48.7,
+    "production": 41.7,
+    "weight": 0.22,
+    "isMe": false
+   },
+   {
+    "rank": 370,
+    "name": "Erik Karlsson",
+    "team": "PIT",
+    "gp": 37,
+    "pos": "D",
+    "value": 43.5,
+    "isolated": 31.4,
+    "production": 57.3,
+    "weight": 0.53,
     "isMe": false
    }
   ],
@@ -7304,15 +7304,15 @@
    "gp": 23,
    "toi": 353,
    "components": {
-    "EVO": 1.9,
-    "EVD": 1.0,
+    "EVO": 2.0,
+    "EVD": 1.1,
     "PPO": 0.0,
     "SHD": -0.9,
     "Pens": 0.2
    },
-   "total": 2.2,
+   "total": 2.4,
    "xGAR": 2.7,
-   "GAR": 1.8
+   "GAR": 2.1
   }
  ],
  "comps": [
@@ -7321,12 +7321,12 @@
    "team": "NYI",
    "pos": "D",
    "gp": 26,
-   "distance": 0.5,
-   "value": 55.3,
-   "goals": 2.7,
+   "distance": 0.51,
+   "value": 57.1,
+   "goals": 3.0,
    "components": {
-    "EVO": 1.6,
-    "EVD": 1.6,
+    "EVO": 1.8,
+    "EVD": 1.8,
     "PPO": 0.0,
     "SHD": -0.6,
     "Pens": 0.1
@@ -7337,12 +7337,12 @@
    "team": "EDM",
    "pos": "D",
    "gp": 37,
-   "distance": 0.72,
-   "value": 60.9,
-   "goals": 3.6,
+   "distance": 0.74,
+   "value": 59.3,
+   "goals": 3.4,
    "components": {
     "EVO": 3.4,
-    "EVD": 0.8,
+    "EVD": 0.6,
     "PPO": -0.2,
     "SHD": -0.9,
     "Pens": 0.4
@@ -7353,21 +7353,21 @@
    "team": "FLA",
    "pos": "D",
    "gp": 37,
-   "distance": 0.77,
-   "value": 45.8,
-   "goals": 1.3,
+   "distance": 0.81,
+   "value": 44.0,
+   "goals": 1.0,
    "components": {
-    "EVO": 0.4,
+    "EVO": 0.3,
     "EVD": 1.7,
     "PPO": 0.0,
-    "SHD": -0.9,
+    "SHD": -1.0,
     "Pens": 0.0
    }
   }
  ],
  "myComponents": {
-  "EVO": 1.9,
-  "EVD": 1.0,
+  "EVO": 2.0,
+  "EVD": 1.1,
   "PPO": 0.0,
   "SHD": -0.9,
   "Pens": 0.2
@@ -7956,5 +7956,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:46:30-08:00"
+ "updatedAt": "2026-12-25T07:25:56-08:00"
 }

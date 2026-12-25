@@ -109,18 +109,18 @@
   }
  },
  "score": {
-  "value": 35.6,
-  "low": 24.2,
-  "high": 48.9,
-  "isolated": 26.4,
+  "value": 36.1,
+  "low": 24.6,
+  "high": 49.4,
+  "isolated": 28.9,
   "production": 37.4,
   "weightIsolated": 0.156,
   "sustainable": 30.4,
-  "results": 23.3,
-  "percentile": 30.3,
-  "goalsBlended": -2.0,
+  "results": 29.5,
+  "percentile": 31.8,
+  "goalsBlended": -1.5,
   "goalsSustainable": -1.6,
-  "goalsResults": -2.5,
+  "goalsResults": -1.3,
   "gameScore": 6.73,
   "blend": {
    "sustainable": 0.6,
@@ -158,7 +158,7 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -0.6,
-    "results": -0.7,
+    "results": -0.5,
     "shrink": 0.11,
     "repeat": 0.464,
     "counted": -0.6
@@ -167,19 +167,19 @@
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -1.2,
-    "results": -1.9,
+    "results": -1.4,
     "shrink": 0.1,
     "repeat": 0.431,
-    "counted": -1.5
+    "counted": -1.3
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 0.0,
-    "results": -0.1,
+    "results": 0.4,
     "shrink": 0.08,
     "repeat": 0.371,
-    "counted": -0.0
+    "counted": 0.2
    },
    {
     "key": "SHD",
@@ -202,8 +202,8 @@
   ],
   "raw": {
    "xGAR": -1.6,
-   "GAR": -2.5,
-   "WAR": -0.4,
+   "GAR": -1.3,
+   "WAR": -0.2,
    "xWAR": -0.3,
    "toiAll": 184.6
   },
@@ -224,26 +224,26 @@
   "neighbors": [
    {
     "rank": 441,
-    "name": "Pius Suter",
-    "team": "STL",
-    "gp": 39,
-    "pos": "C",
-    "value": 38.4,
-    "isolated": 35.1,
-    "production": 40.3,
-    "weight": 0.39,
+    "name": "Adam Engstrom",
+    "team": "MTL",
+    "gp": 25,
+    "pos": "D",
+    "value": 38.6,
+    "isolated": 37.3,
+    "production": 38.7,
+    "weight": 0.25,
     "isMe": false
    },
    {
     "rank": 442,
-    "name": "Tom Wilson",
-    "team": "WSH",
-    "gp": 34,
-    "pos": "R",
-    "value": 38.4,
-    "isolated": 21.0,
-    "production": 53.0,
-    "weight": 0.41,
+    "name": "Jamie Drysdale",
+    "team": "PHI",
+    "gp": 39,
+    "pos": "D",
+    "value": 38.5,
+    "isolated": 29.6,
+    "production": 49.4,
+    "weight": 0.54,
     "isMe": false
    },
    {
@@ -252,34 +252,34 @@
     "team": "MTL",
     "gp": 22,
     "pos": "C",
-    "value": 38.4,
-    "isolated": 41.6,
+    "value": 38.3,
+    "isolated": 41.2,
     "production": 37.4,
     "weight": 0.21,
     "isMe": true
    },
    {
     "rank": 444,
-    "name": "Mathieu Olivier",
-    "team": "CBJ",
-    "gp": 22,
-    "pos": "R",
-    "value": 38.4,
-    "isolated": 34.7,
-    "production": 39.5,
-    "weight": 0.26,
+    "name": "Chris Kreider",
+    "team": "MTL",
+    "gp": 20,
+    "pos": "L",
+    "value": 38.3,
+    "isolated": 28.9,
+    "production": 40.8,
+    "weight": 0.22,
     "isMe": false
    },
    {
     "rank": 445,
-    "name": "Anton Frondell",
-    "team": "CHI",
-    "gp": 35,
-    "pos": "C",
-    "value": 38.4,
-    "isolated": 27.9,
-    "production": 45.9,
-    "weight": 0.4,
+    "name": "Mathieu Olivier",
+    "team": "CBJ",
+    "gp": 22,
+    "pos": "R",
+    "value": 38.2,
+    "isolated": 34.2,
+    "production": 39.5,
+    "weight": 0.26,
     "isMe": false
    }
   ],
@@ -7420,14 +7420,14 @@
    "toi": 185,
    "components": {
     "EVO": -0.6,
-    "EVD": -1.5,
-    "PPO": -0.0,
+    "EVD": -1.3,
+    "PPO": 0.2,
     "SHD": 0.0,
     "Pens": 0.2
    },
-   "total": -1.9,
+   "total": -1.5,
    "xGAR": -1.6,
-   "GAR": -2.5
+   "GAR": -1.3
   }
  ],
  "comps": [
@@ -7437,11 +7437,11 @@
    "pos": "C",
    "gp": 16,
    "distance": 0.62,
-   "value": 38.8,
-   "goals": 0.2,
+   "value": 39.9,
+   "goals": 0.4,
    "components": {
     "EVO": 0.1,
-    "EVD": 0.3,
+    "EVD": 0.4,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": -0.2
@@ -7452,31 +7452,31 @@
    "team": "MTL",
    "pos": "C",
    "gp": 23,
-   "distance": 0.66,
-   "value": 36.1,
+   "distance": 0.63,
+   "value": 35.5,
    "goals": -0.3,
    "components": {
-    "EVO": 0.2,
-    "EVD": -0.2,
+    "EVO": 0.1,
+    "EVD": -0.1,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": -0.3
    }
   },
   {
-   "name": "Mark Kastelic",
-   "team": "BOS",
+   "name": "Roger McQueen",
+   "team": "ANA",
    "pos": "C",
-   "gp": 37,
+   "gp": 23,
    "distance": 0.67,
-   "value": 33.3,
-   "goals": -0.7,
+   "value": 32.0,
+   "goals": -0.9,
    "components": {
-    "EVO": -0.4,
-    "EVD": -0.3,
-    "PPO": 0.1,
-    "SHD": 0.1,
-    "Pens": -0.2
+    "EVO": -1.1,
+    "EVD": 0.4,
+    "PPO": 0.3,
+    "SHD": 0.0,
+    "Pens": -0.6
    }
   }
  ],
@@ -8383,5 +8383,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-24T07:46:57-08:00"
+ "updatedAt": "2026-12-25T07:26:20-08:00"
 }

@@ -109,18 +109,18 @@
   }
  },
  "score": {
-  "value": 24.6,
-  "low": 16.0,
-  "high": 35.9,
-  "isolated": 31.1,
+  "value": 24.4,
+  "low": 15.9,
+  "high": 35.7,
+  "isolated": 30.2,
   "production": 23.5,
   "weightIsolated": 0.193,
   "sustainable": 32.9,
-  "results": 30.7,
-  "percentile": 7.7,
-  "goalsBlended": -1.1,
+  "results": 28.4,
+  "percentile": 7.2,
+  "goalsBlended": -1.3,
   "goalsSustainable": -1.1,
-  "goalsResults": -1.1,
+  "goalsResults": -1.5,
   "gameScore": -2.72,
   "blend": {
    "sustainable": 0.6,
@@ -158,16 +158,16 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -1.5,
-    "results": -1.0,
+    "results": -1.5,
     "shrink": 0.13,
     "repeat": 0.464,
-    "counted": -1.3
+    "counted": -1.5
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 0.7,
-    "results": 0.4,
+    "results": 0.5,
     "shrink": 0.12,
     "repeat": 0.431,
     "counted": 0.6
@@ -202,7 +202,7 @@
   ],
   "raw": {
    "xGAR": -1.2,
-   "GAR": -1.1,
+   "GAR": -1.5,
    "WAR": -0.2,
    "xWAR": -0.2,
    "toiAll": 234.6
@@ -220,66 +220,66 @@
    "CF/60": -1.74,
    "CA/60": -0.08
   },
-  "rank": 645,
+  "rank": 649,
   "neighbors": [
    {
-    "rank": 643,
-    "name": "Jake Walman",
-    "team": "EDM",
-    "gp": 18,
+    "rank": 647,
+    "name": "Noah Laba",
+    "team": "NYR",
+    "gp": 38,
+    "pos": "C",
+    "value": 24.5,
+    "isolated": 18.7,
+    "production": 29.1,
+    "weight": 0.38,
+    "isMe": false
+   },
+   {
+    "rank": 648,
+    "name": "Alberts Smits",
+    "team": "NYR",
+    "gp": 17,
     "pos": "D",
-    "value": 24.9,
-    "isolated": 34.7,
-    "production": 23.1,
-    "weight": 0.21,
+    "value": 24.4,
+    "isolated": 26.8,
+    "production": 24.2,
+    "weight": 0.2,
     "isMe": false
    },
    {
-    "rank": 644,
-    "name": "Drew O'Connor",
-    "team": "VAN",
-    "gp": 39,
-    "pos": "L",
-    "value": 24.9,
-    "isolated": 19.2,
-    "production": 30.4,
-    "weight": 0.42,
-    "isMe": false
-   },
-   {
-    "rank": 645,
+    "rank": 649,
     "name": "Nate Danielson",
     "team": "DET",
     "gp": 21,
     "pos": "C",
-    "value": 24.6,
-    "isolated": 31.1,
+    "value": 24.4,
+    "isolated": 30.2,
     "production": 23.5,
     "weight": 0.19,
     "isMe": true
    },
    {
-    "rank": 646,
-    "name": "Nicolas Deslauriers",
-    "team": "CAR",
-    "gp": 18,
-    "pos": "L",
-    "value": 24.6,
-    "isolated": 23.0,
-    "production": 25.2,
-    "weight": 0.14,
+    "rank": 650,
+    "name": "Daemon Hunt",
+    "team": "MIN",
+    "gp": 11,
+    "pos": "D",
+    "value": 23.9,
+    "isolated": 33.2,
+    "production": 24.1,
+    "weight": 0.13,
     "isMe": false
    },
    {
-    "rank": 647,
-    "name": "Alberts Smits",
-    "team": "NYR",
-    "gp": 17,
-    "pos": "D",
-    "value": 24.5,
-    "isolated": 27.0,
-    "production": 24.2,
-    "weight": 0.2,
+    "rank": 651,
+    "name": "Tyler Seguin",
+    "team": "DAL",
+    "gp": 33,
+    "pos": "C",
+    "value": 23.9,
+    "isolated": 11.7,
+    "production": 34.2,
+    "weight": 0.35,
     "isMe": false
    }
   ],
@@ -7329,15 +7329,15 @@
    "gp": 21,
    "toi": 235,
    "components": {
-    "EVO": -1.3,
+    "EVO": -1.5,
     "EVD": 0.6,
     "PPO": -0.0,
     "SHD": 0.1,
     "Pens": -0.4
    },
-   "total": -1.0,
+   "total": -1.2,
    "xGAR": -1.2,
-   "GAR": -1.1
+   "GAR": -1.5
   }
  ],
  "comps": [
@@ -7346,8 +7346,8 @@
    "team": "EDM",
    "pos": "C",
    "gp": 15,
-   "distance": 0.31,
-   "value": 35.5,
+   "distance": 0.34,
+   "value": 35.1,
    "goals": -0.4,
    "components": {
     "EVO": -0.9,
@@ -7362,36 +7362,36 @@
    "team": "BUF",
    "pos": "C",
    "gp": 26,
-   "distance": 0.44,
-   "value": 32.7,
-   "goals": -0.8,
+   "distance": 0.45,
+   "value": 33.3,
+   "goals": -0.7,
    "components": {
     "EVO": -1.4,
     "EVD": 0.6,
     "PPO": 0.0,
-    "SHD": 0.1,
+    "SHD": 0.2,
     "Pens": -0.1
    }
   },
   {
-   "name": "Roger McQueen",
-   "team": "ANA",
+   "name": "Jacob Quillan",
+   "team": "VAN",
    "pos": "C",
-   "gp": 23,
-   "distance": 0.45,
-   "value": 31.5,
-   "goals": -1.0,
+   "gp": 18,
+   "distance": 0.48,
+   "value": 30.0,
+   "goals": -1.3,
    "components": {
-    "EVO": -1.1,
+    "EVO": -1.5,
     "EVD": 0.4,
-    "PPO": 0.3,
-    "SHD": 0.0,
-    "Pens": -0.6
+    "PPO": 0.0,
+    "SHD": -0.0,
+    "Pens": -0.1
    }
   }
  ],
  "myComponents": {
-  "EVO": -1.3,
+  "EVO": -1.5,
   "EVD": 0.6,
   "PPO": -0.0,
   "SHD": 0.1,
@@ -7933,5 +7933,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:35:50-08:00"
+ "updatedAt": "2026-12-25T05:38:52-08:00"
 }

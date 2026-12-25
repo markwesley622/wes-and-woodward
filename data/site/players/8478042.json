@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 34.8,
-  "low": 25.8,
-  "high": 45.0,
-  "isolated": 14.6,
+  "value": 35.2,
+  "low": 26.2,
+  "high": 45.5,
+  "isolated": 15.1,
   "production": 56.8,
   "weightIsolated": 0.443,
   "sustainable": 16.6,
-  "results": 15.0,
-  "percentile": 28.6,
-  "goalsBlended": -4.7,
+  "results": 16.2,
+  "percentile": 29.6,
+  "goalsBlended": -4.6,
   "goalsSustainable": -4.9,
-  "goalsResults": -4.5,
+  "goalsResults": -4.2,
   "gameScore": 18.02,
   "blend": {
    "sustainable": 0.6,
@@ -148,28 +148,28 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -2.0,
-    "results": -1.2,
+    "results": -0.5,
     "shrink": 0.3,
     "repeat": 0.464,
-    "counted": -1.7
+    "counted": -1.4
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -4.5,
-    "results": -4.3,
+    "results": -5.0,
     "shrink": 0.27,
     "repeat": 0.431,
-    "counted": -4.4
+    "counted": -4.7
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 1.0,
-    "results": 0.6,
+    "results": 0.7,
     "shrink": 0.23,
     "repeat": 0.371,
-    "counted": 0.8
+    "counted": 0.9
    },
    {
     "key": "SHD",
@@ -184,15 +184,15 @@
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.6,
-    "results": 0.4,
+    "results": 0.6,
     "shrink": 0.36,
     "repeat": 0.536,
-    "counted": 0.5
+    "counted": 0.6
    }
   ],
   "raw": {
    "xGAR": -4.8,
-   "GAR": -4.5,
+   "GAR": -4.2,
    "WAR": -0.7,
    "xWAR": -0.7,
    "toiAll": 658.2
@@ -210,66 +210,66 @@
    "CF/60": 0.65,
    "CA/60": 3.36
   },
-  "rank": 499,
+  "rank": 492,
   "neighbors": [
    {
-    "rank": 497,
-    "name": "Scott Sabourin",
+    "rank": 490,
+    "name": "Mavrik Bourque",
+    "team": "NSH",
+    "gp": 32,
+    "pos": "C",
+    "value": 35.4,
+    "isolated": 22.5,
+    "production": 43.9,
+    "weight": 0.36,
+    "isMe": false
+   },
+   {
+    "rank": 491,
+    "name": "Yanni Gourde",
     "team": "T.B",
-    "gp": 21,
-    "pos": "R",
-    "value": 34.9,
-    "isolated": 42.3,
-    "production": 33.5,
-    "weight": 0.17,
+    "gp": 17,
+    "pos": "C",
+    "value": 35.3,
+    "isolated": 45.1,
+    "production": 32.8,
+    "weight": 0.21,
     "isMe": false
    },
    {
-    "rank": 498,
-    "name": "Jagger Firkus",
-    "team": "SEA",
-    "gp": 12,
-    "pos": "R",
-    "value": 34.9,
-    "isolated": 41.0,
-    "production": 33.9,
-    "weight": 0.13,
-    "isMe": false
-   },
-   {
-    "rank": 499,
+    "rank": 492,
     "name": "Viktor Arvidsson",
     "team": "DET",
     "gp": 37,
     "pos": "L",
-    "value": 34.8,
-    "isolated": 14.6,
+    "value": 35.2,
+    "isolated": 15.1,
     "production": 56.8,
     "weight": 0.44,
     "isMe": true
    },
    {
-    "rank": 500,
+    "rank": 493,
+    "name": "Elias Salomonsson",
+    "team": "WPG",
+    "gp": 21,
+    "pos": "D",
+    "value": 35.2,
+    "isolated": 38.8,
+    "production": 33.6,
+    "weight": 0.3,
+    "isMe": false
+   },
+   {
+    "rank": 494,
     "name": "Arber Xhekaj",
     "team": "MTL",
     "gp": 37,
     "pos": "D",
-    "value": 34.8,
-    "isolated": 34.2,
+    "value": 35.1,
+    "isolated": 35.1,
     "production": 35.1,
     "weight": 0.37,
-    "isMe": false
-   },
-   {
-    "rank": 501,
-    "name": "Tony Deangelo",
-    "team": "NYI",
-    "gp": 33,
-    "pos": "D",
-    "value": 34.7,
-    "isolated": 32.2,
-    "production": 36.5,
-    "weight": 0.42,
     "isMe": false
    }
   ],
@@ -7484,15 +7484,15 @@
    "gp": 37,
    "toi": 658,
    "components": {
-    "EVO": -1.7,
-    "EVD": -4.4,
-    "PPO": 0.8,
+    "EVO": -1.4,
+    "EVD": -4.7,
+    "PPO": 0.9,
     "SHD": 0.0,
-    "Pens": 0.5
+    "Pens": 0.6
    },
-   "total": -4.8,
+   "total": -4.6,
    "xGAR": -4.8,
-   "GAR": -4.5
+   "GAR": -4.2
   }
  ],
  "comps": [
@@ -7501,13 +7501,13 @@
    "team": "PIT",
    "pos": "R",
    "gp": 34,
-   "distance": 1.35,
-   "value": 28.1,
+   "distance": 1.38,
+   "value": 28.5,
    "goals": -1.6,
    "components": {
-    "EVO": -0.7,
-    "EVD": -2.8,
-    "PPO": 0.9,
+    "EVO": -0.6,
+    "EVD": -2.9,
+    "PPO": 1.0,
     "SHD": -0.0,
     "Pens": 1.0
    }
@@ -7517,9 +7517,9 @@
    "team": "PHI",
    "pos": "R",
    "gp": 29,
-   "distance": 1.56,
-   "value": 31.0,
-   "goals": -1.1,
+   "distance": 1.62,
+   "value": 30.5,
+   "goals": -1.2,
    "components": {
     "EVO": -0.6,
     "EVD": -2.3,
@@ -7529,28 +7529,28 @@
    }
   },
   {
-   "name": "Victor Eklund",
-   "team": "NYI",
+   "name": "Jonathan Lekkerimaki",
+   "team": "VAN",
    "pos": "R",
-   "gp": 37,
-   "distance": 1.77,
-   "value": 26.3,
-   "goals": -2.0,
+   "gp": 39,
+   "distance": 1.89,
+   "value": 39.2,
+   "goals": 0.3,
    "components": {
-    "EVO": 0.8,
-    "EVD": -3.1,
-    "PPO": 0.5,
+    "EVO": 0.9,
+    "EVD": -2.5,
+    "PPO": 1.6,
     "SHD": 0.0,
-    "Pens": -0.2
+    "Pens": 0.3
    }
   }
  ],
  "myComponents": {
-  "EVO": -1.7,
-  "EVD": -4.4,
-  "PPO": 0.8,
+  "EVO": -1.4,
+  "EVD": -4.7,
+  "PPO": 0.9,
   "SHD": 0.0,
-  "Pens": 0.5
+  "Pens": 0.6
  },
  "gameLog": [
   {
@@ -8472,5 +8472,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:01:41-08:00"
+ "updatedAt": "2026-12-25T05:16:55-08:00"
 }

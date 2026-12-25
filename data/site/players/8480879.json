@@ -112,11 +112,11 @@
   "value": 27.5,
   "low": 22.6,
   "high": 33.2,
-  "isolated": 37.9,
+  "isolated": 37.8,
   "production": 27.6,
   "weightIsolated": 0.012,
   "sustainable": 38.9,
-  "results": 38.1,
+  "results": 37.8,
   "percentile": 14.3,
   "goalsBlended": 0.0,
   "goalsSustainable": 0.0,
@@ -7366,31 +7366,15 @@
  ],
  "comps": [
   {
-   "name": "Mario Ferraro",
-   "team": "WPG",
-   "pos": "D",
-   "gp": 39,
-   "distance": 0.24,
-   "value": 39.1,
-   "goals": 0.2,
-   "components": {
-    "EVO": 0.5,
-    "EVD": -0.3,
-    "PPO": 0.0,
-    "SHD": -0.0,
-    "Pens": 0.1
-   }
-  },
-  {
    "name": "Nick Desimone",
    "team": "UTA",
    "pos": "D",
    "gp": 16,
-   "distance": 0.34,
-   "value": 34.5,
+   "distance": 0.32,
+   "value": 34.6,
    "goals": -0.5,
    "components": {
-    "EVO": -0.7,
+    "EVO": -0.6,
     "EVD": 0.2,
     "PPO": 0.0,
     "SHD": 0.0,
@@ -7402,15 +7386,31 @@
    "team": "MTL",
    "pos": "D",
    "gp": 11,
-   "distance": 0.38,
-   "value": 32.1,
-   "goals": -0.9,
+   "distance": 0.33,
+   "value": 33.7,
+   "goals": -0.6,
    "components": {
-    "EVO": -0.5,
-    "EVD": -0.2,
+    "EVO": -0.4,
+    "EVD": -0.0,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": -0.2
+   }
+  },
+  {
+   "name": "Mario Ferraro",
+   "team": "WPG",
+   "pos": "D",
+   "gp": 39,
+   "distance": 0.35,
+   "value": 39.4,
+   "goals": 0.3,
+   "components": {
+    "EVO": 0.6,
+    "EVD": -0.4,
+    "PPO": 0.0,
+    "SHD": 0.0,
+    "Pens": 0.1
    }
   }
  ],
@@ -7477,5 +7477,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:39:15-08:00"
+ "updatedAt": "2026-12-25T06:09:12-08:00"
 }

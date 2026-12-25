@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 79.8,
-  "low": 72.2,
-  "high": 85.8,
-  "isolated": 66.8,
+  "value": 80.2,
+  "low": 72.6,
+  "high": 86.1,
+  "isolated": 67.8,
   "production": 86.2,
   "weightIsolated": 0.467,
   "sustainable": 57.6,
-  "results": 77.7,
-  "percentile": 90.6,
-  "goalsBlended": 4.5,
+  "results": 79.7,
+  "percentile": 91.1,
+  "goalsBlended": 4.8,
   "goalsSustainable": 3.2,
-  "goalsResults": 6.5,
+  "goalsResults": 7.1,
   "gameScore": 40.27,
   "blend": {
    "sustainable": 0.6,
@@ -157,19 +157,19 @@
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 1.9,
-    "results": 2.0,
+    "results": 2.3,
     "shrink": 0.29,
     "repeat": 0.431,
-    "counted": 1.9
+    "counted": 2.1
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": -1.6,
-    "results": 0.5,
+    "results": 0.6,
     "shrink": 0.24,
     "repeat": 0.371,
-    "counted": -0.8
+    "counted": -0.7
    },
    {
     "key": "SHD",
@@ -184,16 +184,16 @@
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.7,
-    "results": 0.5,
+    "results": 0.7,
     "shrink": 0.38,
     "repeat": 0.536,
-    "counted": 0.6
+    "counted": 0.7
    }
   ],
   "raw": {
    "xGAR": 3.1,
-   "GAR": 6.4,
-   "WAR": 1.0,
+   "GAR": 7.1,
+   "WAR": 1.1,
    "xWAR": 0.5,
    "toiAll": 710.4
   },
@@ -210,64 +210,64 @@
    "CF/60": 2.24,
    "CA/60": -1.94
   },
-  "rank": 66,
+  "rank": 62,
   "neighbors": [
    {
-    "rank": 64,
-    "name": "Jake Neighbours",
-    "team": "STL",
-    "gp": 39,
-    "pos": "L",
-    "value": 80.2,
-    "isolated": 82.2,
-    "production": 76.2,
-    "weight": 0.43,
+    "rank": 60,
+    "name": "Carter Verhaeghe",
+    "team": "FLA",
+    "gp": 37,
+    "pos": "C",
+    "value": 81.2,
+    "isolated": 82.0,
+    "production": 78.3,
+    "weight": 0.45,
     "isMe": false
    },
    {
-    "rank": 65,
-    "name": "Sean Walker",
-    "team": "CAR",
+    "rank": 61,
+    "name": "Mitch Marner",
+    "team": "VGK",
     "gp": 36,
-    "pos": "D",
-    "value": 80.0,
-    "isolated": 74.9,
-    "production": 82.1,
-    "weight": 0.48,
+    "pos": "R",
+    "value": 81.2,
+    "isolated": 65.1,
+    "production": 89.2,
+    "weight": 0.49,
     "isMe": false
    },
    {
-    "rank": 66,
+    "rank": 62,
     "name": "Alex Debrincat",
     "team": "DET",
     "gp": 37,
     "pos": "R",
-    "value": 79.8,
-    "isolated": 66.8,
+    "value": 80.2,
+    "isolated": 67.8,
     "production": 86.2,
     "weight": 0.47,
     "isMe": true
    },
    {
-    "rank": 67,
-    "name": "Lucas Raymond",
-    "team": "DET",
-    "gp": 37,
+    "rank": 63,
+    "name": "Jake Neighbours",
+    "team": "STL",
+    "gp": 39,
     "pos": "L",
-    "value": 79.8,
-    "isolated": 72.7,
-    "production": 83.1,
-    "weight": 0.47,
+    "value": 80.2,
+    "isolated": 82.1,
+    "production": 76.2,
+    "weight": 0.43,
     "isMe": false
    },
    {
-    "rank": 68,
+    "rank": 64,
     "name": "Tristan Luneau",
     "team": "ANA",
     "gp": 39,
     "pos": "D",
-    "value": 79.6,
-    "isolated": 82.6,
+    "value": 80.1,
+    "isolated": 83.5,
     "production": 73.3,
     "weight": 0.5,
     "isMe": false
@@ -7440,14 +7440,14 @@
    "toi": 710,
    "components": {
     "EVO": 2.7,
-    "EVD": 1.9,
-    "PPO": -0.8,
+    "EVD": 2.1,
+    "PPO": -0.7,
     "SHD": 0.0,
-    "Pens": 0.6
+    "Pens": 0.7
    },
-   "total": 4.4,
+   "total": 4.8,
    "xGAR": 3.1,
-   "GAR": 6.4
+   "GAR": 7.1
   }
  ],
  "comps": [
@@ -7456,15 +7456,15 @@
    "team": "NYI",
    "pos": "L",
    "gp": 37,
-   "distance": 0.66,
-   "value": 66.4,
-   "goals": 4.5,
+   "distance": 0.59,
+   "value": 67.2,
+   "goals": 4.7,
    "components": {
-    "EVO": 2.5,
-    "EVD": 1.6,
-    "PPO": -0.3,
+    "EVO": 2.6,
+    "EVD": 1.7,
+    "PPO": -0.4,
     "SHD": -0.1,
-    "Pens": 0.8
+    "Pens": 0.9
    }
   },
   {
@@ -7472,40 +7472,40 @@
    "team": "CBJ",
    "pos": "R",
    "gp": 36,
-   "distance": 1.17,
-   "value": 68.2,
-   "goals": 4.8,
+   "distance": 1.03,
+   "value": 69.6,
+   "goals": 5.1,
    "components": {
-    "EVO": 1.2,
-    "EVD": 2.8,
+    "EVO": 1.4,
+    "EVD": 2.9,
     "PPO": -0.4,
     "SHD": 0.1,
     "Pens": 1.1
    }
   },
   {
-   "name": "Andre Burakovsky",
-   "team": "OTT",
-   "pos": "L",
-   "gp": 19,
-   "distance": 1.19,
-   "value": 47.1,
-   "goals": 1.5,
+   "name": "Sam O'Reilly",
+   "team": "T.B",
+   "pos": "R",
+   "gp": 15,
+   "distance": 1.1,
+   "value": 58.2,
+   "goals": 3.2,
    "components": {
-    "EVO": 0.7,
-    "EVD": 1.1,
-    "PPO": -0.6,
+    "EVO": 1.2,
+    "EVD": 1.6,
+    "PPO": 0.0,
     "SHD": 0.0,
-    "Pens": 0.2
+    "Pens": 0.4
    }
   }
  ],
  "myComponents": {
   "EVO": 2.7,
-  "EVD": 1.9,
-  "PPO": -0.8,
+  "EVD": 2.1,
+  "PPO": -0.7,
   "SHD": 0.0,
-  "Pens": 0.6
+  "Pens": 0.7
  },
  "gameLog": [
   {
@@ -8427,5 +8427,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:36:01-08:00"
+ "updatedAt": "2026-12-25T05:39:03-08:00"
 }
