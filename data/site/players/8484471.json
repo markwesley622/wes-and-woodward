@@ -99,18 +99,18 @@
   }
  },
  "score": {
-  "value": 73.0,
-  "low": 63.8,
-  "high": 80.5,
-  "isolated": 72.2,
+  "value": 73.1,
+  "low": 64.0,
+  "high": 80.6,
+  "isolated": 72.4,
   "production": 71.4,
   "weightIsolated": 0.451,
   "sustainable": 74.4,
-  "results": 64.6,
+  "results": 65.7,
   "percentile": 84.4,
-  "goalsBlended": 5.5,
+  "goalsBlended": 5.6,
   "goalsSustainable": 6.4,
-  "goalsResults": 4.1,
+  "goalsResults": 4.4,
   "gameScore": 27.19,
   "blend": {
    "sustainable": 0.6,
@@ -148,7 +148,7 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": 5.2,
-    "results": 3.6,
+    "results": 3.7,
     "shrink": 0.31,
     "repeat": 0.464,
     "counted": 4.6
@@ -157,28 +157,28 @@
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 1.0,
-    "results": 1.1,
+    "results": 1.5,
     "shrink": 0.28,
     "repeat": 0.431,
-    "counted": 1.0
+    "counted": 1.2
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 0.2,
-    "results": -0.7,
+    "results": -1.0,
     "shrink": 0.23,
     "repeat": 0.371,
-    "counted": -0.2
+    "counted": -0.3
    },
    {
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 0.0,
-    "results": 0.1,
+    "results": 0.2,
     "shrink": 0.11,
     "repeat": 0.199,
-    "counted": 0.0
+    "counted": 0.1
    },
    {
     "key": "Pens",
@@ -192,8 +192,8 @@
   ],
   "raw": {
    "xGAR": 6.5,
-   "GAR": 4.2,
-   "WAR": 0.6,
+   "GAR": 4.4,
+   "WAR": 0.7,
    "xWAR": 1.0,
    "toiAll": 675.5
   },
@@ -218,8 +218,8 @@
     "team": "TOR",
     "gp": 39,
     "pos": "D",
-    "value": 73.7,
-    "isolated": 84.9,
+    "value": 73.3,
+    "isolated": 84.5,
     "production": 56.3,
     "weight": 0.48,
     "isMe": false
@@ -242,34 +242,34 @@
     "team": "DET",
     "gp": 37,
     "pos": "C",
-    "value": 73.0,
-    "isolated": 72.2,
+    "value": 73.1,
+    "isolated": 72.4,
     "production": 71.4,
     "weight": 0.45,
     "isMe": true
    },
    {
     "rank": 110,
-    "name": "Dylan Holloway",
-    "team": "STL",
+    "name": "Noah Cates",
+    "team": "PHI",
     "gp": 39,
     "pos": "L",
-    "value": 72.6,
-    "isolated": 62.5,
-    "production": 77.7,
-    "weight": 0.45,
+    "value": 73.0,
+    "isolated": 84.7,
+    "production": 61.0,
+    "weight": 0.38,
     "isMe": false
    },
    {
     "rank": 111,
-    "name": "Jack Roslovic",
-    "team": "TOR",
+    "name": "Matvei Michkov",
+    "team": "PHI",
     "gp": 36,
-    "pos": "C",
-    "value": 72.2,
-    "isolated": 63.4,
-    "production": 75.9,
-    "weight": 0.42,
+    "pos": "R",
+    "value": 72.7,
+    "isolated": 79.9,
+    "production": 64.8,
+    "weight": 0.4,
     "isMe": false
    }
   ],
@@ -7320,14 +7320,14 @@
    "toi": 676,
    "components": {
     "EVO": 4.6,
-    "EVD": 1.0,
-    "PPO": -0.2,
-    "SHD": 0.0,
+    "EVD": 1.2,
+    "PPO": -0.3,
+    "SHD": 0.1,
     "Pens": 0.0
    },
-   "total": 5.4,
+   "total": 5.6,
    "xGAR": 6.5,
-   "GAR": 4.2
+   "GAR": 4.4
   }
  ],
  "comps": [
@@ -7336,15 +7336,15 @@
    "team": "BOS",
    "pos": "C",
    "gp": 29,
-   "distance": 0.47,
-   "value": 69.1,
+   "distance": 0.52,
+   "value": 68.5,
    "goals": 4.9,
    "components": {
-    "EVO": 3.6,
-    "EVD": 1.4,
+    "EVO": 3.5,
+    "EVD": 1.5,
     "PPO": -0.1,
     "SHD": 0.0,
-    "Pens": -0.0
+    "Pens": 0.0
    }
   },
   {
@@ -7352,11 +7352,11 @@
    "team": "MTL",
    "pos": "C",
    "gp": 31,
-   "distance": 0.75,
-   "value": 66.3,
-   "goals": 4.4,
+   "distance": 0.71,
+   "value": 67.8,
+   "goals": 4.8,
    "components": {
-    "EVO": 4.3,
+    "EVO": 4.6,
     "EVD": 1.0,
     "PPO": -0.4,
     "SHD": 0.1,
@@ -7364,27 +7364,27 @@
    }
   },
   {
-   "name": "Berkly Catton",
-   "team": "SEA",
+   "name": "Jesperi Kotkaniemi",
+   "team": "CAR",
    "pos": "C",
-   "gp": 24,
-   "distance": 0.75,
-   "value": 68.1,
-   "goals": 4.7,
+   "gp": 25,
+   "distance": 0.79,
+   "value": 69.3,
+   "goals": 5.0,
    "components": {
-    "EVO": 4.6,
-    "EVD": 0.0,
-    "PPO": 0.0,
+    "EVO": 4.0,
+    "EVD": 1.5,
+    "PPO": -0.1,
     "SHD": 0.0,
-    "Pens": 0.1
+    "Pens": -0.5
    }
   }
  ],
  "myComponents": {
   "EVO": 4.6,
-  "EVD": 1.0,
-  "PPO": -0.2,
-  "SHD": 0.0,
+  "EVD": 1.2,
+  "PPO": -0.3,
+  "SHD": 0.1,
   "Pens": 0.0
  },
  "gameLog": [
@@ -8307,5 +8307,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-24T07:36:23-08:00"
+ "updatedAt": "2026-12-26T07:44:32-08:00"
 }
