@@ -44,6 +44,23 @@
    "so": null,
    "coef": 0.113,
    "status": "rostered"
+  },
+  {
+   "league": "QMJHL",
+   "team": "Gatineau Olympiques",
+   "gp": 1,
+   "g": 1,
+   "a": 1,
+   "pts": 2,
+   "pm": 1,
+   "pim": 0,
+   "gaa": null,
+   "svp": null,
+   "w": null,
+   "l": null,
+   "so": null,
+   "coef": 0.113,
+   "status": "rostered"
   }
  ],
  "lastLines": [
@@ -153,6 +170,23 @@
      "so": null,
      "coef": 0.113,
      "status": "rostered"
+    },
+    {
+     "league": "QMJHL",
+     "team": "Gatineau Olympiques",
+     "gp": 1,
+     "g": 1,
+     "a": 1,
+     "pts": 2,
+     "pm": 1,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.113,
+     "status": "rostered"
     }
    ]
   }
@@ -164,19 +198,20 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Moncton Wildcats",
-  "gp": 33,
+  "gp": 34,
   "g": 5,
   "a": 14,
   "pts": 19,
   "pgp": 0.576,
   "lineGp": 33,
-  "nhle": 0.065,
-  "nhlePace": 5.5,
+  "nhle": 0.07,
+  "nhlePace": 5.9,
   "lines": [
+   "QMJHL",
    "QMJHL"
   ],
-  "feature": 0.0557,
-  "feature1": 0.065,
+  "feature": 0.059,
+  "feature1": 0.07,
   "featureSeasons": 2
  },
  "league": {
@@ -192,44 +227,34 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 37,
-   "gp": 33,
-   "value": 0.5758,
+   "gp": 34,
+   "value": 0.6176,
    "percentile": 75.7,
-   "percentileAllAges": 85.2,
+   "percentileAllAges": 85.7,
    "allAgesN": 903
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 11.9,
+  "expected": 10.4,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 62.6,
-  "pRegular": 0.18,
-  "pTopLine": 0.08,
-  "pAboveAvg": 0.16,
+  "p90": 61.1,
+  "pRegular": 0.16,
+  "pTopLine": 0.06,
+  "pAboveAvg": 0.14,
   "pElite": 0.02,
   "poolN": 837,
   "group": "D",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.18,
+  "pCeiling": 0.16,
   "featureBand": [
    0.039,
-   0.07
+   0.075
   ],
   "examples": [
-   {
-    "name": "Radim Salda",
-    "year": 2018,
-    "pick": 206,
-    "league": "QMJHL",
-    "feature": 0.0553,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
    {
     "name": "Jocktan Chainey",
     "year": 2017,
@@ -241,21 +266,11 @@
     "nhlGp": 0
    },
    {
-    "name": "Justin Hach\u00e9",
-    "year": 2012,
-    "pick": 208,
+    "name": "Radim Salda",
+    "year": 2018,
+    "pick": 206,
     "league": "QMJHL",
-    "feature": 0.048,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Matt Brassard",
-    "year": 2017,
-    "pick": 188,
-    "league": "OHL",
-    "feature": 0.0563,
+    "feature": 0.0553,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -271,31 +286,51 @@
     "nhlGp": 0
    },
    {
-    "name": "Chaz Reddekopp",
-    "year": 2015,
+    "name": "Jo\u00ebl Chouinard",
+    "year": 2008,
+    "pick": 167,
+    "league": "QMJHL",
+    "feature": 0.0603,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Maxence Gu\u00e9nette",
+    "year": 2019,
     "pick": 187,
+    "league": "QMJHL",
+    "feature": 0.0663,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 8
+   },
+   {
+    "name": "Jeff Taylor",
+    "year": 2014,
+    "pick": 203,
+    "league": "USHL",
+    "feature": 0.059,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "MacKenzie Weegar",
+    "year": 2013,
+    "pick": 206,
+    "league": "QMJHL",
+    "feature": 0.0683,
+    "peak": 92.3,
+    "tier": "elite",
+    "nhlGp": 632
+   },
+   {
+    "name": "Jaynen Rissling",
+    "year": 2012,
+    "pick": 197,
     "league": "WHL",
-    "feature": 0.0537,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Petter Hansson",
-    "year": 2015,
-    "pick": 202,
-    "league": "J20 SuperElit",
-    "feature": 0.0527,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Henrik T\u00f6mmernes",
-    "year": 2011,
-    "pick": 210,
-    "league": "J20 SuperElit",
-    "feature": 0.057,
+    "feature": 0.063,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -319,8 +354,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.0,
-  "cohortExpected": 11.9,
-  "expected": 9.4,
+  "cohortExpected": 10.4,
+  "expected": 8.7,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -333,10 +368,10 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.065,
+   "feature": 0.07,
    "gp": 33
   },
-  "delta": 0.028
+  "delta": 0.033
  },
  "nhlSample": null,
  "nhlUsage": null,
@@ -344,8 +379,8 @@
   "gp": 33,
   "season": "2026-2027"
  },
- "rank": 15,
- "score": 9.4,
+ "rank": 17,
+ "score": 8.7,
  "rankStart": 22,
  "rankStartDate": "2026-10-06"
 }

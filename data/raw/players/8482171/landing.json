@@ -54,7 +54,7 @@
    "subSeason": {
     "assists": 6,
     "gameWinningGoals": 0,
-    "gamesPlayed": 23,
+    "gamesPlayed": 24,
     "goals": 2,
     "otGoals": 0,
     "pim": 2,
@@ -62,15 +62,15 @@
     "points": 8,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.083333,
+    "shootingPctg": 0.08,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 24
+    "shots": 25
    },
    "career": {
     "assists": 6,
     "gameWinningGoals": 0,
-    "gamesPlayed": 23,
+    "gamesPlayed": 24,
     "goals": 2,
     "otGoals": 0,
     "pim": 2,
@@ -78,19 +78,19 @@
     "points": 8,
     "powerPlayGoals": 0,
     "powerPlayPoints": 0,
-    "shootingPctg": 0.0833,
+    "shootingPctg": 0.08,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 24
+    "shots": 25
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 6,
-   "avgToi": "15:22",
+   "avgToi": "15:08",
    "gameWinningGoals": 0,
-   "gamesPlayed": 23,
+   "gamesPlayed": 24,
    "goals": 2,
    "otGoals": 0,
    "pim": 2,
@@ -98,16 +98,34 @@
    "points": 8,
    "powerPlayGoals": 0,
    "powerPlayPoints": 0,
-   "shootingPctg": 0.0833,
+   "shootingPctg": 0.08,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 24
+   "shots": 25
   }
  },
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-26",
+   "gameId": 2026020607,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NSH",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 13,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "DET",
+   "toi": "9:39"
+  },
   {
    "assists": 1,
    "gameDate": "2026-12-22",
@@ -179,24 +197,6 @@
    "shots": 1,
    "teamAbbrev": "DET",
    "toi": "13:13"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-12-12",
-   "gameId": 2026020521,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "FLA",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 21,
-   "shorthandedGoals": 0,
-   "shots": 3,
-   "teamAbbrev": "DET",
-   "toi": "16:28"
   }
  ],
  "seasonTotals": [
@@ -733,11 +733,11 @@
   },
   {
    "assists": 6,
-   "avgToi": "15:22",
+   "avgToi": "15:08",
    "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 23,
+   "gamesPlayed": 24,
    "goals": 2,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
@@ -748,10 +748,10 @@
    "powerPlayPoints": 0,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.083333,
+   "shootingPctg": 0.08,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 24,
+   "shots": 25,
    "teamCommonName": {
     "default": "Red Wings"
    },
@@ -895,6 +895,16 @@
     "default": "John"
    },
    "playerSlug": "john-gibson-8476434"
+  },
+  {
+   "playerId": 8483459,
+   "lastName": {
+    "default": "James"
+   },
+   "firstName": {
+    "default": "Dylan"
+   },
+   "playerSlug": "dylan-james-8483459"
   },
   {
    "playerId": 8481607,

@@ -31,7 +31,7 @@
   {
    "league": "NCAA",
    "team": "Univ. of Wisconsin",
-   "gp": 16,
+   "gp": 17,
    "g": 4,
    "a": 0,
    "pts": 4,
@@ -72,7 +72,7 @@
     {
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 16,
+     "gp": 17,
      "g": 4,
      "a": 0,
      "pts": 4,
@@ -118,19 +118,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Wisconsin",
-  "gp": 16,
+  "gp": 17,
   "g": 4,
   "a": 0,
   "pts": 4,
-  "pgp": 0.25,
-  "lineGp": 16,
-  "nhle": 0.049,
-  "nhlePace": 4.1,
+  "pgp": 0.235,
+  "lineGp": 17,
+  "nhle": 0.046,
+  "nhlePace": 3.9,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0793,
-  "feature1": 0.049,
+  "feature": 0.0773,
+  "feature1": 0.046,
   "featureSeasons": 2
  },
  "league": {
@@ -156,8 +156,8 @@
    "season": "2026-2027",
    "ageBucket": "U20",
    "cohortN": 56,
-   "gp": 16,
-   "value": 0.25,
+   "gp": 17,
+   "value": 0.2353,
    "percentile": 32.1,
    "percentileAllAges": 24.2,
    "allAgesN": 2233
@@ -165,23 +165,23 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 5.8,
+  "expected": 7.7,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 18.8,
-  "pRegular": 0.14,
-  "pTopLine": 0.04,
-  "pAboveAvg": 0.04,
-  "pElite": 0.04,
+  "p90": 31.0,
+  "pRegular": 0.16,
+  "pTopLine": 0.06,
+  "pAboveAvg": 0.06,
+  "pElite": 0.06,
   "poolN": 1305,
   "group": "F",
   "age": 19,
   "pickWeight": 0.5,
   "tier": "replacement level",
-  "pCeiling": 0.14,
+  "pCeiling": 0.16,
   "featureBand": [
    0.053,
-   0.102
+   0.1
   ],
   "examples": [
    {
@@ -195,16 +195,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Brandon Duhaime",
-    "year": 2016,
-    "pick": 106,
-    "league": "NCAA",
-    "feature": 0.0797,
-    "peak": 18.8,
-    "tier": "replacement level",
-    "nhlGp": 378
-   },
-   {
     "name": "Rhett Gardner",
     "year": 2016,
     "pick": 116,
@@ -213,6 +203,26 @@
     "peak": 0.3,
     "tier": "replacement level",
     "nhlGp": 41
+   },
+   {
+    "name": "Nick Larson",
+    "year": 2008,
+    "pick": 108,
+    "league": "NCAA",
+    "feature": 0.0743,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Brandon Duhaime",
+    "year": 2016,
+    "pick": 106,
+    "league": "NCAA",
+    "feature": 0.0797,
+    "peak": 18.8,
+    "tier": "replacement level",
+    "nhlGp": 378
    },
    {
     "name": "Shane Eiserman",
@@ -235,16 +245,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Nick Larson",
-    "year": 2008,
-    "pick": 108,
-    "league": "NCAA",
-    "feature": 0.0743,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Sam Lafferty",
     "year": 2014,
     "pick": 113,
@@ -255,14 +255,14 @@
     "nhlGp": 378
    },
    {
-    "name": "Quinn Olson",
-    "year": 2019,
-    "pick": 92,
+    "name": "Scott Reedy",
+    "year": 2017,
+    "pick": 102,
     "league": "NCAA",
-    "feature": 0.082,
+    "feature": 0.0697,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 35
    }
   ]
  },
@@ -283,8 +283,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 13.4,
-  "cohortExpected": 5.8,
-  "expected": 7.7,
+  "cohortExpected": 7.7,
+  "expected": 9.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -297,19 +297,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.049,
-   "gp": 16
+   "feature": 0.046,
+   "gp": 17
   },
-  "delta": -0.091
+  "delta": -0.094
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 16,
+  "gp": 17,
   "season": "2026-2027"
  },
- "rank": 19,
- "score": 7.7,
+ "rank": 16,
+ "score": 9.1,
  "rankStart": 14,
  "rankStartDate": "2026-10-06"
 }

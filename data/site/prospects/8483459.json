@@ -24,18 +24,18 @@
   "inWindow": true,
   "window": "draft+4",
   "draftYear": 2022,
-  "onNhlRoster": false
+  "onNhlRoster": true
  },
  "scouting": "Along the boards, where he\u2019s most effective with the puck, he drives his leg in front of the defender, followed by his hips to establish body positioning. With the defender secured to his back, he looks to make a play to the middle, either with a pass or by attacking the net. The physical game translates to the defensive end, too. Where many players reach, he takes the extra stride to come across the hips of the puck carrier. If he can\u2019t get the steal, his non-stop pressure guides attacks to the perimeter. -EliteProspects 2022 NHL Draft Guide \r\n\r\nBrothers: Kyle James & Justen James\r\nUncle: Bart Vanstaalduinen\r\nCousin: Ryan Thomas",
  "currentLines": [
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 32,
+   "gp": 33,
    "g": 8,
-   "a": 9,
-   "pts": 17,
-   "pm": 5,
+   "a": 10,
+   "pts": 18,
+   "pm": 7,
    "pim": 15,
    "gaa": null,
    "svp": null,
@@ -44,6 +44,23 @@
    "so": null,
    "coef": 0.389,
    "status": "rostered"
+  },
+  {
+   "league": "NHL",
+   "team": "Detroit Red Wings",
+   "gp": 1,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 0,
+   "pim": 0,
+   "gaa": null,
+   "svp": null,
+   "w": null,
+   "l": null,
+   "so": null,
+   "coef": 1.0,
+   "status": null
   }
  ],
  "lastLines": [
@@ -89,11 +106,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 32,
+     "gp": 33,
      "g": 8,
-     "a": 9,
-     "pts": 17,
-     "pm": 5,
+     "a": 10,
+     "pts": 18,
+     "pm": 7,
      "pim": 15,
      "gaa": null,
      "svp": null,
@@ -102,6 +119,23 @@
      "so": null,
      "coef": 0.389,
      "status": "rostered"
+    },
+    {
+     "league": "NHL",
+     "team": "Detroit Red Wings",
+     "gp": 1,
+     "g": 0,
+     "a": 0,
+     "pts": 0,
+     "pm": 0,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 1.0,
+     "status": null
     }
    ]
   },
@@ -218,19 +252,20 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 32,
+  "gp": 34,
   "g": 8,
-  "a": 9,
-  "pts": 17,
-  "pgp": 0.531,
-  "lineGp": 32,
-  "nhle": 0.207,
-  "nhlePace": 17.4,
+  "a": 10,
+  "pts": 18,
+  "pgp": 0.545,
+  "lineGp": 33,
+  "nhle": 0.206,
+  "nhlePace": 17.3,
   "lines": [
-   "AHL"
+   "AHL",
+   "NHL"
   ],
-  "feature": 0.1933,
-  "feature1": 0.207,
+  "feature": 0.1927,
+  "feature1": 0.206,
   "featureSeasons": 2
  },
  "league": {
@@ -256,8 +291,8 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 32,
-   "value": 0.5312,
+   "gp": 33,
+   "value": 0.5455,
    "percentile": 59.6,
    "percentileAllAges": 61.4,
    "allAgesN": 642
@@ -305,16 +340,6 @@
     "nhlGp": 77
    },
    {
-    "name": "Maxime Sauv\u00e9",
-    "year": 2008,
-    "pick": 47,
-    "league": "AHL",
-    "feature": 0.197,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
     "name": "Teodors Blugers",
     "year": 2012,
     "pick": 52,
@@ -323,6 +348,16 @@
     "peak": 59.3,
     "tier": "above average",
     "nhlGp": 456
+   },
+   {
+    "name": "Maxime Sauv\u00e9",
+    "year": 2008,
+    "pick": 47,
+    "league": "AHL",
+    "feature": 0.197,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
    },
    {
     "name": "Connor Brickley",
@@ -397,15 +432,27 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.207,
-   "gp": 32
+   "feature": 0.206,
+   "gp": 33
   },
-  "delta": 0.041
+  "delta": 0.04
  },
- "nhlSample": null,
+ "nhlSample": {
+  "gp": 1,
+  "pts": 0,
+  "seasons": [
+   20262027
+  ],
+  "thisSeason": {
+   "gp": 1,
+   "pts": 0,
+   "toi": "9:19",
+   "savePct": null
+  }
+ },
  "nhlUsage": null,
  "availability": {
-  "gp": 32,
+  "gp": 33,
   "season": "2026-2027"
  },
  "rank": 12,

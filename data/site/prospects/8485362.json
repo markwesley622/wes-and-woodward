@@ -31,7 +31,7 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 29,
+   "gp": 30,
    "g": 8,
    "a": 16,
    "pts": 24,
@@ -89,7 +89,7 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 29,
+     "gp": 30,
      "g": 8,
      "a": 16,
      "pts": 24,
@@ -152,19 +152,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 29,
+  "gp": 30,
   "g": 8,
   "a": 16,
   "pts": 24,
-  "pgp": 0.828,
-  "lineGp": 29,
-  "nhle": 0.322,
-  "nhlePace": 27.0,
+  "pgp": 0.8,
+  "lineGp": 30,
+  "nhle": 0.311,
+  "nhlePace": 26.1,
   "lines": [
    "AHL"
   ],
-  "feature": 0.2803,
-  "feature1": 0.322,
+  "feature": 0.273,
+  "feature1": 0.311,
   "featureSeasons": 2
  },
  "league": {
@@ -190,22 +190,22 @@
    "season": "2026-2027",
    "ageBucket": "U21",
    "cohortN": 30,
-   "gp": 29,
-   "value": 0.8276,
-   "percentile": 80.0,
-   "percentileAllAges": 77.3,
+   "gp": 30,
+   "value": 0.8,
+   "percentile": 76.7,
+   "percentileAllAges": 76.0,
    "allAgesN": 642
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 56.2,
-  "median": 59.3,
-  "p75": 85.7,
+  "expected": 52.9,
+  "median": 56.2,
+  "p75": 87.0,
   "p90": 95.7,
-  "pRegular": 0.8,
+  "pRegular": 0.76,
   "pTopLine": 0.4,
-  "pAboveAvg": 0.66,
+  "pAboveAvg": 0.62,
   "pElite": 0.24,
   "poolN": 1305,
   "group": "F",
@@ -239,6 +239,16 @@
     "nhlGp": 127
    },
    {
+    "name": "Kerby Rychel",
+    "year": 2013,
+    "pick": 19,
+    "league": "AHL",
+    "feature": 0.2543,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 43
+   },
+   {
     "name": "Filip Forsberg",
     "year": 2012,
     "pick": 11,
@@ -249,14 +259,24 @@
     "nhlGp": 864
    },
    {
-    "name": "Kerby Rychel",
-    "year": 2013,
-    "pick": 19,
+    "name": "Nikolai Goldobin",
+    "year": 2014,
+    "pick": 27,
     "league": "AHL",
-    "feature": 0.2543,
+    "feature": 0.262,
+    "peak": 48.4,
+    "tier": "below average",
+    "nhlGp": 125
+   },
+   {
+    "name": "\u00c9mile Poirier",
+    "year": 2013,
+    "pick": 22,
+    "league": "AHL",
+    "feature": 0.2477,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 43
+    "nhlGp": 8
    },
    {
     "name": "Matt Boldy",
@@ -269,34 +289,14 @@
     "nhlGp": 363
    },
    {
-    "name": "Christian Fischer",
+    "name": "Jake DeBrusk",
     "year": 2015,
-    "pick": 32,
+    "pick": 14,
     "league": "AHL",
-    "feature": 0.2873,
-    "peak": 45.1,
-    "tier": "below average",
-    "nhlGp": 523
-   },
-   {
-    "name": "Connor McMichael",
-    "year": 2019,
-    "pick": 25,
-    "league": "AHL",
-    "feature": 0.2997,
-    "peak": 74.1,
+    "feature": 0.222,
+    "peak": 77.3,
     "tier": "top-line",
-    "nhlGp": 317
-   },
-   {
-    "name": "Marko Dano",
-    "year": 2013,
-    "pick": 27,
-    "league": "AHL",
-    "feature": 0.2977,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 141
+    "nhlGp": 630
    }
   ]
  },
@@ -317,8 +317,8 @@
   "w": 0.25,
   "sinceDraft": 1,
   "pedigreeExpected": 65.9,
-  "cohortExpected": 56.2,
-  "expected": 58.6,
+  "cohortExpected": 52.9,
+  "expected": 56.1,
   "tier": "above average"
  },
  "trajectory": {
@@ -331,19 +331,19 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.322,
-   "gp": 29
+   "feature": 0.311,
+   "gp": 30
   },
-  "delta": 0.125
+  "delta": 0.114
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 29,
+  "gp": 30,
   "season": "2026-2027"
  },
  "rank": 1,
- "score": 58.6,
+ "score": 56.1,
  "rankStart": 1,
  "rankStartDate": "2026-10-06"
 }

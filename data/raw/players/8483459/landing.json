@@ -49,9 +49,83 @@
  "playerSlug": "dylan-james-8483459",
  "inTop100AllTime": 0,
  "inHHOF": 0,
+ "featuredStats": {
+  "season": 20262027,
+  "regularSeason": {
+   "subSeason": {
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 1,
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": 0,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shootingPctg": 0.0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 0
+   },
+   "career": {
+    "assists": 0,
+    "gameWinningGoals": 0,
+    "gamesPlayed": 1,
+    "goals": 0,
+    "otGoals": 0,
+    "pim": 0,
+    "plusMinus": 0,
+    "points": 0,
+    "powerPlayGoals": 0,
+    "powerPlayPoints": 0,
+    "shorthandedGoals": 0,
+    "shorthandedPoints": 0,
+    "shots": 0
+   }
+  }
+ },
+ "careerTotals": {
+  "regularSeason": {
+   "assists": 0,
+   "avgToi": "9:19",
+   "gameWinningGoals": 0,
+   "gamesPlayed": 1,
+   "goals": 0,
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 0
+  }
+ },
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
+ "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-29",
+   "gameId": 2026020629,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NYR",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 12,
+   "shorthandedGoals": 0,
+   "shots": 0,
+   "teamAbbrev": "DET",
+   "toi": "9:19"
+  }
+ ],
  "seasonTotals": [
   {
    "assists": 1,
@@ -342,14 +416,47 @@
    }
   },
   {
-   "assists": 9,
+   "assists": 0,
+   "avgToi": "9:19",
+   "faceoffWinningPctg": 0.0,
    "gameTypeId": 2,
-   "gamesPlayed": 32,
+   "gameWinningGoals": 0,
+   "gamesPlayed": 1,
+   "goals": 0,
+   "leagueAbbrev": "NHL",
+   "otGoals": 0,
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "powerPlayPoints": 0,
+   "season": 20262027,
+   "sequence": 1,
+   "shootingPctg": 0.0,
+   "shorthandedGoals": 0,
+   "shorthandedPoints": 0,
+   "shots": 0,
+   "teamCommonName": {
+    "default": "Red Wings"
+   },
+   "teamName": {
+    "default": "Detroit Red Wings",
+    "fr": "Red Wings de Detroit"
+   },
+   "teamPlaceNameWithPreposition": {
+    "default": "Detroit",
+    "fr": "de Detroit"
+   }
+  },
+  {
+   "assists": 10,
+   "gameTypeId": 2,
+   "gamesPlayed": 33,
    "goals": 8,
    "leagueAbbrev": "AHL",
    "pim": 15,
-   "plusMinus": 5,
-   "points": 17,
+   "plusMinus": 7,
+   "points": 18,
    "season": 20262027,
    "sequence": 11,
    "teamName": {
@@ -487,6 +594,16 @@
     "default": "John"
    },
    "playerSlug": "john-gibson-8476434"
+  },
+  {
+   "playerId": 8483459,
+   "lastName": {
+    "default": "James"
+   },
+   "firstName": {
+    "default": "Dylan"
+   },
+   "playerSlug": "dylan-james-8483459"
   },
   {
    "playerId": 8481607,

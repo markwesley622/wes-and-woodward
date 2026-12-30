@@ -4252,7 +4252,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-06:00",
    "venueTimezone": "US/Central",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -4286,13 +4286,11 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "awaySplitSquad": false,
-    "promoLink": "",
-    "promoDesc": "",
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8",
     "airlineLink": "",
     "airlineDesc": "",
     "hotelLink": "",
-    "hotelDesc": ""
+    "hotelDesc": "",
+    "score": 1
    },
    "homeTeam": {
     "id": 18,
@@ -4310,21 +4308,41 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
     "homeSplitSquad": false,
-    "promoLink": "https://www.ticketmaster.com/event/1B006507F04AE51E?brand=predators&artistid=805978&landing=s&wt.mc_id=NHL_TEAM_NSH_SGT_PG_GM19&utm_source=NHL.com&utm_medium=PredsWebSchedule&utm_campaign=NHL_TEAM_NSH_SGT_PG_GM19",
-    "promoDesc": "Hometown Remix",
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NSH/20262027/NSH-radio.m3u8",
     "airlineLink": "",
     "airlineDesc": "",
     "hotelLink": "",
-    "hotelDesc": ""
+    "hotelDesc": "",
+    "score": 3
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/1B006507F04AE51E?brand=predators&artistid=805978&landing=s&wt.mc_id=NHL_TEAM_NSH_SGT_PG_GM19&utm_source=NHL.com&utm_medium=PredsWebSchedule&utm_campaign=NHL_TEAM_NSH_SGT_PG_GM19",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/1B006507F04AE51E?brand=predators&artistid=805978&landing=s&wt.mc_id=NHL_TEAM_NSH_SGT_PG_GM19&utm_source=NHL.com&utm_medium=PredsWebSchedule&utm_campaign=NHL_TEAM_NSH_SGT_PG_GM19",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8477424,
+    "firstInitial": {
+     "default": "J."
+    },
+    "lastName": {
+     "default": "Saros"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8476887,
+    "firstInitial": {
+     "default": "F."
+    },
+    "lastName": {
+     "default": "Forsberg"
+    }
+   },
+   "threeMinRecap": "/video/det-at-nsh-recap-6410213468112",
+   "threeMinRecapFr": "/fr/video/det-vs-nsh-26-12-2026-resume-6410211120112",
+   "condensedGame": "/video/det-at-nsh-condensed-game-6410212998112",
    "gameCenterLink": "/gamecenter/det-vs-nsh/2026/12/26/2026020607"
   },
   {
@@ -4340,7 +4358,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "America/New_York",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -4374,7 +4392,7 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 6
    },
    "homeTeam": {
     "id": 7,
@@ -4392,15 +4410,37 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/BUF_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BUF/20262027/BUF-radio.m3u8"
+    "score": 2
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/000064EFCB6380FB?brand=sabres&artistid=805906&wt.mc_id=NHL_TEAM_BUF_SCHEDULE_GM19&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_BUF&utm_content=SCHEDULE_GM19",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/000064EFCB6380FB?brand=sabres&artistid=805906&wt.mc_id=NHL_TEAM_BUF_SCHEDULE_GM19&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_BUF&utm_content=SCHEDULE_GM19",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8485545,
+    "firstInitial": {
+     "default": "M."
+    },
+    "lastName": {
+     "default": "Postava"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8484471,
+    "firstInitial": {
+     "default": "E."
+    },
+    "lastName": {
+     "default": "Finnie"
+    }
+   },
+   "threeMinRecap": "/video/det-at-buf-recap-6410267102112",
+   "threeMinRecapFr": "/fr/video/det-vs-buf-28-12-2026-resume-6410266320112",
+   "condensedGame": "/video/det-at-buf-condensed-game-6410267126112",
    "gameCenterLink": "/gamecenter/det-vs-buf/2026/12/28/2026020620"
   },
   {
@@ -4416,7 +4456,7 @@
    "easternUTCOffset": "-05:00",
    "venueUTCOffset": "-05:00",
    "venueTimezone": "America/New_York",
-   "gameState": "FUT",
+   "gameState": "OFF",
    "gameScheduleState": "OK",
    "tvBroadcasts": [
     {
@@ -4450,7 +4490,7 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
     "awaySplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+    "score": 4
    },
    "homeTeam": {
     "id": 3,
@@ -4468,15 +4508,37 @@
     "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
     "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
     "homeSplitSquad": false,
-    "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8"
+    "score": 5
    },
    "periodDescriptor": {
-    "number": 1,
+    "number": 3,
     "periodType": "REG",
     "maxRegulationPeriods": 3
    },
-   "ticketsLink": "https://www.ticketmaster.com/event/3B0064F1B1E24472?brand=nyrangers&artistid=805991&landing=s&wt.mc_id=NHL_TEAM_NYR_SCHEDULE_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_NYR&utm_content=SCHEDULE_GM21&CAMEFROM=CFC_RANGERS_WEB_NYR_SCHED_260803",
-   "ticketsLinkFr": "https://www.ticketmaster.com/event/3B0064F1B1E24472?brand=nyrangers&artistid=805991&landing=s&wt.mc_id=NHL_TEAM_NYR_SCHEDULE_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_TEAM_NYR&utm_content=SCHEDULE_GM21&CAMEFROM=CFC_RANGERS_WEB_NYR_SCHED_260803",
+   "gameOutcome": {
+    "lastPeriodType": "REG"
+   },
+   "winningGoalie": {
+    "playerId": 8482193,
+    "firstInitial": {
+     "default": "D."
+    },
+    "lastName": {
+     "default": "Garand"
+    }
+   },
+   "winningGoalScorer": {
+    "playerId": 8475765,
+    "firstInitial": {
+     "default": "V."
+    },
+    "lastName": {
+     "default": "Tarasenko"
+    }
+   },
+   "threeMinRecap": "/video/det-at-nyr-recap-6410301490112",
+   "threeMinRecapFr": "/fr/video/det-vs-nyr-29-12-2026-resume-6410302168112",
+   "condensedGame": "/video/det-at-nyr-condensed-game-6410302067112",
    "gameCenterLink": "/gamecenter/det-vs-nyr/2026/12/29/2026020629"
   },
   {

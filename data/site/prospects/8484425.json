@@ -31,11 +31,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 23,
-   "g": 5,
-   "a": 4,
-   "pts": 9,
-   "pm": 5,
+   "gp": 24,
+   "g": 6,
+   "a": 5,
+   "pts": 11,
+   "pm": 7,
    "pim": 13,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "AHL",
      "team": "Grand Rapids Griffins",
-     "gp": 23,
-     "g": 5,
-     "a": 4,
-     "pts": 9,
-     "pm": 5,
+     "gp": 24,
+     "g": 6,
+     "a": 5,
+     "pts": 11,
+     "pm": 7,
      "pim": 13,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 23,
-  "g": 5,
-  "a": 4,
-  "pts": 9,
-  "pgp": 0.391,
-  "lineGp": 23,
-  "nhle": 0.152,
-  "nhlePace": 12.8,
+  "gp": 24,
+  "g": 6,
+  "a": 5,
+  "pts": 11,
+  "pgp": 0.458,
+  "lineGp": 24,
+  "nhle": 0.178,
+  "nhlePace": 15.0,
   "lines": [
    "AHL"
   ],
-  "feature": 0.1573,
-  "feature1": 0.152,
+  "feature": 0.1747,
+  "feature1": 0.178,
   "featureSeasons": 2
  },
  "league": {
@@ -200,10 +200,10 @@
    "season": "2026-2027",
    "ageBucket": "U24",
    "cohortN": 52,
-   "gp": 23,
-   "value": 0.3913,
-   "percentile": 44.2,
-   "percentileAllAges": 50.2,
+   "gp": 24,
+   "value": 0.4583,
+   "percentile": 50.0,
+   "percentileAllAges": 54.0,
    "allAgesN": 642
   }
  },
@@ -224,50 +224,10 @@
   "tier": "replacement level",
   "pCeiling": 0.12,
   "featureBand": [
-   0.101,
-   0.203
+   0.132,
+   0.211
   ],
   "examples": [
-   {
-    "name": "Garret Ross",
-    "year": 2012,
-    "pick": 139,
-    "league": "AHL",
-    "feature": 0.1607,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Hugh McGing",
-    "year": 2018,
-    "pick": 138,
-    "league": "AHL",
-    "feature": 0.154,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 9
-   },
-   {
-    "name": "Corey Cowick",
-    "year": 2009,
-    "pick": 160,
-    "league": "AHL",
-    "feature": 0.1537,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Wade Megan",
-    "year": 2009,
-    "pick": 138,
-    "league": "AHL",
-    "feature": 0.1473,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 15
-   },
    {
     "name": "Michael Eyssimont",
     "year": 2016,
@@ -279,31 +239,71 @@
     "nhlGp": 269
    },
    {
-    "name": "Greg Meireles",
-    "year": 2019,
-    "pick": 168,
+    "name": "Chris Wagner",
+    "year": 2010,
+    "pick": 122,
     "league": "AHL",
-    "feature": 0.1507,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "feature": 0.175,
+    "peak": 15.8,
+    "tier": "replacement level",
+    "nhlGp": 401
    },
    {
-    "name": "Spencer Smallman",
-    "year": 2015,
-    "pick": 138,
+    "name": "Chase Balisy",
+    "year": 2011,
+    "pick": 170,
     "league": "AHL",
-    "feature": 0.1363,
+    "feature": 0.176,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 0
+    "nhlGp": 8
    },
    {
-    "name": "Marek Viedensky",
+    "name": "Nick Petersen",
     "year": 2009,
-    "pick": 189,
+    "pick": 121,
     "league": "AHL",
-    "feature": 0.1623,
+    "feature": 0.1713,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Max McCormick",
+    "year": 2011,
+    "pick": 171,
+    "league": "AHL",
+    "feature": 0.1777,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 94
+   },
+   {
+    "name": "Garret Ross",
+    "year": 2012,
+    "pick": 139,
+    "league": "AHL",
+    "feature": 0.1607,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Alex Friesen",
+    "year": 2010,
+    "pick": 172,
+    "league": "AHL",
+    "feature": 0.178,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 1
+   },
+   {
+    "name": "Cam Darcy",
+    "year": 2014,
+    "pick": 185,
+    "league": "AHL",
+    "feature": 0.1747,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -341,15 +341,15 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.152,
-   "gp": 23
+   "feature": 0.178,
+   "gp": 24
   },
-  "delta": -0.016
+  "delta": 0.01
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 23,
+  "gp": 24,
   "season": "2026-2027"
  },
  "rank": 29,

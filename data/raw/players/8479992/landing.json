@@ -57,61 +57,97 @@
    "subSeason": {
     "assists": 3,
     "gameWinningGoals": 0,
-    "gamesPlayed": 28,
+    "gamesPlayed": 30,
     "goals": 1,
     "otGoals": 0,
     "pim": 2,
-    "plusMinus": -11,
+    "plusMinus": -12,
     "points": 4,
     "powerPlayGoals": 0,
     "powerPlayPoints": 1,
-    "shootingPctg": 0.02439,
+    "shootingPctg": 0.023256,
     "shorthandedGoals": 0,
     "shorthandedPoints": 0,
-    "shots": 41
+    "shots": 43
    },
    "career": {
     "assists": 91,
     "gameWinningGoals": 7,
-    "gamesPlayed": 482,
+    "gamesPlayed": 484,
     "goals": 67,
     "otGoals": 0,
     "pim": 245,
-    "plusMinus": -61,
+    "plusMinus": -62,
     "points": 158,
     "powerPlayGoals": 6,
     "powerPlayPoints": 14,
-    "shootingPctg": 0.1018,
+    "shootingPctg": 0.1015,
     "shorthandedGoals": 2,
     "shorthandedPoints": 5,
-    "shots": 658
+    "shots": 660
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
    "assists": 91,
-   "avgToi": "13:57",
-   "faceoffWinningPctg": 0.4807,
+   "avgToi": "13:56",
+   "faceoffWinningPctg": 0.48090000000000005,
    "gameWinningGoals": 7,
-   "gamesPlayed": 482,
+   "gamesPlayed": 484,
    "goals": 67,
    "otGoals": 0,
    "pim": 245,
-   "plusMinus": -61,
+   "plusMinus": -62,
    "points": 158,
    "powerPlayGoals": 6,
    "powerPlayPoints": 14,
-   "shootingPctg": 0.1018,
+   "shootingPctg": 0.1015,
    "shorthandedGoals": 2,
    "shorthandedPoints": 5,
-   "shots": 658
+   "shots": 660
   }
  },
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
+  {
+   "assists": 0,
+   "gameDate": "2026-12-28",
+   "gameId": 2026020620,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "BUF",
+   "pim": 0,
+   "plusMinus": -1,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 16,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "DET",
+   "toi": "11:17"
+  },
+  {
+   "assists": 0,
+   "gameDate": "2026-12-26",
+   "gameId": 2026020607,
+   "gameTypeId": 2,
+   "goals": 0,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NSH",
+   "pim": 0,
+   "plusMinus": 0,
+   "points": 0,
+   "powerPlayGoals": 0,
+   "shifts": 12,
+   "shorthandedGoals": 0,
+   "shots": 1,
+   "teamAbbrev": "DET",
+   "toi": "9:11"
+  },
   {
    "assists": 0,
    "gameDate": "2026-12-18",
@@ -165,42 +201,6 @@
    "shots": 2,
    "teamAbbrev": "DET",
    "toi": "10:19"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-28",
-   "gameId": 2026020417,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "NSH",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 14,
-   "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "DET",
-   "toi": "10:37"
-  },
-  {
-   "assists": 0,
-   "gameDate": "2026-11-27",
-   "gameId": 2026020407,
-   "gameTypeId": 2,
-   "goals": 0,
-   "homeRoadFlag": "R",
-   "opponentAbbrev": "CBJ",
-   "pim": 0,
-   "plusMinus": 0,
-   "points": 0,
-   "powerPlayGoals": 0,
-   "shifts": 13,
-   "shorthandedGoals": 0,
-   "shots": 2,
-   "teamAbbrev": "DET",
-   "toi": "10:12"
   }
  ],
  "seasonTotals": [
@@ -687,25 +687,25 @@
   },
   {
    "assists": 3,
-   "avgToi": "14:02",
-   "faceoffWinningPctg": 0.469388,
+   "avgToi": "13:47",
+   "faceoffWinningPctg": 0.48,
    "gameTypeId": 2,
    "gameWinningGoals": 0,
-   "gamesPlayed": 28,
+   "gamesPlayed": 30,
    "goals": 1,
    "leagueAbbrev": "NHL",
    "otGoals": 0,
    "pim": 2,
-   "plusMinus": -11,
+   "plusMinus": -12,
    "points": 4,
    "powerPlayGoals": 0,
    "powerPlayPoints": 1,
    "season": 20262027,
    "sequence": 1,
-   "shootingPctg": 0.02439,
+   "shootingPctg": 0.023256,
    "shorthandedGoals": 0,
    "shorthandedPoints": 0,
-   "shots": 41,
+   "shots": 43,
    "teamCommonName": {
     "default": "Red Wings"
    },
@@ -849,6 +849,16 @@
     "default": "John"
    },
    "playerSlug": "john-gibson-8476434"
+  },
+  {
+   "playerId": 8483459,
+   "lastName": {
+    "default": "James"
+   },
+   "firstName": {
+    "default": "Dylan"
+   },
+   "playerSlug": "dylan-james-8483459"
   },
   {
    "playerId": 8481607,

@@ -51,11 +51,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 15,
+   "gp": 16,
    "goals": 10,
-   "assists": 4,
-   "points": 14,
-   "plusMinus": 0,
+   "assists": 5,
+   "points": 15,
+   "plusMinus": 1,
    "pim": 8
   }
  ],
@@ -79,39 +79,39 @@
    "onIceXgPct": 0.46,
    "onIceCorsiPct": 0.45,
    "ixgPer60": 0.64,
-   "pctl_onIceXgPct": 23.3,
-   "pctl_ixgPer60": 31.6,
+   "pctl_onIceXgPct": 21.3,
+   "pctl_ixgPer60": 33.0,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
    "value": 0.04,
-   "percentile": 29
+   "percentile": 28
   },
   "Offense": {
-   "value": -2.4,
-   "percentile": 15
+   "value": -2.5,
+   "percentile": 16
   },
   "Defense": {
    "value": 0.0,
-   "percentile": 59
+   "percentile": 58
   },
   "Net": {
-   "value": -2.4,
-   "percentile": 23
+   "value": -2.5,
+   "percentile": 24
   }
  },
  "score": {
-  "value": 29.8,
-  "low": 19.6,
-  "high": 42.4,
+  "value": 29.5,
+  "low": 19.4,
+  "high": 42.1,
   "isolated": 39.2,
-  "production": 28.5,
+  "production": 28.3,
   "weightIsolated": 0.139,
   "sustainable": 39.5,
   "results": 40.3,
-  "percentile": 18.6,
+  "percentile": 17.9,
   "goalsBlended": 0.3,
   "goalsSustainable": 0.1,
   "goalsResults": 0.5,
@@ -214,66 +214,66 @@
    "CF/60": -1.4,
    "CA/60": 0.32
   },
-  "rank": 569,
+  "rank": 574,
   "neighbors": [
    {
-    "rank": 567,
-    "name": "Eric Pohlkamp",
-    "team": "S.J",
-    "gp": 11,
-    "pos": "D",
-    "value": 29.8,
-    "isolated": 43.6,
-    "production": 27.7,
-    "weight": 0.16,
-    "isMe": false
-   },
-   {
-    "rank": 568,
-    "name": "Dmitri Voronkov",
-    "team": "CBJ",
-    "gp": 23,
-    "pos": "L",
-    "value": 29.8,
-    "isolated": 24.3,
-    "production": 31.4,
-    "weight": 0.19,
-    "isMe": false
-   },
-   {
-    "rank": 569,
-    "name": "Sheldon Dries",
-    "team": "DET",
-    "gp": 16,
-    "pos": "C",
-    "value": 29.8,
-    "isolated": 39.2,
-    "production": 28.5,
-    "weight": 0.14,
-    "isMe": true
-   },
-   {
-    "rank": 570,
+    "rank": 572,
     "name": "Nolan Allan",
     "team": "S.J",
     "gp": 17,
     "pos": "D",
-    "value": 29.7,
+    "value": 29.6,
     "isolated": 51.2,
-    "production": 24.7,
+    "production": 24.6,
     "weight": 0.22,
     "isMe": false
    },
    {
-    "rank": 571,
-    "name": "Drew Doughty",
-    "team": "L.A",
-    "gp": 34,
+    "rank": 573,
+    "name": "Eric Pohlkamp",
+    "team": "S.J",
+    "gp": 11,
     "pos": "D",
-    "value": 29.7,
-    "isolated": 25.1,
-    "production": 34.7,
-    "weight": 0.48,
+    "value": 29.6,
+    "isolated": 43.6,
+    "production": 27.5,
+    "weight": 0.16,
+    "isMe": false
+   },
+   {
+    "rank": 574,
+    "name": "Sheldon Dries",
+    "team": "DET",
+    "gp": 16,
+    "pos": "C",
+    "value": 29.5,
+    "isolated": 39.2,
+    "production": 28.3,
+    "weight": 0.14,
+    "isMe": true
+   },
+   {
+    "rank": 575,
+    "name": "Colton Dach",
+    "team": "EDM",
+    "gp": 32,
+    "pos": "C",
+    "value": 29.5,
+    "isolated": 23.2,
+    "production": 33.2,
+    "weight": 0.33,
+    "isMe": false
+   },
+   {
+    "rank": 576,
+    "name": "Dmitri Voronkov",
+    "team": "CBJ",
+    "gp": 23,
+    "pos": "L",
+    "value": 29.4,
+    "isolated": 24.3,
+    "production": 31.0,
+    "weight": 0.19,
     "isMe": false
    }
   ],
@@ -7882,5 +7882,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-25T05:55:19-08:00"
+ "updatedAt": "2026-12-30T08:52:44-08:00"
 }

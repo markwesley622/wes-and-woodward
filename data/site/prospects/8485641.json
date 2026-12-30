@@ -31,11 +31,11 @@
   {
    "league": "QMJHL",
    "team": "Cape Breton Eagles",
-   "gp": 19,
+   "gp": 20,
    "g": 1,
    "a": 4,
    "pts": 5,
-   "pm": 4,
+   "pm": 3,
    "pim": 22,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "QMJHL",
      "team": "Cape Breton Eagles",
-     "gp": 19,
+     "gp": 20,
      "g": 1,
      "a": 4,
      "pts": 5,
-     "pm": 4,
+     "pm": 3,
      "pim": 22,
      "gaa": null,
      "svp": null,
@@ -118,19 +118,19 @@
   "table": "QMJHL",
   "coef": 0.113,
   "team": "Cape Breton Eagles",
-  "gp": 19,
+  "gp": 20,
   "g": 1,
   "a": 4,
   "pts": 5,
-  "pgp": 0.263,
-  "lineGp": 19,
-  "nhle": 0.03,
-  "nhlePace": 2.5,
+  "pgp": 0.25,
+  "lineGp": 20,
+  "nhle": 0.028,
+  "nhlePace": 2.4,
   "lines": [
    "QMJHL"
   ],
-  "feature": 0.028,
-  "feature1": 0.03,
+  "feature": 0.0267,
+  "feature1": 0.028,
   "featureSeasons": 2
  },
  "league": {
@@ -175,21 +175,21 @@
   ],
   "examples": [
    {
-    "name": "Reid McNeill",
-    "year": 2010,
-    "pick": 170,
-    "league": "OHL",
-    "feature": 0.0273,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Dillon Donnelly",
     "year": 2011,
     "pick": 183,
     "league": "QMJHL",
     "feature": 0.017,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Reid McNeill",
+    "year": 2010,
+    "pick": 170,
+    "league": "OHL",
+    "feature": 0.0273,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -215,16 +215,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Sebastian Owuya",
-    "year": 2010,
-    "pick": 169,
-    "league": "ECHL",
-    "feature": 0.0297,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Mark Shoemaker",
     "year": 2016,
     "pick": 180,
@@ -235,21 +225,31 @@
     "nhlGp": 0
    },
    {
-    "name": "Nate Clurman",
-    "year": 2016,
-    "pick": 161,
+    "name": "Michael Sdao",
+    "year": 2009,
+    "pick": 191,
     "league": "USHL",
-    "feature": 0.03,
+    "feature": 0.0267,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 1
+    "nhlGp": 0
    },
    {
-    "name": "Patrick Sanvido",
-    "year": 2014,
-    "pick": 195,
-    "league": "OHL",
-    "feature": 0.0283,
+    "name": "Adam Parsells",
+    "year": 2015,
+    "pick": 160,
+    "league": "USHL",
+    "feature": 0.025,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Steven Ruggiero",
+    "year": 2015,
+    "pick": 178,
+    "league": "USHL",
+    "feature": 0.0237,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -287,15 +287,15 @@
   "to": {
    "season": "2026-2027",
    "league": "QMJHL",
-   "feature": 0.03,
-   "gp": 19
+   "feature": 0.028,
+   "gp": 20
   },
-  "delta": 0.006
+  "delta": 0.004
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 19,
+  "gp": 20,
   "season": "2026-2027"
  },
  "rank": 31,

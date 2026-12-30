@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 37,
+  "gp": 40,
   "goals": 1,
-  "assists": 21,
-  "points": 22,
-  "plusMinus": -8,
+  "assists": 23,
+  "points": 24,
+  "plusMinus": -2,
   "pim": 19,
-  "shots": 82,
-  "shootingPct": 0.012195,
-  "toiPerGame": "25:34",
+  "shots": 85,
+  "shootingPct": 0.011765,
+  "toiPerGame": "25:38",
   "ppPoints": 6,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 37,
+   "gp": 40,
    "goals": 1,
-   "assists": 21,
-   "points": 22,
-   "plusMinus": -8,
+   "assists": 23,
+   "points": 24,
+   "plusMinus": -2,
    "pim": 19
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Moritz Seider",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png",
-  "gamesPlayed": 37,
+  "gamesPlayed": 40,
   "goals": 1,
-  "assists": 21,
-  "points": 22,
-  "shots": 82,
-  "shootingPct": 0.012195,
-  "toiPerGame": 1534.1,
-  "ixG": 3.69,
-  "goalsAboveExpected": -2.69,
-  "gameScore": 26.35,
+  "assists": 23,
+  "points": 24,
+  "shots": 85,
+  "shootingPct": 0.011765,
+  "toiPerGame": 1538.5,
+  "ixG": 3.89,
+  "goalsAboveExpected": -2.89,
+  "gameScore": 29.47,
   "fiveOnFive": {
-   "icetimeMinutes": 712.5,
-   "onIceXgPct": 0.49,
+   "icetimeMinutes": 764.7,
+   "onIceXgPct": 0.5,
    "onIceCorsiPct": 0.53,
-   "ixgPer60": 0.129,
-   "pctl_onIceXgPct": 42.3,
-   "pctl_ixgPer60": 22.8,
+   "ixgPer60": 0.131,
+   "pctl_onIceXgPct": 49.5,
+   "pctl_ixgPer60": 25.8,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.34,
-   "percentile": 52
-  },
-  "Offense": {
-   "value": -0.0,
-   "percentile": 65
-  },
-  "Defense": {
-   "value": 0.6,
+   "value": 0.53,
    "percentile": 69
   },
+  "Offense": {
+   "value": 0.4,
+   "percentile": 70
+  },
+  "Defense": {
+   "value": 2.2,
+   "percentile": 88
+  },
   "Net": {
-   "value": 0.6,
-   "percentile": 68
+   "value": 2.7,
+   "percentile": 80
   }
  },
  "score": {
-  "value": 57.3,
-  "low": 46.6,
-  "high": 67.3,
+  "value": 60.7,
+  "low": 50.1,
+  "high": 70.4,
   "isolated": 54.3,
-  "production": 59.1,
+  "production": 66.5,
   "weightIsolated": 0.566,
   "sustainable": 48.8,
   "results": 62.6,
-  "percentile": 68.1,
+  "percentile": 73.0,
   "goalsBlended": 2.6,
   "goalsSustainable": 1.7,
   "goalsResults": 3.9,
-  "gameScore": 19.4,
+  "gameScore": 25.27,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": 0.94,
    "CA/60": -1.92
   },
-  "rank": 223,
+  "rank": 189,
   "neighbors": [
    {
-    "rank": 221,
-    "name": "Artem Zub",
-    "team": "OTT",
-    "gp": 30,
-    "pos": "D",
-    "value": 57.4,
-    "isolated": 57.4,
-    "production": 55.9,
-    "weight": 0.41,
-    "isMe": false
-   },
-   {
-    "rank": 222,
-    "name": "Morgan Barron",
-    "team": "WPG",
+    "rank": 187,
+    "name": "Mason McTavish",
+    "team": "STL",
     "gp": 39,
     "pos": "C",
-    "value": 57.3,
-    "isolated": 58.7,
-    "production": 54.8,
-    "weight": 0.41,
+    "value": 61.1,
+    "isolated": 52.8,
+    "production": 65.1,
+    "weight": 0.42,
     "isMe": false
    },
    {
-    "rank": 223,
+    "rank": 188,
+    "name": "William Nylander",
+    "team": "TOR",
+    "gp": 39,
+    "pos": "R",
+    "value": 61.0,
+    "isolated": 54.0,
+    "production": 65.2,
+    "weight": 0.48,
+    "isMe": false
+   },
+   {
+    "rank": 189,
     "name": "Moritz Seider",
     "team": "DET",
     "gp": 37,
     "pos": "D",
-    "value": 57.3,
+    "value": 60.7,
     "isolated": 54.3,
-    "production": 59.1,
+    "production": 66.5,
     "weight": 0.57,
     "isMe": true
    },
    {
-    "rank": 224,
-    "name": "Justin Faulk",
-    "team": "DET",
-    "gp": 37,
-    "pos": "D",
-    "value": 57.2,
-    "isolated": 51.8,
-    "production": 60.9,
-    "weight": 0.5,
+    "rank": 190,
+    "name": "Anthony Cirelli",
+    "team": "T.B",
+    "gp": 29,
+    "pos": "C",
+    "value": 60.7,
+    "isolated": 54.3,
+    "production": 62.7,
+    "weight": 0.36,
     "isMe": false
    },
    {
-    "rank": 225,
-    "name": "Olen Zellweger",
-    "team": "BUF",
+    "rank": 191,
+    "name": "Kaapo Kakko",
+    "team": "SEA",
     "gp": 36,
-    "pos": "D",
-    "value": 57.2,
-    "isolated": 66.4,
-    "production": 47.8,
-    "weight": 0.44,
+    "pos": "R",
+    "value": 60.7,
+    "isolated": 59.8,
+    "production": 59.6,
+    "weight": 0.39,
     "isMe": false
    }
   ],
@@ -8335,12 +8335,84 @@
     "moneypuck": 0.775,
     "hockeystatcards": 1.51
    }
+  },
+  {
+   "gameId": 2026020607,
+   "date": "2026-12-26",
+   "opponent": "NSH",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 0,
+   "pim": 0,
+   "toi": 26.5,
+   "ixg": 0.06,
+   "xgf": 0.67,
+   "xga": 0.29,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 6.0,
+   "gameScore": 1.51,
+   "gameScoreParts": {
+    "moneypuck": 0.7,
+    "hockeystatcards": 2.32
+   }
+  },
+  {
+   "gameId": 2026020620,
+   "date": "2026-12-28",
+   "opponent": "BUF",
+   "home": false,
+   "goals": 0,
+   "assists": 1,
+   "points": 1,
+   "plusMinus": 3,
+   "shots": 1,
+   "pim": 0,
+   "toi": 26.1,
+   "ixg": 0.04,
+   "xgf": 0.98,
+   "xga": 0.84,
+   "gf": 1.0,
+   "ga": 0.0,
+   "blocks": 3.0,
+   "gameScore": 1.65,
+   "gameScoreParts": {
+    "moneypuck": 1.125,
+    "hockeystatcards": 2.18
+   }
+  },
+  {
+   "gameId": 2026020629,
+   "date": "2026-12-29",
+   "opponent": "NYR",
+   "home": false,
+   "goals": 0,
+   "assists": 1,
+   "points": 1,
+   "plusMinus": 3,
+   "shots": 2,
+   "pim": 0,
+   "toi": 27.1,
+   "ixg": 0.04,
+   "xgf": 0.64,
+   "xga": 0.22,
+   "gf": 2.0,
+   "ga": 0.0,
+   "blocks": 2.0,
+   "gameScore": 2.71,
+   "gameScoreParts": {
+    "moneypuck": 1.3,
+    "hockeystatcards": 4.13
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.52,
-  "games": 37,
+  "average": 0.63,
+  "games": 40,
   "best": {
    "date": "2026-10-09",
    "opponent": "SEA",
@@ -8351,10 +8423,10 @@
    "opponent": "BOS",
    "value": -2.08
   },
-  "above2": 6,
+  "above2": 7,
   "below0": 15
  },
- "detGames": 37,
+ "detGames": 40,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8367,5 +8439,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-25T07:09:35-08:00"
+ "updatedAt": "2026-12-30T08:55:52-08:00"
 }

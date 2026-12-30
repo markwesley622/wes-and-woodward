@@ -43,47 +43,77 @@
   "season": 20262027,
   "regularSeason": {
    "subSeason": {
-    "gamesPlayed": 7,
-    "goalsAgainstAvg": 1.574344,
-    "losses": 0,
+    "gamesPlayed": 9,
+    "goalsAgainstAvg": 1.687946,
+    "losses": 1,
     "otLosses": 1,
-    "savePctg": 0.935714,
+    "savePctg": 0.937198,
     "shutouts": 1,
-    "wins": 5
+    "wins": 6
    },
    "career": {
-    "gamesPlayed": 7,
-    "goalsAgainstAvg": 1.574341,
-    "losses": 0,
+    "gamesPlayed": 9,
+    "goalsAgainstAvg": 1.687943,
+    "losses": 1,
     "otLosses": 1,
-    "savePctg": 0.935714,
+    "savePctg": 0.937198,
     "shutouts": 1,
-    "wins": 5
+    "wins": 6
    }
   }
  },
  "careerTotals": {
   "regularSeason": {
-   "assists": 0,
-   "gamesPlayed": 7,
-   "gamesStarted": 5,
+   "assists": 1,
+   "gamesPlayed": 9,
+   "gamesStarted": 7,
    "goals": 0,
-   "goalsAgainst": 9,
-   "goalsAgainstAvg": 1.574341,
-   "losses": 0,
+   "goalsAgainst": 13,
+   "goalsAgainstAvg": 1.687943,
+   "losses": 1,
    "otLosses": 1,
    "pim": 0,
-   "savePctg": 0.935714,
-   "shotsAgainst": 140,
+   "savePctg": 0.937198,
+   "shotsAgainst": 207,
    "shutouts": 1,
-   "timeOnIce": "343:00",
-   "wins": 5
+   "timeOnIce": "462:06",
+   "wins": 6
   }
  },
  "shopLink": "#TODO",
  "twitterLink": "#TODO",
  "watchLink": "#TODO",
  "last5Games": [
+  {
+   "decision": "W",
+   "gameDate": "2026-12-28",
+   "gameId": 2026020620,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 2,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "BUF",
+   "penaltyMins": 0,
+   "savePctg": 0.931034,
+   "shotsAgainst": 29,
+   "teamAbbrev": "DET",
+   "toi": "60:00"
+  },
+  {
+   "decision": "L",
+   "gameDate": "2026-12-26",
+   "gameId": 2026020607,
+   "gameTypeId": 2,
+   "gamesStarted": 1,
+   "goalsAgainst": 2,
+   "homeRoadFlag": "R",
+   "opponentAbbrev": "NSH",
+   "penaltyMins": 0,
+   "savePctg": 0.947368,
+   "shotsAgainst": 38,
+   "teamAbbrev": "DET",
+   "toi": "59:06"
+  },
   {
    "decision": "W",
    "gameDate": "2026-12-22",
@@ -128,36 +158,6 @@
    "shotsAgainst": 24,
    "teamAbbrev": "DET",
    "toi": "60:00"
-  },
-  {
-   "decision": "W",
-   "gameDate": "2026-12-15",
-   "gameId": 2026020538,
-   "gameTypeId": 2,
-   "gamesStarted": 1,
-   "goalsAgainst": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "LAK",
-   "penaltyMins": 0,
-   "savePctg": 1.0,
-   "shotsAgainst": 30,
-   "teamAbbrev": "DET",
-   "toi": "60:00"
-  },
-  {
-   "decision": "O",
-   "gameDate": "2026-12-12",
-   "gameId": 2026020521,
-   "gameTypeId": 2,
-   "gamesStarted": 0,
-   "goalsAgainst": 0,
-   "homeRoadFlag": "H",
-   "opponentAbbrev": "FLA",
-   "penaltyMins": 0,
-   "savePctg": 1.0,
-   "shotsAgainst": 4,
-   "teamAbbrev": "DET",
-   "toi": "19:59"
   }
  ],
  "seasonTotals": [
@@ -566,21 +566,21 @@
    "wins": 4
   },
   {
-   "assists": 0,
+   "assists": 1,
    "gameTypeId": 2,
-   "gamesPlayed": 7,
-   "gamesStarted": 5,
+   "gamesPlayed": 9,
+   "gamesStarted": 7,
    "goals": 0,
-   "goalsAgainst": 9,
-   "goalsAgainstAvg": 1.574344,
+   "goalsAgainst": 13,
+   "goalsAgainstAvg": 1.687946,
    "leagueAbbrev": "NHL",
-   "losses": 0,
+   "losses": 1,
    "otLosses": 1,
    "pim": 0,
-   "savePctg": 0.935714,
+   "savePctg": 0.937198,
    "season": 20262027,
    "sequence": 1,
-   "shotsAgainst": 140,
+   "shotsAgainst": 207,
    "shutouts": 1,
    "teamCommonName": {
     "default": "Red Wings"
@@ -593,8 +593,8 @@
     "default": "Detroit",
     "fr": "de Detroit"
    },
-   "timeOnIce": "343:00",
-   "wins": 5
+   "timeOnIce": "462:06",
+   "wins": 6
   },
   {
    "gameTypeId": 2,
@@ -746,6 +746,16 @@
     "default": "John"
    },
    "playerSlug": "john-gibson-8476434"
+  },
+  {
+   "playerId": 8483459,
+   "lastName": {
+    "default": "James"
+   },
+   "firstName": {
+    "default": "Dylan"
+   },
+   "playerSlug": "dylan-james-8483459"
   },
   {
    "playerId": 8481607,

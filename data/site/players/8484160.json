@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 21,
-  "goals": 0,
+  "gp": 24,
+  "goals": 1,
   "assists": 2,
-  "points": 2,
+  "points": 3,
   "plusMinus": -10,
   "pim": 6,
-  "shots": 10,
-  "shootingPct": 0.0,
-  "toiPerGame": "11:10",
+  "shots": 13,
+  "shootingPct": 0.076923,
+  "toiPerGame": "11:08",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,10 +47,10 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 21,
-   "goals": 0,
+   "gp": 24,
+   "goals": 1,
    "assists": 2,
-   "points": 2,
+   "points": 3,
    "plusMinus": -10,
    "pim": 6
   },
@@ -70,58 +70,58 @@
   "name": "Nate Danielson",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484160.png",
-  "gamesPlayed": 21,
-  "goals": 0,
+  "gamesPlayed": 24,
+  "goals": 1,
   "assists": 2,
-  "points": 2,
-  "shots": 10,
-  "shootingPct": 0.0,
-  "toiPerGame": 670.4,
-  "ixG": 1.39,
-  "goalsAboveExpected": -1.39,
-  "gameScore": 0.2,
+  "points": 3,
+  "shots": 13,
+  "shootingPct": 0.076923,
+  "toiPerGame": 667.9,
+  "ixG": 1.6,
+  "goalsAboveExpected": -0.6,
+  "gameScore": 0.43,
   "fiveOnFive": {
-   "icetimeMinutes": 217.7,
-   "onIceXgPct": 0.5,
-   "onIceCorsiPct": 0.49,
-   "ixgPer60": 0.35,
-   "pctl_onIceXgPct": 44.8,
-   "pctl_ixgPer60": 1.2,
+   "icetimeMinutes": 243.7,
+   "onIceXgPct": 0.46,
+   "onIceCorsiPct": 0.47,
+   "ixgPer60": 0.364,
+   "pctl_onIceXgPct": 21.3,
+   "pctl_ixgPer60": 1.5,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
-   "value": -0.27,
-   "percentile": 12
+   "value": -0.28,
+   "percentile": 11
   },
   "Offense": {
-   "value": -3.1,
-   "percentile": 9
+   "value": -3.3,
+   "percentile": 8
   },
   "Defense": {
-   "value": -0.8,
-   "percentile": 31
+   "value": -1.1,
+   "percentile": 23
   },
   "Net": {
-   "value": -3.8,
-   "percentile": 9
+   "value": -4.4,
+   "percentile": 7
   }
  },
  "score": {
-  "value": 24.4,
-  "low": 15.9,
-  "high": 35.7,
+  "value": 24.0,
+  "low": 15.5,
+  "high": 35.1,
   "isolated": 30.2,
-  "production": 23.5,
+  "production": 23.1,
   "weightIsolated": 0.193,
   "sustainable": 32.9,
   "results": 28.4,
-  "percentile": 7.2,
+  "percentile": 6.4,
   "goalsBlended": -1.3,
   "goalsSustainable": -1.1,
   "goalsResults": -1.5,
-  "gameScore": -2.72,
+  "gameScore": -3.14,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -220,66 +220,66 @@
    "CF/60": -1.74,
    "CA/60": -0.08
   },
-  "rank": 649,
+  "rank": 654,
   "neighbors": [
    {
-    "rank": 647,
-    "name": "Noah Laba",
-    "team": "NYR",
-    "gp": 38,
+    "rank": 652,
+    "name": "Marc Gatcomb",
+    "team": "VGK",
+    "gp": 35,
     "pos": "C",
-    "value": 24.5,
-    "isolated": 18.7,
-    "production": 29.1,
-    "weight": 0.38,
+    "value": 24.1,
+    "isolated": 19.8,
+    "production": 26.3,
+    "weight": 0.27,
     "isMe": false
    },
    {
-    "rank": 648,
-    "name": "Alberts Smits",
-    "team": "NYR",
-    "gp": 17,
-    "pos": "D",
-    "value": 24.4,
-    "isolated": 26.8,
-    "production": 24.2,
-    "weight": 0.2,
-    "isMe": false
-   },
-   {
-    "rank": 649,
-    "name": "Nate Danielson",
-    "team": "DET",
-    "gp": 21,
+    "rank": 653,
+    "name": "Vladislav Namestnikov",
+    "team": "WPG",
+    "gp": 13,
     "pos": "C",
-    "value": 24.4,
-    "isolated": 30.2,
-    "production": 23.5,
-    "weight": 0.19,
-    "isMe": true
-   },
-   {
-    "rank": 650,
-    "name": "Daemon Hunt",
-    "team": "MIN",
-    "gp": 11,
-    "pos": "D",
-    "value": 23.9,
-    "isolated": 33.2,
-    "production": 24.1,
+    "value": 24.0,
+    "isolated": 24.1,
+    "production": 24.4,
     "weight": 0.13,
     "isMe": false
    },
    {
-    "rank": 651,
-    "name": "Tyler Seguin",
-    "team": "DAL",
-    "gp": 33,
+    "rank": 654,
+    "name": "Nate Danielson",
+    "team": "DET",
+    "gp": 21,
     "pos": "C",
-    "value": 23.9,
-    "isolated": 11.7,
-    "production": 34.2,
-    "weight": 0.35,
+    "value": 24.0,
+    "isolated": 30.2,
+    "production": 23.1,
+    "weight": 0.19,
+    "isMe": true
+   },
+   {
+    "rank": 655,
+    "name": "Ben Chiarot",
+    "team": "DET",
+    "gp": 35,
+    "pos": "D",
+    "value": 23.7,
+    "isolated": 24.8,
+    "production": 23.4,
+    "weight": 0.46,
+    "isMe": false
+   },
+   {
+    "rank": 656,
+    "name": "Noah Laba",
+    "team": "NYR",
+    "gp": 38,
+    "pos": "C",
+    "value": 23.6,
+    "isolated": 18.7,
+    "production": 27.6,
+    "weight": 0.38,
     "isMe": false
    }
   ],
@@ -7901,12 +7901,84 @@
     "moneypuck": -0.45,
     "hockeystatcards": -0.43
    }
+  },
+  {
+   "gameId": 2026020607,
+   "date": "2026-12-26",
+   "opponent": "NSH",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 1,
+   "pim": 0,
+   "toi": 12.1,
+   "ixg": 0.02,
+   "xgf": 0.1,
+   "xga": 0.71,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": -0.54,
+   "gameScoreParts": {
+    "moneypuck": -0.135,
+    "hockeystatcards": -0.95
+   }
+  },
+  {
+   "gameId": 2026020620,
+   "date": "2026-12-28",
+   "opponent": "BUF",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 1,
+   "pim": 0,
+   "toi": 9.6,
+   "ixg": 0.07,
+   "xgf": 0.14,
+   "xga": 0.74,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": -0.75,
+   "gameScoreParts": {
+    "moneypuck": -0.215,
+    "hockeystatcards": -1.28
+   }
+  },
+  {
+   "gameId": 2026020629,
+   "date": "2026-12-29",
+   "opponent": "NYR",
+   "home": false,
+   "goals": 1,
+   "assists": 0,
+   "points": 1,
+   "plusMinus": 0,
+   "shots": 1,
+   "pim": 0,
+   "toi": 10.9,
+   "ixg": 0.15,
+   "xgf": 0.14,
+   "xga": 0.23,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": 0.87,
+   "gameScoreParts": {
+    "moneypuck": 0.575,
+    "hockeystatcards": 1.16
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
   "average": -0.13,
-  "games": 21,
+  "games": 24,
   "best": {
    "date": "2026-10-06",
    "opponent": "OTT",
@@ -7918,9 +7990,9 @@
    "value": -0.97
   },
   "above2": 0,
-  "below0": 12
+  "below0": 14
  },
- "detGames": 21,
+ "detGames": 24,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -7933,5 +8005,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-25T05:38:52-08:00"
+ "updatedAt": "2026-12-30T08:52:18-08:00"
 }

@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 23,
+  "gp": 24,
   "goals": 2,
   "assists": 6,
   "points": 8,
   "plusMinus": 0,
   "pim": 2,
-  "shots": 24,
-  "shootingPct": 0.083333,
-  "toiPerGame": "15:22",
+  "shots": 25,
+  "shootingPct": 0.08,
+  "toiPerGame": "15:08",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,7 +47,7 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 23,
+   "gp": 24,
    "goals": 2,
    "assists": 6,
    "points": 8,
@@ -60,58 +60,58 @@
   "name": "William Wallinder",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8482171.png",
-  "gamesPlayed": 23,
+  "gamesPlayed": 24,
   "goals": 2,
   "assists": 6,
   "points": 8,
-  "shots": 24,
-  "shootingPct": 0.083333,
-  "toiPerGame": 922.0,
-  "ixG": 0.75,
-  "goalsAboveExpected": 1.25,
-  "gameScore": 8.35,
+  "shots": 25,
+  "shootingPct": 0.08,
+  "toiPerGame": 907.7,
+  "ixG": 0.85,
+  "goalsAboveExpected": 1.15,
+  "gameScore": 8.67,
   "fiveOnFive": {
-   "icetimeMinutes": 326.2,
-   "onIceXgPct": 0.53,
-   "onIceCorsiPct": 0.49,
-   "ixgPer60": 0.134,
-   "pctl_onIceXgPct": 65.6,
-   "pctl_ixgPer60": 29.1,
+   "icetimeMinutes": 335.8,
+   "onIceXgPct": 0.52,
+   "onIceCorsiPct": 0.5,
+   "ixgPer60": 0.148,
+   "pctl_onIceXgPct": 62.6,
+   "pctl_ixgPer60": 35.4,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.35,
-   "percentile": 54
+   "value": 0.34,
+   "percentile": 52
   },
   "Offense": {
-   "value": -0.1,
-   "percentile": 64
+   "value": -0.2,
+   "percentile": 63
   },
   "Defense": {
-   "value": 0.7,
+   "value": 0.8,
    "percentile": 70
   },
   "Net": {
-   "value": 0.6,
-   "percentile": 68
+   "value": 0.5,
+   "percentile": 67
   }
  },
  "score": {
-  "value": 43.7,
-  "low": 32.1,
-  "high": 56.1,
+  "value": 43.3,
+  "low": 31.6,
+  "high": 55.7,
   "isolated": 53.1,
-  "production": 39.8,
+  "production": 39.2,
   "weightIsolated": 0.274,
   "sustainable": 54.1,
   "results": 50.9,
-  "percentile": 47.4,
+  "percentile": 46.9,
   "goalsBlended": 2.4,
   "goalsSustainable": 2.6,
   "goalsResults": 2.1,
-  "gameScore": 8.17,
+  "gameScore": 8.37,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -210,66 +210,66 @@
    "CF/60": -0.12,
    "CA/60": -0.2
   },
-  "rank": 368,
+  "rank": 371,
   "neighbors": [
    {
-    "rank": 366,
-    "name": "Alex Ovechkin",
-    "team": "WSH",
-    "gp": 34,
-    "pos": "L",
-    "value": 43.9,
-    "isolated": 33.3,
-    "production": 48.8,
-    "weight": 0.33,
-    "isMe": false
-   },
-   {
-    "rank": 367,
-    "name": "Yan Kuznetsov",
-    "team": "CGY",
-    "gp": 37,
-    "pos": "D",
-    "value": 43.7,
-    "isolated": 47.3,
-    "production": 40.3,
-    "weight": 0.44,
-    "isMe": false
-   },
-   {
-    "rank": 368,
-    "name": "William Wallinder",
-    "team": "DET",
-    "gp": 23,
-    "pos": "D",
-    "value": 43.7,
-    "isolated": 53.1,
-    "production": 39.8,
-    "weight": 0.27,
-    "isMe": true
-   },
-   {
     "rank": 369,
-    "name": "Marcus Foligno",
-    "team": "MIN",
-    "gp": 25,
-    "pos": "L",
-    "value": 43.6,
-    "isolated": 48.7,
-    "production": 41.7,
-    "weight": 0.22,
+    "name": "Nikita Nesterenko",
+    "team": "ANA",
+    "gp": 37,
+    "pos": "C",
+    "value": 43.4,
+    "isolated": 43.4,
+    "production": 42.9,
+    "weight": 0.31,
     "isMe": false
    },
    {
     "rank": 370,
-    "name": "Erik Karlsson",
-    "team": "PIT",
-    "gp": 37,
+    "name": "Dmitry Orlov",
+    "team": "S.J",
+    "gp": 40,
     "pos": "D",
-    "value": 43.5,
-    "isolated": 31.4,
-    "production": 57.3,
-    "weight": 0.53,
+    "value": 43.4,
+    "isolated": 42.6,
+    "production": 43.3,
+    "weight": 0.46,
+    "isMe": false
+   },
+   {
+    "rank": 371,
+    "name": "William Wallinder",
+    "team": "DET",
+    "gp": 23,
+    "pos": "D",
+    "value": 43.3,
+    "isolated": 53.1,
+    "production": 39.2,
+    "weight": 0.27,
+    "isMe": true
+   },
+   {
+    "rank": 372,
+    "name": "Judd Caulfield",
+    "team": "ANA",
+    "gp": 37,
+    "pos": "R",
+    "value": 43.2,
+    "isolated": 33.1,
+    "production": 49.3,
+    "weight": 0.38,
+    "isMe": false
+   },
+   {
+    "rank": 373,
+    "name": "Jeremy Lauzon",
+    "team": "VGK",
+    "gp": 38,
+    "pos": "D",
+    "value": 43.1,
+    "isolated": 55.4,
+    "production": 33.5,
+    "weight": 0.44,
     "isMe": false
    }
   ],
@@ -7924,12 +7924,36 @@
     "moneypuck": 1.5,
     "hockeystatcards": 3.06
    }
+  },
+  {
+   "gameId": 2026020607,
+   "date": "2026-12-26",
+   "opponent": "NSH",
+   "home": false,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 1,
+   "pim": 0,
+   "toi": 9.7,
+   "ixg": 0.07,
+   "xgf": 0.59,
+   "xga": 0.49,
+   "gf": 0.0,
+   "ga": 0.0,
+   "blocks": 0.0,
+   "gameScore": 0.2,
+   "gameScoreParts": {
+    "moneypuck": 0.325,
+    "hockeystatcards": 0.07
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.36,
-  "games": 23,
+  "average": 0.35,
+  "games": 24,
   "best": {
    "date": "2026-10-06",
    "opponent": "OTT",
@@ -7943,7 +7967,7 @@
   "above2": 3,
   "below0": 8
  },
- "detGames": 23,
+ "detGames": 24,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -7956,5 +7980,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-25T07:25:56-08:00"
+ "updatedAt": "2026-12-30T08:56:04-08:00"
 }

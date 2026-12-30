@@ -44,6 +44,23 @@
    "so": null,
    "coef": 0.194,
    "status": "rostered"
+  },
+  {
+   "league": "WJC-20",
+   "team": "USA U20",
+   "gp": 3,
+   "g": 0,
+   "a": 0,
+   "pts": 0,
+   "pm": 1,
+   "pim": 0,
+   "gaa": null,
+   "svp": null,
+   "w": null,
+   "l": null,
+   "so": null,
+   "coef": 0.269,
+   "status": null
   }
  ],
  "lastLines": [
@@ -119,6 +136,23 @@
      "so": null,
      "coef": 0.194,
      "status": "rostered"
+    },
+    {
+     "league": "WJC-20",
+     "team": "USA U20",
+     "gp": 3,
+     "g": 0,
+     "a": 0,
+     "pts": 0,
+     "pm": 1,
+     "pim": 0,
+     "gaa": null,
+     "svp": null,
+     "w": null,
+     "l": null,
+     "so": null,
+     "coef": 0.269,
+     "status": null
     }
    ]
   }
@@ -130,19 +164,20 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Minnesota-Duluth",
-  "gp": 20,
+  "gp": 23,
   "g": 3,
   "a": 9,
   "pts": 12,
   "pgp": 0.6,
   "lineGp": 20,
-  "nhle": 0.116,
-  "nhlePace": 9.7,
+  "nhle": 0.101,
+  "nhlePace": 8.5,
   "lines": [
-   "NCAA"
+   "NCAA",
+   "WJC-20"
   ],
-  "feature": 0.114,
-  "feature1": 0.116,
+  "feature": 0.104,
+  "feature1": 0.101,
   "featureSeasons": 2
  },
  "league": {
@@ -167,11 +202,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 19.6,
-  "median": 7.9,
-  "p75": 33.9,
+  "expected": 16.6,
+  "median": 0.0,
+  "p75": 32.3,
   "p90": 63.3,
-  "pRegular": 0.54,
+  "pRegular": 0.44,
   "pTopLine": 0.02,
   "pAboveAvg": 0.14,
   "pElite": 0.02,
@@ -180,12 +215,72 @@
   "age": 18,
   "pickWeight": 1.0,
   "tier": "below average",
-  "pCeiling": 0.34,
+  "pCeiling": 0.28,
   "featureBand": [
-   0.082,
-   0.144
+   0.075,
+   0.135
   ],
   "examples": [
+   {
+    "name": "Brian Hart",
+    "year": 2012,
+    "pick": 53,
+    "league": "NCAA",
+    "feature": 0.0993,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Drew Shore",
+    "year": 2009,
+    "pick": 44,
+    "league": "NCAA",
+    "feature": 0.0923,
+    "peak": 33.9,
+    "tier": "below average",
+    "nhlGp": 98
+   },
+   {
+    "name": "Zach Nastasiuk",
+    "year": 2013,
+    "pick": 48,
+    "league": "OHL",
+    "feature": 0.1037,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Devin Shore",
+    "year": 2012,
+    "pick": 61,
+    "league": "NCAA",
+    "feature": 0.1047,
+    "peak": 46.7,
+    "tier": "below average",
+    "nhlGp": 498
+   },
+   {
+    "name": "Brock McGinn",
+    "year": 2012,
+    "pick": 47,
+    "league": "OHL",
+    "feature": 0.0997,
+    "peak": 37.4,
+    "tier": "below average",
+    "nhlGp": 534
+   },
+   {
+    "name": "Chris Brown",
+    "year": 2009,
+    "pick": 36,
+    "league": "NCAA",
+    "feature": 0.106,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 23
+   },
    {
     "name": "Robert Mastrosimone",
     "year": 2019,
@@ -197,74 +292,14 @@
     "nhlGp": 0
    },
    {
-    "name": "Jordan Greenway",
-    "year": 2015,
+    "name": "Artur Kayumov",
+    "year": 2016,
     "pick": 50,
-    "league": "NCAA",
-    "feature": 0.1227,
-    "peak": 67.2,
-    "tier": "above average",
-    "nhlGp": 478
-   },
-   {
-    "name": "Zac Dalpe",
-    "year": 2008,
-    "pick": 45,
-    "league": "NCAA",
-    "feature": 0.124,
-    "peak": 7.5,
-    "tier": "replacement level",
-    "nhlGp": 168
-   },
-   {
-    "name": "Derek Stepan",
-    "year": 2008,
-    "pick": 51,
-    "league": "NCAA",
-    "feature": 0.124,
-    "peak": 92.9,
-    "tier": "elite",
-    "nhlGp": 890
-   },
-   {
-    "name": "Alex Chiasson",
-    "year": 2009,
-    "pick": 38,
-    "league": "NCAA",
-    "feature": 0.1127,
-    "peak": 60.1,
-    "tier": "above average",
-    "nhlGp": 651
-   },
-   {
-    "name": "Boo Nieves",
-    "year": 2012,
-    "pick": 59,
-    "league": "NCAA",
-    "feature": 0.1157,
-    "peak": 14.2,
-    "tier": "replacement level",
-    "nhlGp": 76
-   },
-   {
-    "name": "Ruslan Iskhakov",
-    "year": 2018,
-    "pick": 43,
-    "league": "NCAA",
-    "feature": 0.126,
+    "league": "MHL",
+    "feature": 0.106,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 1
-   },
-   {
-    "name": "Alex Formenton",
-    "year": 2017,
-    "pick": 47,
-    "league": "OHL",
-    "feature": 0.117,
-    "peak": 41.1,
-    "tier": "below average",
-    "nhlGp": 112
+    "nhlGp": 0
    }
   ]
  },
@@ -285,8 +320,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 19.6,
-  "expected": 21.6,
+  "cohortExpected": 16.6,
+  "expected": 20.1,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -299,10 +334,10 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.116,
+   "feature": 0.101,
    "gp": 20
   },
-  "delta": 0.006
+  "delta": -0.009
  },
  "nhlSample": null,
  "nhlUsage": null,
@@ -311,7 +346,7 @@
   "season": "2026-2027"
  },
  "rank": 10,
- "score": 21.6,
+ "score": 20.1,
  "rankStart": 11,
  "rankStartDate": "2026-10-06"
 }
