@@ -51,11 +51,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 16,
-   "goals": 10,
+   "gp": 17,
+   "goals": 12,
    "assists": 5,
-   "points": 15,
-   "plusMinus": 1,
+   "points": 17,
+   "plusMinus": 2,
    "pim": 8
   }
  ],
@@ -79,39 +79,39 @@
    "onIceXgPct": 0.46,
    "onIceCorsiPct": 0.45,
    "ixgPer60": 0.64,
-   "pctl_onIceXgPct": 21.3,
-   "pctl_ixgPer60": 33.0,
+   "pctl_onIceXgPct": 22.5,
+   "pctl_ixgPer60": 31.0,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
    "value": 0.04,
-   "percentile": 28
+   "percentile": 29
   },
   "Offense": {
    "value": -2.5,
-   "percentile": 16
+   "percentile": 17
   },
   "Defense": {
    "value": 0.0,
-   "percentile": 58
+   "percentile": 59
   },
   "Net": {
-   "value": -2.5,
-   "percentile": 24
+   "value": -2.4,
+   "percentile": 25
   }
  },
  "score": {
-  "value": 29.5,
+  "value": 29.4,
   "low": 19.4,
-  "high": 42.1,
-  "isolated": 39.2,
-  "production": 28.3,
+  "high": 42.0,
+  "isolated": 38.9,
+  "production": 28.2,
   "weightIsolated": 0.139,
   "sustainable": 39.5,
-  "results": 40.3,
-  "percentile": 17.9,
+  "results": 40.0,
+  "percentile": 17.5,
   "goalsBlended": 0.3,
   "goalsSustainable": 0.1,
   "goalsResults": 0.5,
@@ -152,16 +152,16 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -0.7,
-    "results": -0.5,
+    "results": -0.6,
     "shrink": 0.1,
     "repeat": 0.464,
-    "counted": -0.6
+    "counted": -0.7
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 0.3,
-    "results": 0.2,
+    "results": 0.3,
     "shrink": 0.08,
     "repeat": 0.431,
     "counted": 0.3
@@ -196,7 +196,7 @@
   ],
   "raw": {
    "xGAR": 0.1,
-   "GAR": 0.4,
+   "GAR": 0.5,
    "WAR": 0.1,
    "xWAR": 0.0,
    "toiAll": 161.6
@@ -214,65 +214,65 @@
    "CF/60": -1.4,
    "CA/60": 0.32
   },
-  "rank": 574,
+  "rank": 577,
   "neighbors": [
    {
-    "rank": 572,
-    "name": "Nolan Allan",
-    "team": "S.J",
-    "gp": 17,
-    "pos": "D",
-    "value": 29.6,
-    "isolated": 51.2,
-    "production": 24.6,
-    "weight": 0.22,
-    "isMe": false
-   },
-   {
-    "rank": 573,
-    "name": "Eric Pohlkamp",
-    "team": "S.J",
-    "gp": 11,
-    "pos": "D",
-    "value": 29.6,
-    "isolated": 43.6,
-    "production": 27.5,
-    "weight": 0.16,
-    "isMe": false
-   },
-   {
-    "rank": 574,
-    "name": "Sheldon Dries",
-    "team": "DET",
-    "gp": 16,
-    "pos": "C",
-    "value": 29.5,
-    "isolated": 39.2,
-    "production": 28.3,
-    "weight": 0.14,
-    "isMe": true
-   },
-   {
     "rank": 575,
-    "name": "Colton Dach",
-    "team": "EDM",
-    "gp": 32,
-    "pos": "C",
+    "name": "Keegan Kolesar",
+    "team": "DET",
+    "gp": 37,
+    "pos": "R",
     "value": 29.5,
-    "isolated": 23.2,
-    "production": 33.2,
-    "weight": 0.33,
+    "isolated": 34.6,
+    "production": 27.6,
+    "weight": 0.31,
     "isMe": false
    },
    {
     "rank": 576,
+    "name": "Josh Mahura",
+    "team": "SEA",
+    "gp": 32,
+    "pos": "D",
+    "value": 29.5,
+    "isolated": 38.7,
+    "production": 25.6,
+    "weight": 0.33,
+    "isMe": false
+   },
+   {
+    "rank": 577,
+    "name": "Sheldon Dries",
+    "team": "DET",
+    "gp": 16,
+    "pos": "C",
+    "value": 29.4,
+    "isolated": 38.9,
+    "production": 28.2,
+    "weight": 0.14,
+    "isMe": true
+   },
+   {
+    "rank": 578,
+    "name": "Trevor Van Riemsdyk",
+    "team": "PIT",
+    "gp": 17,
+    "pos": "D",
+    "value": 29.4,
+    "isolated": 35.6,
+    "production": 27.7,
+    "weight": 0.25,
+    "isMe": false
+   },
+   {
+    "rank": 579,
     "name": "Dmitri Voronkov",
     "team": "CBJ",
     "gp": 23,
     "pos": "L",
     "value": 29.4,
-    "isolated": 24.3,
-    "production": 31.0,
+    "isolated": 24.6,
+    "production": 30.9,
     "weight": 0.19,
     "isMe": false
    }
@@ -7398,15 +7398,15 @@
    "gp": 16,
    "toi": 162,
    "components": {
-    "EVO": -0.6,
+    "EVO": -0.7,
     "EVD": 0.3,
     "PPO": 0.0,
     "SHD": 0.2,
     "Pens": 0.4
    },
-   "total": 0.3,
+   "total": 0.2,
    "xGAR": 0.1,
-   "GAR": 0.4
+   "GAR": 0.5
   }
  ],
  "comps": [
@@ -7415,15 +7415,31 @@
    "team": "VAN",
    "pos": "C",
    "gp": 11,
-   "distance": 0.28,
-   "value": 37.7,
-   "goals": 0.0,
+   "distance": 0.17,
+   "value": 37.2,
+   "goals": -0.0,
    "components": {
     "EVO": -0.8,
-    "EVD": 0.4,
+    "EVD": 0.3,
     "PPO": 0.0,
     "SHD": 0.1,
-    "Pens": 0.4
+    "Pens": 0.3
+   }
+  },
+  {
+   "name": "Vitali Pinchuk",
+   "team": "NSH",
+   "pos": "C",
+   "gp": 14,
+   "distance": 0.51,
+   "value": 33.9,
+   "goals": -0.6,
+   "components": {
+    "EVO": -0.7,
+    "EVD": -0.1,
+    "PPO": -0.2,
+    "SHD": 0.0,
+    "Pens": 0.5
    }
   },
   {
@@ -7431,8 +7447,8 @@
    "team": "L.A",
    "pos": "C",
    "gp": 15,
-   "distance": 0.53,
-   "value": 35.1,
+   "distance": 0.52,
+   "value": 35.2,
    "goals": -0.4,
    "components": {
     "EVO": -1.2,
@@ -7441,26 +7457,10 @@
     "SHD": 0.0,
     "Pens": 0.2
    }
-  },
-  {
-   "name": "Vitali Pinchuk",
-   "team": "NSH",
-   "pos": "C",
-   "gp": 14,
-   "distance": 0.54,
-   "value": 31.3,
-   "goals": -1.1,
-   "components": {
-    "EVO": -1.1,
-    "EVD": -0.2,
-    "PPO": -0.2,
-    "SHD": 0.0,
-    "Pens": 0.4
-   }
   }
  ],
  "myComponents": {
-  "EVO": -0.6,
+  "EVO": -0.7,
   "EVD": 0.3,
   "PPO": 0.0,
   "SHD": 0.2,
@@ -7882,5 +7882,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-30T08:52:44-08:00"
+ "updatedAt": "2027-01-02T06:30:32-08:00"
 }

@@ -48,11 +48,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 1,
+   "gp": 2,
    "g": 0,
    "a": 0,
    "pts": 0,
-   "pm": 0,
+   "pm": -1,
    "pim": 0,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "NHL",
      "team": "Detroit Red Wings",
-     "gp": 1,
+     "gp": 2,
      "g": 0,
      "a": 0,
      "pts": 0,
-     "pm": 0,
+     "pm": -1,
      "pim": 0,
      "gaa": null,
      "svp": null,
@@ -252,20 +252,20 @@
   "table": "AHL",
   "coef": 0.389,
   "team": "Grand Rapids Griffins",
-  "gp": 34,
+  "gp": 35,
   "g": 8,
   "a": 10,
   "pts": 18,
   "pgp": 0.545,
   "lineGp": 33,
-  "nhle": 0.206,
-  "nhlePace": 17.3,
+  "nhle": 0.2,
+  "nhlePace": 16.8,
   "lines": [
    "AHL",
    "NHL"
   ],
-  "feature": 0.1927,
-  "feature1": 0.206,
+  "feature": 0.1887,
+  "feature1": 0.2,
   "featureSeasons": 2
  },
  "league": {
@@ -300,11 +300,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 13.1,
+  "expected": 13.8,
   "median": 0.0,
-  "p75": 16.0,
+  "p75": 16.2,
   "p90": 51.7,
-  "pRegular": 0.38,
+  "pRegular": 0.36,
   "pTopLine": 0.04,
   "pAboveAvg": 0.1,
   "pElite": 0.02,
@@ -313,10 +313,10 @@
   "age": 22,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.38,
+  "pCeiling": 0.36,
   "featureBand": [
-   0.165,
-   0.22
+   0.156,
+   0.219
   ],
   "examples": [
    {
@@ -360,16 +360,6 @@
     "nhlGp": 1
    },
    {
-    "name": "Connor Brickley",
-    "year": 2010,
-    "pick": 50,
-    "league": "AHL",
-    "feature": 0.1953,
-    "peak": 21.8,
-    "tier": "replacement level",
-    "nhlGp": 81
-   },
-   {
     "name": "Jason Dickinson",
     "year": 2013,
     "pick": 29,
@@ -380,24 +370,34 @@
     "nhlGp": 566
    },
    {
-    "name": "Nicklas Jensen",
-    "year": 2011,
-    "pick": 29,
+    "name": "Connor Brickley",
+    "year": 2010,
+    "pick": 50,
     "league": "AHL",
-    "feature": 0.198,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 31
+    "feature": 0.1953,
+    "peak": 21.8,
+    "tier": "replacement level",
+    "nhlGp": 81
    },
    {
-    "name": "Akil Thomas",
-    "year": 2018,
-    "pick": 51,
+    "name": "Curtis Hamilton",
+    "year": 2010,
+    "pick": 48,
     "league": "AHL",
-    "feature": 0.2013,
+    "feature": 0.1783,
     "peak": null,
     "tier": "did not stick",
-    "nhlGp": 32
+    "nhlGp": 1
+   },
+   {
+    "name": "Adam Tambellini",
+    "year": 2013,
+    "pick": 65,
+    "league": "AHL",
+    "feature": 0.1867,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -418,8 +418,8 @@
   "w": 0.125,
   "sinceDraft": 4,
   "pedigreeExpected": 23.7,
-  "cohortExpected": 13.1,
-  "expected": 14.4,
+  "cohortExpected": 13.8,
+  "expected": 15.0,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -432,21 +432,21 @@
   "to": {
    "season": "2026-2027",
    "league": "AHL",
-   "feature": 0.206,
+   "feature": 0.2,
    "gp": 33
   },
-  "delta": 0.04
+  "delta": 0.034
  },
  "nhlSample": {
-  "gp": 1,
+  "gp": 2,
   "pts": 0,
   "seasons": [
    20262027
   ],
   "thisSeason": {
-   "gp": 1,
+   "gp": 2,
    "pts": 0,
-   "toi": "9:19",
+   "toi": "8:58",
    "savePct": null
   }
  },
@@ -455,8 +455,8 @@
   "gp": 33,
   "season": "2026-2027"
  },
- "rank": 12,
- "score": 14.4,
+ "rank": 11,
+ "score": 15.0,
  "rankStart": 20,
  "rankStartDate": "2026-10-06"
 }

@@ -48,11 +48,11 @@
   {
    "league": "SHL",
    "team": "Bryn\u00e4s IF",
-   "gp": 8,
+   "gp": 9,
    "g": 0,
    "a": 1,
    "pts": 1,
-   "pm": 1,
+   "pm": 2,
    "pim": 0,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "SHL",
      "team": "Bryn\u00e4s IF",
-     "gp": 8,
+     "gp": 9,
      "g": 0,
      "a": 1,
      "pts": 1,
-     "pm": 1,
+     "pm": 2,
      "pim": 0,
      "gaa": null,
      "svp": null,
@@ -225,20 +225,20 @@
   "table": "Allsvenskan",
   "coef": 0.351,
   "team": "Almtuna IS",
-  "gp": 38,
+  "gp": 39,
   "g": 5,
   "a": 12,
   "pts": 17,
   "pgp": 0.567,
   "lineGp": 30,
-  "nhle": 0.172,
-  "nhlePace": 14.4,
+  "nhle": 0.168,
+  "nhlePace": 14.1,
   "lines": [
    "SHL",
    "HockeyAllsvenskan"
   ],
-  "feature": 0.1463,
-  "feature1": 0.172,
+  "feature": 0.1437,
+  "feature1": 0.168,
   "featureSeasons": 2
  },
  "league": {
@@ -273,11 +273,11 @@
  },
  "ceiling": {
   "n": 50,
-  "expected": 8.1,
+  "expected": 8.0,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 23.2,
-  "pRegular": 0.16,
+  "p90": 33.4,
+  "pRegular": 0.14,
   "pTopLine": 0.08,
   "pAboveAvg": 0.08,
   "pElite": 0.02,
@@ -286,7 +286,7 @@
   "age": 20,
   "pickWeight": 0.25,
   "tier": "replacement level",
-  "pCeiling": 0.16,
+  "pCeiling": 0.14,
   "featureBand": [
    0.118,
    0.167
@@ -323,26 +323,6 @@
     "nhlGp": 0
    },
    {
-    "name": "Matej Stransky",
-    "year": 2011,
-    "pick": 165,
-    "league": "AHL",
-    "feature": 0.1473,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Michael Schumacher",
-    "year": 2011,
-    "pick": 200,
-    "league": "AHL",
-    "feature": 0.1463,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
     "name": "Skyler McKenzie",
     "year": 2017,
     "pick": 198,
@@ -371,6 +351,26 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 3
+   },
+   {
+    "name": "Matej Stransky",
+    "year": 2011,
+    "pick": 165,
+    "league": "AHL",
+    "feature": 0.1473,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Michael Schumacher",
+    "year": 2011,
+    "pick": 200,
+    "league": "AHL",
+    "feature": 0.1463,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
    }
   ]
  },
@@ -391,8 +391,8 @@
   "w": 0.125,
   "sinceDraft": 2,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 8.1,
-  "expected": 8.0,
+  "cohortExpected": 8.0,
+  "expected": 7.9,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -405,10 +405,10 @@
   "to": {
    "season": "2026-2027",
    "league": "HockeyAllsvenskan",
-   "feature": 0.172,
+   "feature": 0.168,
    "gp": 30
   },
-  "delta": 0.077
+  "delta": 0.073
  },
  "nhlSample": null,
  "nhlUsage": null,
@@ -417,7 +417,7 @@
   "season": "2026-2027"
  },
  "rank": 18,
- "score": 8.0,
+ "score": 7.9,
  "rankStart": 27,
  "rankStartDate": "2026-10-06"
 }

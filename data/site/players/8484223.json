@@ -85,8 +85,8 @@
    "onIceXgPct": 0.61,
    "onIceCorsiPct": 0.53,
    "ixgPer60": 0.056,
-   "pctl_onIceXgPct": 98.0,
-   "pctl_ixgPer60": 0.5,
+   "pctl_onIceXgPct": 98.5,
+   "pctl_ixgPer60": 1.0,
    "qualifiesForPercentiles": false
   }
  },
@@ -97,7 +97,7 @@
   },
   "Offense": {
    "value": -0.4,
-   "percentile": 59
+   "percentile": 58
   },
   "Defense": {
    "value": -0.2,
@@ -105,19 +105,19 @@
   },
   "Net": {
    "value": -0.6,
-   "percentile": 57
+   "percentile": 56
   }
  },
  "score": {
-  "value": 30.8,
+  "value": 30.7,
   "low": 20.9,
-  "high": 42.8,
-  "isolated": 37.6,
-  "production": 30.4,
+  "high": 42.6,
+  "isolated": 37.4,
+  "production": 30.3,
   "weightIsolated": 0.08,
   "sustainable": 41.2,
-  "results": 33.5,
-  "percentile": 21.5,
+  "results": 33.6,
+  "percentile": 21.2,
   "goalsBlended": -0.0,
   "goalsSustainable": 0.4,
   "goalsResults": -0.6,
@@ -7295,12 +7295,12 @@
    "team": "MTL",
    "pos": "D",
    "gp": 11,
-   "distance": 0.27,
-   "value": 33.7,
-   "goals": -0.6,
+   "distance": 0.25,
+   "value": 32.9,
+   "goals": -0.8,
    "components": {
-    "EVO": -0.4,
-    "EVD": -0.0,
+    "EVO": -0.1,
+    "EVD": -0.5,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": -0.2
@@ -7311,31 +7311,31 @@
    "team": "NYR",
    "pos": "D",
    "gp": 31,
-   "distance": 0.37,
-   "value": 40.2,
-   "goals": 0.4,
+   "distance": 0.35,
+   "value": 39.4,
+   "goals": 0.3,
    "components": {
-    "EVO": 0.5,
-    "EVD": 0.2,
+    "EVO": 0.4,
+    "EVD": 0.1,
     "PPO": 0.0,
-    "SHD": 0.0,
+    "SHD": 0.1,
     "Pens": -0.3
    }
   },
   {
-   "name": "Mario Ferraro",
-   "team": "WPG",
+   "name": "Nick Desimone",
+   "team": "UTA",
    "pos": "D",
-   "gp": 39,
-   "distance": 0.37,
-   "value": 39.4,
-   "goals": 0.3,
+   "gp": 16,
+   "distance": 0.36,
+   "value": 34.3,
+   "goals": -0.5,
    "components": {
-    "EVO": 0.6,
-    "EVD": -0.4,
+    "EVO": -0.6,
+    "EVD": 0.2,
     "PPO": 0.0,
     "SHD": 0.0,
-    "Pens": 0.1
+    "Pens": -0.1
    }
   }
  ],
@@ -7546,5 +7546,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:55:40-08:00"
+ "updatedAt": "2027-01-02T07:52:31-08:00"
 }

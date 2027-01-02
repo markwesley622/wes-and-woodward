@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 24,
+  "gp": 25,
   "goals": 1,
   "assists": 2,
   "points": 3,
-  "plusMinus": -10,
+  "plusMinus": -11,
   "pim": 6,
   "shots": 13,
   "shootingPct": 0.076923,
-  "toiPerGame": "11:08",
+  "toiPerGame": "11:00",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 24,
+   "gp": 25,
    "goals": 1,
    "assists": 2,
    "points": 3,
-   "plusMinus": -10,
+   "plusMinus": -11,
    "pim": 6
   },
   {
@@ -70,58 +70,58 @@
   "name": "Nate Danielson",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484160.png",
-  "gamesPlayed": 24,
+  "gamesPlayed": 25,
   "goals": 1,
   "assists": 2,
   "points": 3,
   "shots": 13,
   "shootingPct": 0.076923,
-  "toiPerGame": 667.9,
+  "toiPerGame": 660.4,
   "ixG": 1.6,
   "goalsAboveExpected": -0.6,
-  "gameScore": 0.43,
+  "gameScore": 0.32,
   "fiveOnFive": {
-   "icetimeMinutes": 243.7,
+   "icetimeMinutes": 251.6,
    "onIceXgPct": 0.46,
    "onIceCorsiPct": 0.47,
-   "ixgPer60": 0.364,
-   "pctl_onIceXgPct": 21.3,
-   "pctl_ixgPer60": 1.5,
+   "ixgPer60": 0.353,
+   "pctl_onIceXgPct": 22.5,
+   "pctl_ixgPer60": 1.2,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
-   "value": -0.28,
-   "percentile": 11
+   "value": -0.27,
+   "percentile": 12
   },
   "Offense": {
-   "value": -3.3,
+   "value": -3.6,
    "percentile": 8
   },
   "Defense": {
-   "value": -1.1,
-   "percentile": 23
+   "value": -1.0,
+   "percentile": 26
   },
   "Net": {
-   "value": -4.4,
-   "percentile": 7
+   "value": -4.6,
+   "percentile": 6
   }
  },
  "score": {
-  "value": 24.0,
+  "value": 23.9,
   "low": 15.5,
-  "high": 35.1,
-  "isolated": 30.2,
+  "high": 35.0,
+  "isolated": 29.5,
   "production": 23.1,
   "weightIsolated": 0.193,
   "sustainable": 32.9,
-  "results": 28.4,
-  "percentile": 6.4,
-  "goalsBlended": -1.3,
+  "results": 27.3,
+  "percentile": 6.6,
+  "goalsBlended": -1.4,
   "goalsSustainable": -1.1,
-  "goalsResults": -1.5,
-  "gameScore": -3.14,
+  "goalsResults": -1.8,
+  "gameScore": -3.18,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -158,7 +158,7 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -1.5,
-    "results": -1.5,
+    "results": -1.6,
     "shrink": 0.13,
     "repeat": 0.464,
     "counted": -1.5
@@ -167,10 +167,10 @@
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 0.7,
-    "results": 0.5,
+    "results": 0.2,
     "shrink": 0.12,
     "repeat": 0.431,
-    "counted": 0.6
+    "counted": 0.5
    },
    {
     "key": "PPO",
@@ -185,7 +185,7 @@
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 0.1,
-    "results": 0.0,
+    "results": 0.1,
     "shrink": 0.04,
     "repeat": 0.199,
     "counted": 0.1
@@ -202,8 +202,8 @@
   ],
   "raw": {
    "xGAR": -1.2,
-   "GAR": -1.5,
-   "WAR": -0.2,
+   "GAR": -1.8,
+   "WAR": -0.3,
    "xWAR": -0.2,
    "toiAll": 234.6
   },
@@ -220,66 +220,66 @@
    "CF/60": -1.74,
    "CA/60": -0.08
   },
-  "rank": 654,
+  "rank": 653,
   "neighbors": [
    {
+    "rank": 651,
+    "name": "Jake Walman",
+    "team": "EDM",
+    "gp": 18,
+    "pos": "D",
+    "value": 24.4,
+    "isolated": 35.2,
+    "production": 22.3,
+    "weight": 0.21,
+    "isMe": false
+   },
+   {
     "rank": 652,
-    "name": "Marc Gatcomb",
-    "team": "VGK",
-    "gp": 35,
-    "pos": "C",
-    "value": 24.1,
-    "isolated": 19.8,
-    "production": 26.3,
-    "weight": 0.27,
+    "name": "Joel Hanley",
+    "team": "CGY",
+    "gp": 20,
+    "pos": "D",
+    "value": 24.3,
+    "isolated": 35.3,
+    "production": 21.4,
+    "weight": 0.26,
     "isMe": false
    },
    {
     "rank": 653,
-    "name": "Vladislav Namestnikov",
-    "team": "WPG",
-    "gp": 13,
-    "pos": "C",
-    "value": 24.0,
-    "isolated": 24.1,
-    "production": 24.4,
-    "weight": 0.13,
-    "isMe": false
-   },
-   {
-    "rank": 654,
     "name": "Nate Danielson",
     "team": "DET",
     "gp": 21,
     "pos": "C",
-    "value": 24.0,
-    "isolated": 30.2,
+    "value": 23.9,
+    "isolated": 29.5,
     "production": 23.1,
     "weight": 0.19,
     "isMe": true
    },
    {
-    "rank": 655,
+    "rank": 654,
     "name": "Ben Chiarot",
     "team": "DET",
     "gp": 35,
     "pos": "D",
     "value": 23.7,
-    "isolated": 24.8,
-    "production": 23.4,
+    "isolated": 24.7,
+    "production": 23.5,
     "weight": 0.46,
     "isMe": false
    },
    {
-    "rank": 656,
-    "name": "Noah Laba",
-    "team": "NYR",
-    "gp": 38,
+    "rank": 655,
+    "name": "Sam Steel",
+    "team": "DAL",
+    "gp": 33,
     "pos": "C",
-    "value": 23.6,
-    "isolated": 18.7,
-    "production": 27.6,
-    "weight": 0.38,
+    "value": 23.7,
+    "isolated": 19.2,
+    "production": 27.1,
+    "weight": 0.37,
     "isMe": false
    }
   ],
@@ -7330,27 +7330,43 @@
    "toi": 235,
    "components": {
     "EVO": -1.5,
-    "EVD": 0.6,
+    "EVD": 0.5,
     "PPO": -0.0,
     "SHD": 0.1,
     "Pens": -0.4
    },
-   "total": -1.2,
+   "total": -1.3,
    "xGAR": -1.2,
-   "GAR": -1.5
+   "GAR": -1.8
   }
  ],
  "comps": [
+  {
+   "name": "Sam Carrick",
+   "team": "BUF",
+   "pos": "C",
+   "gp": 26,
+   "distance": 0.39,
+   "value": 35.3,
+   "goals": -0.3,
+   "components": {
+    "EVO": -1.0,
+    "EVD": 0.7,
+    "PPO": 0.0,
+    "SHD": 0.2,
+    "Pens": -0.2
+   }
+  },
   {
    "name": "Filip Hallander",
    "team": "EDM",
    "pos": "C",
    "gp": 15,
-   "distance": 0.34,
-   "value": 35.1,
-   "goals": -0.4,
+   "distance": 0.41,
+   "value": 35.4,
+   "goals": -0.3,
    "components": {
-    "EVO": -0.9,
+    "EVO": -0.8,
     "EVD": 0.9,
     "PPO": -0.1,
     "SHD": 0.0,
@@ -7358,41 +7374,25 @@
    }
   },
   {
-   "name": "Sam Carrick",
-   "team": "BUF",
+   "name": "Roger McQueen",
+   "team": "ANA",
    "pos": "C",
-   "gp": 26,
-   "distance": 0.45,
-   "value": 33.3,
+   "gp": 23,
+   "distance": 0.47,
+   "value": 33.0,
    "goals": -0.7,
    "components": {
-    "EVO": -1.4,
+    "EVO": -1.1,
     "EVD": 0.6,
-    "PPO": 0.0,
-    "SHD": 0.2,
-    "Pens": -0.1
-   }
-  },
-  {
-   "name": "Jacob Quillan",
-   "team": "VAN",
-   "pos": "C",
-   "gp": 18,
-   "distance": 0.48,
-   "value": 30.0,
-   "goals": -1.3,
-   "components": {
-    "EVO": -1.5,
-    "EVD": 0.4,
-    "PPO": 0.0,
-    "SHD": -0.0,
-    "Pens": -0.1
+    "PPO": 0.3,
+    "SHD": 0.0,
+    "Pens": -0.6
    }
   }
  ],
  "myComponents": {
   "EVO": -1.5,
-  "EVD": 0.6,
+  "EVD": 0.5,
   "PPO": -0.0,
   "SHD": 0.1,
   "Pens": -0.4
@@ -7973,12 +7973,36 @@
     "moneypuck": 0.575,
     "hockeystatcards": 1.16
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -1,
+   "shots": 0,
+   "pim": 0,
+   "toi": 8.0,
+   "ixg": 0.0,
+   "xgf": 0.13,
+   "xga": 0.41,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.04,
+   "gameScoreParts": {
+    "moneypuck": -0.11,
+    "hockeystatcards": 0.04
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
   "average": -0.13,
-  "games": 24,
+  "games": 25,
   "best": {
    "date": "2026-10-06",
    "opponent": "OTT",
@@ -7990,9 +8014,9 @@
    "value": -0.97
   },
   "above2": 0,
-  "below0": 14
+  "below0": 15
  },
- "detGames": 24,
+ "detGames": 25,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8005,5 +8029,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:52:18-08:00"
+ "updatedAt": "2027-01-02T06:26:57-08:00"
 }

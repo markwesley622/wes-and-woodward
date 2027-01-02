@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 29,
+  "gp": 30,
   "goals": 2,
   "assists": 5,
   "points": 7,
-  "plusMinus": 3,
+  "plusMinus": 1,
   "pim": 6,
-  "shots": 36,
-  "shootingPct": 0.055556,
-  "toiPerGame": "17:41",
+  "shots": 39,
+  "shootingPct": 0.051282,
+  "toiPerGame": "17:48",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 29,
+   "gp": 30,
    "goals": 2,
    "assists": 5,
    "points": 7,
-   "plusMinus": 3,
+   "plusMinus": 1,
    "pim": 6
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Albert Johansson",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481607.png",
-  "gamesPlayed": 29,
+  "gamesPlayed": 30,
   "goals": 2,
   "assists": 5,
   "points": 7,
-  "shots": 36,
-  "shootingPct": 0.055556,
-  "toiPerGame": 1061.2,
-  "ixG": 1.84,
-  "goalsAboveExpected": 0.16,
-  "gameScore": 14.2,
+  "shots": 39,
+  "shootingPct": 0.051282,
+  "toiPerGame": 1067.8,
+  "ixG": 2.29,
+  "goalsAboveExpected": -0.29,
+  "gameScore": 14.07,
   "fiveOnFive": {
-   "icetimeMinutes": 447.6,
+   "icetimeMinutes": 467.0,
    "onIceXgPct": 0.53,
-   "onIceCorsiPct": 0.57,
-   "ixgPer60": 0.219,
+   "onIceCorsiPct": 0.56,
+   "ixgPer60": 0.267,
    "pctl_onIceXgPct": 69.2,
-   "pctl_ixgPer60": 67.7,
+   "pctl_ixgPer60": 84.6,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.51,
-   "percentile": 67
+   "value": 0.48,
+   "percentile": 66
   },
   "Offense": {
-   "value": -0.3,
-   "percentile": 61
+   "value": -0.5,
+   "percentile": 56
   },
   "Defense": {
-   "value": 2.5,
-   "percentile": 91
+   "value": 2.2,
+   "percentile": 87
   },
   "Net": {
-   "value": 2.2,
-   "percentile": 79
+   "value": 1.7,
+   "percentile": 76
   }
  },
  "score": {
-  "value": 51.8,
-  "low": 40.3,
-  "high": 63.2,
-  "isolated": 54.8,
-  "production": 49.3,
+  "value": 53.0,
+  "low": 41.4,
+  "high": 64.2,
+  "isolated": 60.1,
+  "production": 48.3,
   "weightIsolated": 0.335,
   "sustainable": 57.0,
-  "results": 50.2,
-  "percentile": 61.9,
-  "goalsBlended": 2.7,
+  "results": 63.4,
+  "percentile": 63.8,
+  "goalsBlended": 3.6,
   "goalsSustainable": 3.1,
-  "goalsResults": 2.0,
-  "gameScore": 14.54,
+  "goalsResults": 4.3,
+  "gameScore": 14.31,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -148,19 +148,19 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": 0.0,
-    "results": -1.0,
+    "results": -0.2,
     "shrink": 0.23,
     "repeat": 0.464,
-    "counted": -0.4
+    "counted": -0.1
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 1.8,
-    "results": 1.6,
+    "results": 2.7,
     "shrink": 0.21,
     "repeat": 0.431,
-    "counted": 1.7
+    "counted": 2.2
    },
    {
     "key": "PPO",
@@ -175,16 +175,16 @@
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 0.6,
-    "results": 0.7,
+    "results": 1.0,
     "shrink": 0.08,
     "repeat": 0.199,
-    "counted": 0.6
+    "counted": 0.8
    },
    {
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.7,
-    "results": 0.7,
+    "results": 0.8,
     "shrink": 0.28,
     "repeat": 0.536,
     "counted": 0.7
@@ -192,8 +192,8 @@
   ],
   "raw": {
    "xGAR": 3.1,
-   "GAR": 2.0,
-   "WAR": 0.3,
+   "GAR": 4.3,
+   "WAR": 0.7,
    "xWAR": 0.5,
    "toiAll": 454.5
   },
@@ -210,66 +210,66 @@
    "CF/60": 1.31,
    "CA/60": -3.06
   },
-  "rank": 266,
+  "rank": 253,
   "neighbors": [
    {
-    "rank": 264,
-    "name": "Marat Khusnutdinov",
-    "team": "BOS",
-    "gp": 37,
-    "pos": "C",
-    "value": 51.9,
-    "isolated": 54.7,
-    "production": 49.2,
-    "weight": 0.38,
-    "isMe": false
-   },
-   {
-    "rank": 265,
-    "name": "Kiefer Sherwood",
-    "team": "S.J",
-    "gp": 32,
+    "rank": 251,
+    "name": "Tye Kartye",
+    "team": "NYR",
+    "gp": 38,
     "pos": "L",
-    "value": 51.9,
-    "isolated": 49.4,
-    "production": 52.2,
-    "weight": 0.36,
+    "value": 53.1,
+    "isolated": 38.6,
+    "production": 63.1,
+    "weight": 0.44,
     "isMe": false
    },
    {
-    "rank": 266,
+    "rank": 252,
+    "name": "Niko Mikkola",
+    "team": "FLA",
+    "gp": 37,
+    "pos": "D",
+    "value": 53.0,
+    "isolated": 47.3,
+    "production": 56.9,
+    "weight": 0.48,
+    "isMe": false
+   },
+   {
+    "rank": 253,
     "name": "Albert Johansson",
     "team": "DET",
     "gp": 26,
     "pos": "D",
-    "value": 51.8,
-    "isolated": 54.8,
-    "production": 49.3,
+    "value": 53.0,
+    "isolated": 60.1,
+    "production": 48.3,
     "weight": 0.34,
     "isMe": true
    },
    {
-    "rank": 267,
-    "name": "Jared McCann",
-    "team": "SEA",
-    "gp": 14,
-    "pos": "L",
-    "value": 51.8,
-    "isolated": 63.8,
-    "production": 48.0,
-    "weight": 0.19,
+    "rank": 254,
+    "name": "Pontus Holmberg",
+    "team": "T.B",
+    "gp": 24,
+    "pos": "R",
+    "value": 52.9,
+    "isolated": 56.7,
+    "production": 50.6,
+    "weight": 0.27,
     "isMe": false
    },
    {
-    "rank": 268,
-    "name": "Vincent Desharnais",
-    "team": "WSH",
-    "gp": 19,
+    "rank": 255,
+    "name": "Jayden Struble",
+    "team": "NSH",
+    "gp": 33,
     "pos": "D",
-    "value": 51.8,
-    "isolated": 58.7,
-    "production": 48.2,
-    "weight": 0.27,
+    "value": 52.8,
+    "isolated": 73.7,
+    "production": 36.9,
+    "weight": 0.4,
     "isMe": false
    }
   ],
@@ -7334,15 +7334,15 @@
    "gp": 26,
    "toi": 454,
    "components": {
-    "EVO": -0.4,
-    "EVD": 1.7,
+    "EVO": -0.1,
+    "EVD": 2.2,
     "PPO": 0.0,
-    "SHD": 0.6,
+    "SHD": 0.8,
     "Pens": 0.7
    },
-   "total": 2.6,
+   "total": 3.6,
    "xGAR": 3.1,
-   "GAR": 2.0
+   "GAR": 4.3
   }
  ],
  "comps": [
@@ -7351,15 +7351,31 @@
    "team": "DAL",
    "pos": "D",
    "gp": 31,
-   "distance": 0.51,
-   "value": 60.6,
-   "goals": 3.6,
+   "distance": 0.54,
+   "value": 62.1,
+   "goals": 3.9,
    "components": {
-    "EVO": 0.1,
-    "EVD": 1.8,
-    "PPO": -0.1,
-    "SHD": 1.0,
+    "EVO": 0.5,
+    "EVD": 1.6,
+    "PPO": 0.0,
+    "SHD": 1.1,
     "Pens": 0.7
+   }
+  },
+  {
+   "name": "Nate Schmidt",
+   "team": "UTA",
+   "pos": "D",
+   "gp": 24,
+   "distance": 0.56,
+   "value": 62.4,
+   "goals": 4.0,
+   "components": {
+    "EVO": 0.6,
+    "EVD": 2.0,
+    "PPO": 0.0,
+    "SHD": 0.4,
+    "Pens": 0.9
    }
   },
   {
@@ -7367,39 +7383,23 @@
    "team": "PHI",
    "pos": "D",
    "gp": 31,
-   "distance": 0.66,
-   "value": 56.9,
-   "goals": 3.0,
-   "components": {
-    "EVO": 0.3,
-    "EVD": 2.0,
-    "PPO": -0.1,
-    "SHD": 0.3,
-    "Pens": 0.5
-   }
-  },
-  {
-   "name": "Mikey Anderson",
-   "team": "L.A",
-   "pos": "D",
-   "gp": 35,
-   "distance": 0.69,
-   "value": 58.0,
+   "distance": 0.68,
+   "value": 57.5,
    "goals": 3.2,
    "components": {
-    "EVO": 0.2,
-    "EVD": 2.0,
-    "PPO": 0.0,
-    "SHD": 0.2,
-    "Pens": 0.8
+    "EVO": 0.3,
+    "EVD": 2.2,
+    "PPO": -0.2,
+    "SHD": 0.3,
+    "Pens": 0.5
    }
   }
  ],
  "myComponents": {
-  "EVO": -0.4,
-  "EVD": 1.7,
+  "EVO": -0.1,
+  "EVD": 2.2,
   "PPO": 0.0,
-  "SHD": 0.6,
+  "SHD": 0.8,
   "Pens": 0.7
  },
  "gameLog": [
@@ -8098,12 +8098,36 @@
     "moneypuck": 0.35,
     "hockeystatcards": 2.31
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -2,
+   "shots": 3,
+   "pim": 0,
+   "toi": 21.0,
+   "ixg": 0.46,
+   "xgf": 0.95,
+   "xga": 1.19,
+   "gf": 0.0,
+   "ga": 2.0,
+   "blocks": 0.0,
+   "gameScore": -0.23,
+   "gameScoreParts": {
+    "moneypuck": -0.125,
+    "hockeystatcards": -0.34
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.5,
-  "games": 29,
+  "average": 0.48,
+  "games": 30,
   "best": {
    "date": "2026-12-26",
    "opponent": "NSH",
@@ -8115,9 +8139,9 @@
    "value": -0.84
   },
   "above2": 2,
-  "below0": 9
+  "below0": 10
  },
- "detGames": 29,
+ "detGames": 30,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8130,5 +8154,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:55:15-08:00"
+ "updatedAt": "2027-01-02T07:35:22-08:00"
 }

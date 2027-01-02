@@ -57,11 +57,11 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 25,
+   "gp": 26,
    "goals": 21,
    "assists": 8,
    "points": 29,
-   "plusMinus": 0,
+   "plusMinus": -1,
    "pim": 8
   }
  ],
@@ -85,8 +85,8 @@
    "onIceXgPct": 0.44,
    "onIceCorsiPct": 0.42,
    "ixgPer60": 0.725,
-   "pctl_onIceXgPct": 12.6,
-   "pctl_ixgPer60": 56.5,
+   "pctl_onIceXgPct": 12.3,
+   "pctl_ixgPer60": 55.6,
    "qualifiesForPercentiles": false
   }
  },
@@ -112,12 +112,12 @@
   "value": 27.6,
   "low": 20.5,
   "high": 36.1,
-  "isolated": 37.3,
-  "production": 27.6,
+  "isolated": 37.1,
+  "production": 27.5,
   "weightIsolated": 0.031,
   "sustainable": 38.9,
   "results": 36.5,
-  "percentile": 14.2,
+  "percentile": 13.7,
   "goalsBlended": -0.0,
   "goalsSustainable": 0.0,
   "goalsResults": -0.1,
@@ -7351,16 +7351,32 @@
  ],
  "comps": [
   {
+   "name": "Stefan Noesen",
+   "team": "N.J",
+   "pos": "R",
+   "gp": 18,
+   "distance": 0.17,
+   "value": 38.8,
+   "goals": 0.2,
+   "components": {
+    "EVO": -0.1,
+    "EVD": 0.2,
+    "PPO": -0.0,
+    "SHD": 0.0,
+    "Pens": 0.2
+   }
+  },
+  {
    "name": "Yegor Borikov",
    "team": "UTA",
    "pos": "R",
    "gp": 12,
-   "distance": 0.21,
-   "value": 36.6,
-   "goals": -0.2,
+   "distance": 0.24,
+   "value": 40.1,
+   "goals": 0.4,
    "components": {
-    "EVO": -0.1,
-    "EVD": -0.3,
+    "EVO": 0.3,
+    "EVD": -0.1,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": 0.2
@@ -7371,31 +7387,15 @@
    "team": "EDM",
    "pos": "L",
    "gp": 16,
-   "distance": 0.34,
-   "value": 33.0,
-   "goals": -0.8,
+   "distance": 0.33,
+   "value": 33.6,
+   "goals": -0.6,
    "components": {
-    "EVO": -0.9,
+    "EVO": -0.8,
     "EVD": -0.2,
     "PPO": 0.2,
     "SHD": 0.0,
     "Pens": 0.2
-   }
-  },
-  {
-   "name": "Justin Brazeau",
-   "team": "PIT",
-   "pos": "R",
-   "gp": 10,
-   "distance": 0.38,
-   "value": 37.7,
-   "goals": 0.0,
-   "components": {
-    "EVO": -0.4,
-    "EVD": 0.3,
-    "PPO": 0.0,
-    "SHD": 0.0,
-    "Pens": 0.0
    }
   }
  ],
@@ -7510,5 +7510,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-30T08:53:46-08:00"
+ "updatedAt": "2027-01-02T06:45:39-08:00"
 }

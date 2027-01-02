@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 1,
+  "gp": 2,
   "goals": 0,
   "assists": 0,
   "points": 0,
-  "plusMinus": 0,
+  "plusMinus": -1,
   "pim": 0,
   "shots": 0,
   "shootingPct": 0.0,
-  "toiPerGame": "9:19",
+  "toiPerGame": "8:58",
   "ppPoints": 0,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 1,
+   "gp": 2,
    "goals": 0,
    "assists": 0,
    "points": 0,
-   "plusMinus": 0,
+   "plusMinus": -1,
    "pim": 0
   },
   {
@@ -70,106 +70,106 @@
   "name": "Dylan James",
   "position": "L",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8483459.png",
-  "gamesPlayed": 1,
+  "gamesPlayed": 2,
   "goals": 0,
   "assists": 0,
   "points": 0,
   "shots": 0,
   "shootingPct": 0.0,
-  "toiPerGame": 559.0,
-  "ixG": 0.0,
-  "goalsAboveExpected": 0.0,
-  "gameScore": -0.25,
+  "toiPerGame": 538.0,
+  "ixG": 0.03,
+  "goalsAboveExpected": -0.03,
+  "gameScore": -0.5,
   "fiveOnFive": {
-   "icetimeMinutes": 8.4,
-   "onIceXgPct": 0.42,
-   "onIceCorsiPct": 0.2,
-   "ixgPer60": 0.0,
-   "pctl_onIceXgPct": 6.6,
+   "icetimeMinutes": 16.9,
+   "onIceXgPct": 0.29,
+   "onIceCorsiPct": 0.3,
+   "ixgPer60": 0.106,
+   "pctl_onIceXgPct": 0.0,
    "pctl_ixgPer60": 0.0,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.55,
-   "percentile": 70
+   "value": 0.29,
+   "percentile": 49
   },
   "Offense": {
-   "value": -0.4,
-   "percentile": 59
+   "value": -0.6,
+   "percentile": 53
   },
   "Defense": {
    "value": -0.6,
-   "percentile": 40
+   "percentile": 41
   },
   "Net": {
-   "value": -1.0,
-   "percentile": 51
+   "value": -1.2,
+   "percentile": 47
   }
  },
  "score": null,
  "standIn": {
-  "value": 30.4,
-  "gs": 0.15,
-  "gs60": 0.97,
-  "gameScore": 0.15,
-  "minutes": 9,
-  "gp": 1,
-  "rank": 668,
-  "pool": 837,
-  "percentile": 20.2,
+  "value": 30.2,
+  "gs": 0.04,
+  "gs60": 0.13,
+  "gameScore": 0.04,
+  "minutes": 18,
+  "gp": 2,
+  "rank": 674,
+  "pool": 839,
+  "percentile": 19.7,
   "group": "skaters",
   "standIn": true,
   "neighbors": [
    {
-    "rank": 666,
-    "name": "Henri Jokiharju",
-    "team": "BOS",
+    "rank": 672,
+    "name": "Ben Jones",
+    "team": "CGY",
+    "pos": "C",
+    "gp": 3,
+    "value": 30.4,
+    "gs60": 0.12,
+    "isMe": false
+   },
+   {
+    "rank": 673,
+    "name": "Cameron Crotty",
+    "team": "VAN",
     "pos": "D",
-    "gp": 5,
-    "value": 30.4,
-    "gs60": 0.16,
+    "gp": 9,
+    "value": 30.3,
+    "gs60": 0.09,
     "isMe": false
    },
    {
-    "rank": 667,
-    "name": "David Perron",
-    "team": "DAL",
-    "pos": "L",
-    "gp": 22,
-    "value": 30.4,
-    "gs60": 0.16,
-    "isMe": false
-   },
-   {
-    "rank": 668,
+    "rank": 674,
     "name": "Dylan James",
     "team": "DET",
     "pos": "L",
-    "gp": 1,
-    "value": 30.4,
-    "gs60": 0.15,
+    "gp": 2,
+    "value": 30.2,
+    "gs60": 0.04,
     "isMe": true
    },
    {
-    "rank": 669,
-    "name": "Troy Terry",
-    "team": "ANA",
-    "pos": "R",
-    "gp": 14,
-    "value": 30.4,
-    "gs60": 0.14,
+    "rank": 675,
+    "name": "Sammy Blais",
+    "team": "OTT",
+    "pos": "L",
+    "gp": 9,
+    "value": 30.2,
+    "gs60": 0.03,
     "isMe": false
    },
    {
-    "rank": 670,
-    "name": "Ethan Del Mastro",
-    "team": "CHI",
-    "pos": "D",
-    "gp": 27,
-    "value": 30.4,
-    "gs60": 0.14,
+    "rank": 676,
+    "name": "Patrick Giles",
+    "team": "SJS",
+    "pos": "R",
+    "gp": 1,
+    "value": 30.2,
+    "gs60": 0.02,
     "isMe": false
    }
   ],
@@ -7224,26 +7224,50 @@
     "moneypuck": -0.25,
     "hockeystatcards": 0.55
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -1,
+   "shots": 0,
+   "pim": 0,
+   "toi": 8.6,
+   "ixg": 0.04,
+   "xgf": 0.08,
+   "xga": 0.41,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.11,
+   "gameScoreParts": {
+    "moneypuck": -0.25,
+    "hockeystatcards": 0.03
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.15,
-  "games": 1,
+  "average": 0.02,
+  "games": 2,
   "best": {
    "date": "2026-12-29",
    "opponent": "NYR",
    "value": 0.15
   },
   "worst": {
-   "date": "2026-12-29",
-   "opponent": "NYR",
-   "value": 0.15
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "value": -0.11
   },
   "above2": 0,
-  "below0": 0
+  "below0": 1
  },
- "detGames": 1,
+ "detGames": 2,
  "currentTeam": "DET",
  "prospect": true,
  "prospectStatus": {
@@ -7256,5 +7280,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-30T08:53:10-08:00"
+ "updatedAt": "2027-01-02T06:30:58-08:00"
 }

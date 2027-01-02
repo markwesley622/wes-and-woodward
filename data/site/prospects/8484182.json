@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Massachusetts",
-   "gp": 20,
+   "gp": 21,
    "g": 3,
-   "a": 1,
-   "pts": 4,
-   "pm": -6,
+   "a": 2,
+   "pts": 5,
+   "pm": -7,
    "pim": 14,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Massachusetts",
-     "gp": 20,
+     "gp": 21,
      "g": 3,
-     "a": 1,
-     "pts": 4,
-     "pm": -6,
+     "a": 2,
+     "pts": 5,
+     "pm": -7,
      "pim": 14,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Massachusetts",
-  "gp": 20,
+  "gp": 21,
   "g": 3,
-  "a": 1,
-  "pts": 4,
-  "pgp": 0.2,
-  "lineGp": 20,
-  "nhle": 0.039,
-  "nhlePace": 3.3,
+  "a": 2,
+  "pts": 5,
+  "pgp": 0.238,
+  "lineGp": 21,
+  "nhle": 0.046,
+  "nhlePace": 3.9,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.06,
-  "feature1": 0.039,
+  "feature": 0.0647,
+  "feature1": 0.046,
   "featureSeasons": 2
  },
  "league": {
@@ -200,16 +200,16 @@
    "season": "2026-2027",
    "ageBucket": "U22",
    "cohortN": 75,
-   "gp": 20,
-   "value": 0.2,
-   "percentile": 36.0,
-   "percentileAllAges": 36.3,
+   "gp": 21,
+   "value": 0.2381,
+   "percentile": 41.3,
+   "percentileAllAges": 39.4,
    "allAgesN": 1198
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 5.9,
+  "expected": 5.8,
   "median": 0.0,
   "p75": 0.0,
   "p90": 19.0,
@@ -225,29 +225,9 @@
   "pCeiling": 0.1,
   "featureBand": [
    0.045,
-   0.079
+   0.084
   ],
   "examples": [
-   {
-    "name": "Ryan Jones",
-    "year": 2016,
-    "pick": 121,
-    "league": "NCAA",
-    "feature": 0.0603,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Patrick Wey",
-    "year": 2009,
-    "pick": 115,
-    "league": "NCAA",
-    "feature": 0.0593,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 9
-   },
    {
     "name": "Sean Lorenz",
     "year": 2008,
@@ -269,41 +249,61 @@
     "nhlGp": 0
    },
    {
-    "name": "Carter Berger",
+    "name": "Carson Soucy",
+    "year": 2013,
+    "pick": 137,
+    "league": "NCAA",
+    "feature": 0.0633,
+    "peak": 61.3,
+    "tier": "above average",
+    "nhlGp": 443
+   },
+   {
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
+    "league": "NCAA",
+    "feature": 0.0603,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Patrick Wey",
+    "year": 2009,
+    "pick": 115,
+    "league": "NCAA",
+    "feature": 0.0593,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 9
+   },
+   {
+    "name": "Teemu Kivihalme",
+    "year": 2013,
+    "pick": 140,
+    "league": "NCAA",
+    "feature": 0.063,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Benjamin Gallacher",
+    "year": 2010,
+    "pick": 93,
+    "league": "NCAA",
+    "feature": 0.0637,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Cooper Moore",
     "year": 2019,
-    "pick": 106,
+    "pick": 128,
     "league": "NCAA",
-    "feature": 0.057,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Tyler Inamoto",
-    "year": 2017,
-    "pick": 133,
-    "league": "NCAA",
-    "feature": 0.0577,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Ryan Hegarty",
-    "year": 2008,
-    "pick": 113,
-    "league": "NCAA",
-    "feature": 0.0553,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Nikolas Koberstein",
-    "year": 2014,
-    "pick": 125,
-    "league": "NCAA",
-    "feature": 0.056,
+    "feature": 0.0693,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -327,8 +327,8 @@
   "w": 0.125,
   "sinceDraft": 3,
   "pedigreeExpected": 12.3,
-  "cohortExpected": 5.9,
-  "expected": 6.7,
+  "cohortExpected": 5.8,
+  "expected": 6.6,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -341,19 +341,19 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.039,
-   "gp": 20
+   "feature": 0.046,
+   "gp": 21
   },
-  "delta": -0.063
+  "delta": -0.056
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 20,
+  "gp": 21,
   "season": "2026-2027"
  },
  "rank": 21,
- "score": 6.7,
+ "score": 6.6,
  "rankStart": 13,
  "rankStartDate": "2026-10-06"
 }

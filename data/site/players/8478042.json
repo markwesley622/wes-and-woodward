@@ -75,8 +75,8 @@
    "onIceXgPct": 0.46,
    "onIceCorsiPct": 0.49,
    "ixgPer60": 0.749,
-   "pctl_onIceXgPct": 23.3,
-   "pctl_ixgPer60": 60.4,
+   "pctl_onIceXgPct": 22.5,
+   "pctl_ixgPer60": 58.8,
    "qualifiesForPercentiles": true
   }
  },
@@ -87,30 +87,30 @@
   },
   "Offense": {
    "value": 1.5,
-   "percentile": 78
+   "percentile": 77
   },
   "Defense": {
-   "value": -2.6,
-   "percentile": 6
+   "value": -2.4,
+   "percentile": 7
   },
   "Net": {
-   "value": -1.1,
-   "percentile": 48
+   "value": -1.0,
+   "percentile": 52
   }
  },
  "score": {
-  "value": 35.2,
-  "low": 26.2,
-  "high": 45.5,
-  "isolated": 15.1,
-  "production": 56.8,
+  "value": 34.6,
+  "low": 25.7,
+  "high": 44.8,
+  "isolated": 16.0,
+  "production": 54.3,
   "weightIsolated": 0.443,
   "sustainable": 16.6,
-  "results": 16.2,
-  "percentile": 29.6,
-  "goalsBlended": -4.6,
+  "results": 18.9,
+  "percentile": 28.6,
+  "goalsBlended": -4.4,
   "goalsSustainable": -4.9,
-  "goalsResults": -4.2,
+  "goalsResults": -3.7,
   "gameScore": 18.02,
   "blend": {
    "sustainable": 0.6,
@@ -148,28 +148,28 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -2.0,
-    "results": -0.5,
+    "results": -0.7,
     "shrink": 0.3,
     "repeat": 0.464,
-    "counted": -1.4
+    "counted": -1.5
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -4.5,
-    "results": -5.0,
+    "results": -4.6,
     "shrink": 0.27,
     "repeat": 0.431,
-    "counted": -4.7
+    "counted": -4.5
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 1.0,
-    "results": 0.7,
+    "results": 0.9,
     "shrink": 0.23,
     "repeat": 0.371,
-    "counted": 0.9
+    "counted": 1.0
    },
    {
     "key": "SHD",
@@ -184,7 +184,7 @@
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.6,
-    "results": 0.6,
+    "results": 0.7,
     "shrink": 0.36,
     "repeat": 0.536,
     "counted": 0.6
@@ -192,8 +192,8 @@
   ],
   "raw": {
    "xGAR": -4.8,
-   "GAR": -4.2,
-   "WAR": -0.7,
+   "GAR": -3.7,
+   "WAR": -0.6,
    "xWAR": -0.7,
    "toiAll": 658.2
   },
@@ -210,66 +210,66 @@
    "CF/60": 0.65,
    "CA/60": 3.36
   },
-  "rank": 492,
+  "rank": 499,
   "neighbors": [
    {
-    "rank": 490,
-    "name": "Mavrik Bourque",
-    "team": "NSH",
-    "gp": 32,
-    "pos": "C",
-    "value": 35.4,
-    "isolated": 22.5,
-    "production": 43.9,
-    "weight": 0.36,
+    "rank": 497,
+    "name": "Maxim Tsyplakov",
+    "team": "CGY",
+    "gp": 20,
+    "pos": "R",
+    "value": 34.8,
+    "isolated": 45.4,
+    "production": 32.5,
+    "weight": 0.18,
     "isMe": false
    },
    {
-    "rank": 491,
-    "name": "Yanni Gourde",
-    "team": "T.B",
-    "gp": 17,
-    "pos": "C",
-    "value": 35.3,
-    "isolated": 45.1,
-    "production": 32.8,
-    "weight": 0.21,
+    "rank": 498,
+    "name": "Anton Silaev",
+    "team": "N.J",
+    "gp": 14,
+    "pos": "D",
+    "value": 34.7,
+    "isolated": 35.3,
+    "production": 34.5,
+    "weight": 0.18,
     "isMe": false
    },
    {
-    "rank": 492,
+    "rank": 499,
     "name": "Viktor Arvidsson",
     "team": "DET",
     "gp": 37,
     "pos": "L",
-    "value": 35.2,
-    "isolated": 15.1,
-    "production": 56.8,
+    "value": 34.6,
+    "isolated": 16.0,
+    "production": 54.3,
     "weight": 0.44,
     "isMe": true
    },
    {
-    "rank": 493,
-    "name": "Elias Salomonsson",
-    "team": "WPG",
-    "gp": 21,
-    "pos": "D",
-    "value": 35.2,
-    "isolated": 38.8,
-    "production": 33.6,
-    "weight": 0.3,
+    "rank": 500,
+    "name": "Alex Formenton",
+    "team": "EDM",
+    "gp": 39,
+    "pos": "L",
+    "value": 34.6,
+    "isolated": 43.2,
+    "production": 30.2,
+    "weight": 0.36,
     "isMe": false
    },
    {
-    "rank": 494,
-    "name": "Arber Xhekaj",
+    "rank": 501,
+    "name": "Alex Texier",
     "team": "MTL",
     "gp": 37,
-    "pos": "D",
-    "value": 35.1,
-    "isolated": 35.1,
-    "production": 35.1,
-    "weight": 0.37,
+    "pos": "L",
+    "value": 34.6,
+    "isolated": 25.6,
+    "production": 40.2,
+    "weight": 0.36,
     "isMe": false
    }
   ],
@@ -7484,15 +7484,15 @@
    "gp": 37,
    "toi": 658,
    "components": {
-    "EVO": -1.4,
-    "EVD": -4.7,
-    "PPO": 0.9,
+    "EVO": -1.5,
+    "EVD": -4.5,
+    "PPO": 1.0,
     "SHD": 0.0,
     "Pens": 0.6
    },
-   "total": -4.6,
+   "total": -4.4,
    "xGAR": -4.8,
-   "GAR": -4.2
+   "GAR": -3.7
   }
  ],
  "comps": [
@@ -7501,13 +7501,13 @@
    "team": "PIT",
    "pos": "R",
    "gp": 34,
-   "distance": 1.38,
-   "value": 28.5,
-   "goals": -1.6,
+   "distance": 1.37,
+   "value": 31.1,
+   "goals": -1.1,
    "components": {
-    "EVO": -0.6,
-    "EVD": -2.9,
-    "PPO": 1.0,
+    "EVO": -0.5,
+    "EVD": -2.7,
+    "PPO": 1.2,
     "SHD": -0.0,
     "Pens": 1.0
    }
@@ -7517,11 +7517,11 @@
    "team": "PHI",
    "pos": "R",
    "gp": 29,
-   "distance": 1.62,
-   "value": 30.5,
-   "goals": -1.2,
+   "distance": 1.49,
+   "value": 30.9,
+   "goals": -1.1,
    "components": {
-    "EVO": -0.6,
+    "EVO": -0.5,
     "EVD": -2.3,
     "PPO": 0.9,
     "SHD": 0.0,
@@ -7533,22 +7533,22 @@
    "team": "VAN",
    "pos": "R",
    "gp": 39,
-   "distance": 1.89,
-   "value": 39.2,
-   "goals": 0.3,
+   "distance": 1.66,
+   "value": 36.0,
+   "goals": -0.2,
    "components": {
-    "EVO": 0.9,
-    "EVD": -2.5,
-    "PPO": 1.6,
+    "EVO": 0.6,
+    "EVD": -2.6,
+    "PPO": 1.4,
     "SHD": 0.0,
     "Pens": 0.3
    }
   }
  ],
  "myComponents": {
-  "EVO": -1.4,
-  "EVD": -4.7,
-  "PPO": 0.9,
+  "EVO": -1.5,
+  "EVD": -4.5,
+  "PPO": 1.0,
   "SHD": 0.0,
   "Pens": 0.6
  },
@@ -8472,5 +8472,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-25T05:16:55-08:00"
+ "updatedAt": "2027-01-02T05:51:33-08:00"
 }

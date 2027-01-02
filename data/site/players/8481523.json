@@ -26,14 +26,14 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 39,
+  "gp": 40,
   "goals": 3,
   "assists": 14,
   "points": 17,
   "plusMinus": -1,
   "pim": 20,
-  "shots": 32,
-  "shootingPct": 0.09375,
+  "shots": 33,
+  "shootingPct": 0.090909,
   "toiPerGame": "11:42",
   "ppPoints": 5,
   "wins": null,
@@ -57,7 +57,7 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 17,
+   "gp": 18,
    "goals": 1,
    "assists": 8,
    "points": 9,
@@ -70,58 +70,58 @@
   "name": "Kirby Dach",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481523.png",
-  "gamesPlayed": 17,
+  "gamesPlayed": 18,
   "goals": 1,
   "assists": 8,
   "points": 9,
-  "shots": 13,
-  "shootingPct": 0.076923,
-  "toiPerGame": 788.0,
-  "ixG": 5.22,
-  "goalsAboveExpected": -4.22,
-  "gameScore": 10.62,
+  "shots": 14,
+  "shootingPct": 0.071429,
+  "toiPerGame": 786.7,
+  "ixG": 5.27,
+  "goalsAboveExpected": -4.27,
+  "gameScore": 10.49,
   "fiveOnFive": {
-   "icetimeMinutes": 427.8,
-   "onIceXgPct": 0.45,
+   "icetimeMinutes": 439.5,
+   "onIceXgPct": 0.44,
    "onIceCorsiPct": 0.46,
-   "ixgPer60": 0.561,
-   "pctl_onIceXgPct": 16.2,
-   "pctl_ixgPer60": 17.4,
+   "ixgPer60": 0.553,
+   "pctl_onIceXgPct": 12.3,
+   "pctl_ixgPer60": 15.5,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.24,
-   "percentile": 44
+   "value": 0.21,
+   "percentile": 41
   },
   "Offense": {
    "value": -1.3,
    "percentile": 36
   },
   "Defense": {
-   "value": -0.9,
-   "percentile": 28
+   "value": -1.5,
+   "percentile": 16
   },
   "Net": {
-   "value": -2.2,
-   "percentile": 26
+   "value": -2.8,
+   "percentile": 20
   }
  },
  "score": {
-  "value": 39.9,
-  "low": 27.7,
-  "high": 53.5,
-  "isolated": 28.9,
-  "production": 41.9,
+  "value": 39.3,
+  "low": 27.2,
+  "high": 52.9,
+  "isolated": 32.2,
+  "production": 40.5,
   "weightIsolated": 0.156,
   "sustainable": 30.4,
-  "results": 29.5,
-  "percentile": 40.1,
-  "goalsBlended": -1.5,
+  "results": 38.2,
+  "percentile": 39.5,
+  "goalsBlended": -0.9,
   "goalsSustainable": -1.6,
-  "goalsResults": -1.3,
-  "gameScore": 10.02,
+  "goalsResults": 0.2,
+  "gameScore": 9.41,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -158,16 +158,16 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -0.6,
-    "results": -0.5,
+    "results": 1.2,
     "shrink": 0.11,
     "repeat": 0.464,
-    "counted": -0.6
+    "counted": 0.1
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -1.2,
-    "results": -1.4,
+    "results": -1.5,
     "shrink": 0.1,
     "repeat": 0.431,
     "counted": -1.3
@@ -176,7 +176,7 @@
     "key": "PPO",
     "label": "Power play",
     "sustainable": 0.0,
-    "results": 0.4,
+    "results": 0.5,
     "shrink": 0.08,
     "repeat": 0.371,
     "counted": 0.2
@@ -194,16 +194,16 @@
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.2,
-    "results": 0.2,
+    "results": 0.0,
     "shrink": 0.14,
     "repeat": 0.536,
-    "counted": 0.2
+    "counted": 0.1
    }
   ],
   "raw": {
    "xGAR": -1.6,
-   "GAR": -1.3,
-   "WAR": -0.2,
+   "GAR": 0.2,
+   "WAR": 0.0,
    "xWAR": -0.3,
    "toiAll": 184.6
   },
@@ -220,66 +220,66 @@
    "CF/60": -2.35,
    "CA/60": 0.14
   },
-  "rank": 384,
+  "rank": 399,
   "neighbors": [
    {
-    "rank": 382,
-    "name": "Cole Sillinger",
-    "team": "CBJ",
+    "rank": 397,
+    "name": "Tanner Jeannot",
+    "team": "BOS",
     "gp": 36,
+    "pos": "L",
+    "value": 41.1,
+    "isolated": 38.6,
+    "production": 41.9,
+    "weight": 0.31,
+    "isMe": false
+   },
+   {
+    "rank": 398,
+    "name": "Gabriel Vilardi",
+    "team": "WPG",
+    "gp": 39,
     "pos": "C",
-    "value": 42.1,
-    "isolated": 40.8,
-    "production": 42.4,
-    "weight": 0.39,
+    "value": 41.1,
+    "isolated": 26.3,
+    "production": 55.3,
+    "weight": 0.47,
     "isMe": false
    },
    {
-    "rank": 383,
-    "name": "Jack St. Ivany",
-    "team": "WSH",
-    "gp": 18,
-    "pos": "D",
-    "value": 42.1,
-    "isolated": 44.6,
-    "production": 41.0,
-    "weight": 0.22,
-    "isMe": false
-   },
-   {
-    "rank": 384,
+    "rank": 399,
     "name": "Kirby Dach",
     "team": "MTL",
     "gp": 22,
     "pos": "C",
-    "value": 42.0,
-    "isolated": 41.2,
-    "production": 41.9,
+    "value": 40.9,
+    "isolated": 41.4,
+    "production": 40.5,
     "weight": 0.21,
     "isMe": true
    },
    {
-    "rank": 385,
-    "name": "Aydar Suniev",
-    "team": "CGY",
-    "gp": 30,
-    "pos": "L",
-    "value": 42.0,
-    "isolated": 44.7,
-    "production": 40.5,
-    "weight": 0.29,
+    "rank": 400,
+    "name": "Pius Suter",
+    "team": "STL",
+    "gp": 39,
+    "pos": "C",
+    "value": 40.8,
+    "isolated": 36.5,
+    "production": 43.1,
+    "weight": 0.39,
     "isMe": false
    },
    {
-    "rank": 386,
-    "name": "Josh Anderson",
-    "team": "MTL",
-    "gp": 29,
-    "pos": "R",
-    "value": 42.0,
-    "isolated": 33.1,
-    "production": 45.7,
-    "weight": 0.31,
+    "rank": 401,
+    "name": "Gavin McKenna",
+    "team": "TOR",
+    "gp": 37,
+    "pos": "L",
+    "value": 40.7,
+    "isolated": 38.2,
+    "production": 41.9,
+    "weight": 0.38,
     "isMe": false
    }
   ],
@@ -7419,28 +7419,44 @@
    "gp": 14,
    "toi": 185,
    "components": {
-    "EVO": -0.6,
+    "EVO": 0.1,
     "EVD": -1.3,
     "PPO": 0.2,
     "SHD": 0.0,
-    "Pens": 0.2
+    "Pens": 0.1
    },
-   "total": -1.5,
+   "total": -0.9,
    "xGAR": -1.6,
-   "GAR": -1.3
+   "GAR": 0.2
   }
  ],
  "comps": [
+  {
+   "name": "Owen Beck",
+   "team": "MTL",
+   "pos": "C",
+   "gp": 23,
+   "distance": 0.6,
+   "value": 35.8,
+   "goals": -0.3,
+   "components": {
+    "EVO": 0.1,
+    "EVD": -0.0,
+    "PPO": 0.0,
+    "SHD": 0.0,
+    "Pens": -0.4
+   }
+  },
   {
    "name": "Isac Lundestrom",
    "team": "CBJ",
    "pos": "C",
    "gp": 16,
-   "distance": 0.62,
-   "value": 39.9,
-   "goals": 0.4,
+   "distance": 0.6,
+   "value": 40.9,
+   "goals": 0.6,
    "components": {
-    "EVO": 0.1,
+    "EVO": 0.3,
     "EVD": 0.4,
     "PPO": 0.0,
     "SHD": 0.0,
@@ -7448,41 +7464,25 @@
    }
   },
   {
-   "name": "Owen Beck",
-   "team": "MTL",
+   "name": "Mark Kastelic",
+   "team": "BOS",
    "pos": "C",
-   "gp": 23,
-   "distance": 0.63,
-   "value": 35.5,
-   "goals": -0.3,
+   "gp": 37,
+   "distance": 0.61,
+   "value": 34.0,
+   "goals": -0.6,
    "components": {
-    "EVO": 0.1,
-    "EVD": -0.1,
-    "PPO": 0.0,
-    "SHD": 0.0,
-    "Pens": -0.3
-   }
-  },
-  {
-   "name": "Roger McQueen",
-   "team": "ANA",
-   "pos": "C",
-   "gp": 23,
-   "distance": 0.67,
-   "value": 32.0,
-   "goals": -0.9,
-   "components": {
-    "EVO": -1.1,
-    "EVD": 0.4,
-    "PPO": 0.3,
-    "SHD": 0.0,
-    "Pens": -0.6
+    "EVO": -0.3,
+    "EVD": -0.3,
+    "PPO": 0.1,
+    "SHD": 0.2,
+    "Pens": -0.2
    }
   }
  ],
  "myComponents": {
   "EVO": 0.1,
-  "EVD": 0.3,
+  "EVD": 0.4,
   "PPO": 0.3,
   "SHD": 0.3,
   "Pens": -0.4
@@ -8423,12 +8423,36 @@
     "moneypuck": 0.71,
     "hockeystatcards": 0.83
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": 0,
+   "shots": 1,
+   "pim": 0,
+   "toi": 12.7,
+   "ixg": 0.04,
+   "xgf": 0.35,
+   "xga": 1.74,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": -0.61,
+   "gameScoreParts": {
+    "moneypuck": -0.125,
+    "hockeystatcards": -1.1
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.26,
-  "games": 39,
+  "average": 0.24,
+  "games": 40,
   "best": {
    "date": "2026-11-05",
    "opponent": "UTA",
@@ -8440,9 +8464,9 @@
    "value": -1.34
   },
   "above2": 2,
-  "below0": 20
+  "below0": 21
  },
- "detGames": 17,
+ "detGames": 18,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8455,5 +8479,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-30T08:56:30-08:00"
+ "updatedAt": "2027-01-02T07:57:22-08:00"
 }

@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 33,
+  "gp": 34,
   "goals": 8,
-  "assists": 9,
-  "points": 17,
+  "assists": 10,
+  "points": 18,
   "plusMinus": -6,
   "pim": 11,
-  "shots": 39,
-  "shootingPct": 0.205128,
-  "toiPerGame": "15:29",
+  "shots": 40,
+  "shootingPct": 0.2,
+  "toiPerGame": "15:27",
   "ppPoints": 3,
   "wins": null,
   "losses": null,
@@ -47,10 +47,10 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 33,
+   "gp": 34,
    "goals": 8,
-   "assists": 9,
-   "points": 17,
+   "assists": 10,
+   "points": 18,
    "plusMinus": -6,
    "pim": 11
   }
@@ -60,58 +60,58 @@
   "name": "J.T. Compher",
   "position": "L",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8477456.png",
-  "gamesPlayed": 33,
+  "gamesPlayed": 34,
   "goals": 8,
-  "assists": 9,
-  "points": 17,
-  "shots": 39,
-  "shootingPct": 0.205128,
-  "toiPerGame": 929.0,
-  "ixG": 4.61,
-  "goalsAboveExpected": 3.39,
-  "gameScore": 12.47,
+  "assists": 10,
+  "points": 18,
+  "shots": 40,
+  "shootingPct": 0.2,
+  "toiPerGame": 926.8,
+  "ixG": 4.62,
+  "goalsAboveExpected": 3.38,
+  "gameScore": 12.86,
   "fiveOnFive": {
-   "icetimeMinutes": 412.2,
-   "onIceXgPct": 0.45,
+   "icetimeMinutes": 423.4,
+   "onIceXgPct": 0.44,
    "onIceCorsiPct": 0.47,
-   "ixgPer60": 0.508,
-   "pctl_onIceXgPct": 16.2,
-   "pctl_ixgPer60": 11.4,
+   "ixgPer60": 0.496,
+   "pctl_onIceXgPct": 12.3,
+   "pctl_ixgPer60": 10.8,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.2,
-   "percentile": 41
+   "value": 0.18,
+   "percentile": 40
   },
   "Offense": {
-   "value": -0.8,
-   "percentile": 49
+   "value": -0.6,
+   "percentile": 52
   },
   "Defense": {
-   "value": -1.8,
-   "percentile": 11
+   "value": -2.4,
+   "percentile": 8
   },
   "Net": {
-   "value": -2.6,
-   "percentile": 21
+   "value": -3.0,
+   "percentile": 18
   }
  },
  "score": {
-  "value": 46.2,
-  "low": 35.0,
-  "high": 57.7,
-  "isolated": 54.5,
-  "production": 41.3,
+  "value": 45.8,
+  "low": 34.7,
+  "high": 57.4,
+  "isolated": 54.8,
+  "production": 40.6,
   "weightIsolated": 0.34,
   "sustainable": 58.2,
-  "results": 47.6,
-  "percentile": 52.8,
-  "goalsBlended": 2.6,
+  "results": 48.7,
+  "percentile": 52.1,
+  "goalsBlended": 2.7,
   "goalsSustainable": 3.3,
-  "goalsResults": 1.6,
-  "gameScore": 9.64,
+  "goalsResults": 1.9,
+  "gameScore": 9.53,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -148,25 +148,25 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": 3.3,
-    "results": 1.1,
+    "results": 2.0,
     "shrink": 0.23,
     "repeat": 0.464,
-    "counted": 2.4
+    "counted": 2.8
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -1.2,
-    "results": -1.6,
+    "results": -2.1,
     "shrink": 0.21,
     "repeat": 0.431,
-    "counted": -1.4
+    "counted": -1.6
    },
    {
     "key": "PPO",
     "label": "Power play",
     "sustainable": 0.6,
-    "results": 1.1,
+    "results": 1.0,
     "shrink": 0.17,
     "repeat": 0.371,
     "counted": 0.8
@@ -175,25 +175,25 @@
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 0.4,
-    "results": 0.8,
+    "results": 0.6,
     "shrink": 0.08,
     "repeat": 0.199,
-    "counted": 0.6
+    "counted": 0.5
    },
    {
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.2,
-    "results": 0.2,
+    "results": 0.4,
     "shrink": 0.29,
     "repeat": 0.536,
-    "counted": 0.2
+    "counted": 0.3
    }
   ],
   "raw": {
    "xGAR": 3.3,
-   "GAR": 1.6,
-   "WAR": 0.2,
+   "GAR": 1.9,
+   "WAR": 0.3,
    "xWAR": 0.5,
    "toiAll": 462.5
   },
@@ -210,66 +210,66 @@
    "CF/60": -1.71,
    "CA/60": 1.51
   },
-  "rank": 330,
+  "rank": 335,
   "neighbors": [
    {
-    "rank": 328,
-    "name": "Jackson Lacombe",
-    "team": "ANA",
-    "gp": 39,
-    "pos": "D",
-    "value": 46.2,
-    "isolated": 33.3,
-    "production": 63.9,
-    "weight": 0.59,
-    "isMe": false
-   },
-   {
-    "rank": 329,
-    "name": "Parker Kelly",
-    "team": "COL",
-    "gp": 36,
-    "pos": "C",
-    "value": 46.2,
-    "isolated": 42.7,
-    "production": 47.4,
-    "weight": 0.35,
-    "isMe": false
-   },
-   {
-    "rank": 330,
-    "name": "J.T. Compher",
-    "team": "DET",
-    "gp": 30,
+    "rank": 333,
+    "name": "Joel Farabee",
+    "team": "CGY",
+    "gp": 38,
     "pos": "L",
     "value": 46.2,
-    "isolated": 54.5,
-    "production": 41.3,
-    "weight": 0.34,
-    "isMe": true
-   },
-   {
-    "rank": 331,
-    "name": "Ryan Nugent-Hopkins",
-    "team": "EDM",
-    "gp": 25,
-    "pos": "C",
-    "value": 46.2,
-    "isolated": 41.6,
-    "production": 47.8,
-    "weight": 0.34,
+    "isolated": 26.6,
+    "production": 63.9,
+    "weight": 0.47,
     "isMe": false
    },
    {
-    "rank": 332,
+    "rank": 334,
     "name": "Colton Sissons",
     "team": "TOR",
     "gp": 32,
     "pos": "C",
-    "value": 46.1,
-    "isolated": 59.4,
-    "production": 38.6,
+    "value": 46.0,
+    "isolated": 59.8,
+    "production": 38.2,
     "weight": 0.34,
+    "isMe": false
+   },
+   {
+    "rank": 335,
+    "name": "J.T. Compher",
+    "team": "DET",
+    "gp": 30,
+    "pos": "L",
+    "value": 45.8,
+    "isolated": 54.8,
+    "production": 40.6,
+    "weight": 0.34,
+    "isMe": true
+   },
+   {
+    "rank": 336,
+    "name": "Rutger McGroarty",
+    "team": "PIT",
+    "gp": 21,
+    "pos": "R",
+    "value": 45.8,
+    "isolated": 54.8,
+    "production": 42.8,
+    "weight": 0.22,
+    "isMe": false
+   },
+   {
+    "rank": 337,
+    "name": "Judd Caulfield",
+    "team": "ANA",
+    "gp": 37,
+    "pos": "R",
+    "value": 45.8,
+    "isolated": 34.4,
+    "production": 52.4,
+    "weight": 0.38,
     "isMe": false
    }
   ],
@@ -7454,73 +7454,73 @@
    "gp": 30,
    "toi": 462,
    "components": {
-    "EVO": 2.4,
-    "EVD": -1.4,
+    "EVO": 2.8,
+    "EVD": -1.6,
     "PPO": 0.8,
-    "SHD": 0.6,
-    "Pens": 0.2
+    "SHD": 0.5,
+    "Pens": 0.3
    },
-   "total": 2.6,
+   "total": 2.8,
    "xGAR": 3.3,
-   "GAR": 1.6
+   "GAR": 1.9
   }
  ],
  "comps": [
-  {
-   "name": "Joel Kiviranta",
-   "team": "DAL",
-   "pos": "L",
-   "gp": 28,
-   "distance": 1.07,
-   "value": 43.5,
-   "goals": 0.9,
-   "components": {
-    "EVO": 1.0,
-    "EVD": -1.0,
-    "PPO": 0.0,
-    "SHD": 0.5,
-    "Pens": 0.4
-   }
-  },
   {
    "name": "Connor Brown",
    "team": "N.J",
    "pos": "R",
    "gp": 30,
-   "distance": 1.07,
-   "value": 58.2,
-   "goals": 3.2,
+   "distance": 0.62,
+   "value": 56.3,
+   "goals": 3.0,
    "components": {
-    "EVO": 2.8,
-    "EVD": -1.8,
-    "PPO": 1.5,
-    "SHD": 0.3,
+    "EVO": 2.7,
+    "EVD": -1.9,
+    "PPO": 1.3,
+    "SHD": 0.5,
     "Pens": 0.4
    }
   },
   {
-   "name": "Eric Robinson",
-   "team": "CAR",
+   "name": "Jake Debrusk",
+   "team": "VAN",
    "pos": "L",
-   "gp": 34,
-   "distance": 1.23,
-   "value": 43.1,
-   "goals": 0.9,
+   "gp": 29,
+   "distance": 1.18,
+   "value": 51.8,
+   "goals": 2.3,
    "components": {
-    "EVO": 0.8,
-    "EVD": -1.2,
+    "EVO": 2.3,
+    "EVD": -1.0,
+    "PPO": 0.8,
+    "SHD": 0.0,
+    "Pens": 0.2
+   }
+  },
+  {
+   "name": "Joel Kiviranta",
+   "team": "DAL",
+   "pos": "L",
+   "gp": 28,
+   "distance": 1.21,
+   "value": 40.7,
+   "goals": 0.5,
+   "components": {
+    "EVO": 0.6,
+    "EVD": -1.1,
     "PPO": 0.0,
-    "SHD": 0.7,
-    "Pens": 0.6
+    "SHD": 0.6,
+    "Pens": 0.5
    }
   }
  ],
  "myComponents": {
-  "EVO": 2.4,
-  "EVD": -1.4,
+  "EVO": 2.8,
+  "EVD": -1.6,
   "PPO": 0.8,
-  "SHD": 0.6,
-  "Pens": 0.2
+  "SHD": 0.5,
+  "Pens": 0.3
  },
  "gameLog": [
   {
@@ -8314,12 +8314,36 @@
     "moneypuck": 0.17,
     "hockeystatcards": 0.47
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 0,
+   "assists": 1,
+   "points": 1,
+   "plusMinus": 0,
+   "shots": 1,
+   "pim": 0,
+   "toi": 14.2,
+   "ixg": 0.0,
+   "xgf": 0.35,
+   "xga": 1.74,
+   "gf": 1.0,
+   "ga": 1.0,
+   "blocks": 0.0,
+   "gameScore": -0.11,
+   "gameScoreParts": {
+    "moneypuck": 0.385,
+    "hockeystatcards": -0.61
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.29,
-  "games": 33,
+  "average": 0.28,
+  "games": 34,
   "best": {
    "date": "2026-12-22",
    "opponent": "TOR",
@@ -8331,9 +8355,9 @@
    "value": -1.5
   },
   "above2": 2,
-  "below0": 13
+  "below0": 14
  },
- "detGames": 33,
+ "detGames": 34,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8346,5 +8370,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:51:52-08:00"
+ "updatedAt": "2027-01-02T06:26:03-08:00"
 }

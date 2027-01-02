@@ -75,42 +75,42 @@
    "onIceXgPct": 0.47,
    "onIceCorsiPct": 0.55,
    "ixgPer60": 0.278,
-   "pctl_onIceXgPct": 26.1,
-   "pctl_ixgPer60": 0.6,
+   "pctl_onIceXgPct": 26.3,
+   "pctl_ixgPer60": 0.3,
    "qualifiesForPercentiles": false
   }
  },
  "hsc": {
   "Game score": {
    "value": -0.21,
-   "percentile": 14
+   "percentile": 13
   },
   "Offense": {
-   "value": -1.8,
-   "percentile": 25
+   "value": -1.9,
+   "percentile": 26
   },
   "Defense": {
    "value": -0.3,
-   "percentile": 48
+   "percentile": 47
   },
   "Net": {
-   "value": -2.1,
-   "percentile": 27
+   "value": -2.2,
+   "percentile": 28
   }
  },
  "score": {
-  "value": 27.2,
-  "low": 18.2,
-  "high": 38.6,
-  "isolated": 36.1,
-  "production": 26.7,
+  "value": 27.1,
+  "low": 18.1,
+  "high": 38.4,
+  "isolated": 36.2,
+  "production": 26.6,
   "weightIsolated": 0.082,
   "sustainable": 40.0,
-  "results": 31.8,
-  "percentile": 13.4,
+  "results": 32.5,
+  "percentile": 12.3,
   "goalsBlended": -0.2,
   "goalsSustainable": 0.2,
-  "goalsResults": -0.9,
+  "goalsResults": -0.8,
   "gameScore": -0.3,
   "blend": {
    "sustainable": 0.6,
@@ -157,10 +157,10 @@
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": -0.3,
-    "results": 0.0,
+    "results": 0.1,
     "shrink": 0.05,
     "repeat": 0.431,
-    "counted": -0.2
+    "counted": -0.1
    },
    {
     "key": "PPO",
@@ -7374,12 +7374,12 @@
    "toi": 91,
    "components": {
     "EVO": -0.6,
-    "EVD": -0.2,
+    "EVD": -0.1,
     "PPO": 0.0,
     "SHD": 0.2,
     "Pens": 0.4
    },
-   "total": -0.2,
+   "total": -0.1,
    "xGAR": 0.2,
    "GAR": -0.8
   }
@@ -7391,29 +7391,13 @@
    "pos": "C",
    "gp": 16,
    "distance": 0.31,
-   "value": 39.2,
+   "value": 38.9,
    "goals": 0.3,
    "components": {
-    "EVO": -0.6,
+    "EVO": -0.7,
     "EVD": 0.3,
     "PPO": 0.0,
     "SHD": 0.2,
-    "Pens": 0.4
-   }
-  },
-  {
-   "name": "Vitali Pinchuk",
-   "team": "NSH",
-   "pos": "C",
-   "gp": 14,
-   "distance": 0.35,
-   "value": 31.3,
-   "goals": -1.1,
-   "components": {
-    "EVO": -1.1,
-    "EVD": -0.2,
-    "PPO": -0.2,
-    "SHD": 0.0,
     "Pens": 0.4
    }
   },
@@ -7422,21 +7406,37 @@
    "team": "VAN",
    "pos": "C",
    "gp": 11,
-   "distance": 0.42,
-   "value": 37.7,
-   "goals": 0.0,
+   "distance": 0.32,
+   "value": 37.2,
+   "goals": -0.0,
    "components": {
     "EVO": -0.8,
-    "EVD": 0.4,
+    "EVD": 0.3,
     "PPO": 0.0,
     "SHD": 0.1,
-    "Pens": 0.4
+    "Pens": 0.3
+   }
+  },
+  {
+   "name": "Vitali Pinchuk",
+   "team": "NSH",
+   "pos": "C",
+   "gp": 14,
+   "distance": 0.37,
+   "value": 33.9,
+   "goals": -0.6,
+   "components": {
+    "EVO": -0.7,
+    "EVD": -0.1,
+    "PPO": -0.2,
+    "SHD": 0.0,
+    "Pens": 0.5
    }
   }
  ],
  "myComponents": {
   "EVO": -0.6,
-  "EVD": -0.2,
+  "EVD": -0.1,
   "PPO": 0.0,
   "SHD": 0.2,
   "Pens": 0.4
@@ -7665,5 +7665,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-25T05:16:45-08:00"
+ "updatedAt": "2027-01-02T05:51:21-08:00"
 }

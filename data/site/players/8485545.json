@@ -21,7 +21,7 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 9,
+  "gp": 10,
   "goals": null,
   "assists": null,
   "points": null,
@@ -32,24 +32,24 @@
   "toiPerGame": null,
   "ppPoints": null,
   "wins": 6,
-  "losses": 1,
+  "losses": 2,
   "otLosses": 1,
-  "gaa": 1.687946,
-  "savePct": 0.937198,
+  "gaa": 1.956084,
+  "savePct": 0.929461,
   "shutouts": 1
  },
  "score": {
-  "value": 77.4,
-  "low": 52.8,
-  "high": 91.3,
-  "gsax": 10.3,
-  "xGoals": 23.3,
-  "goals": 13.0,
-  "minutes": 462,
-  "pool": 59,
+  "value": 78.6,
+  "low": 55.0,
+  "high": 91.7,
+  "gsax": 11.1,
+  "xGoals": 28.1,
+  "goals": 17.0,
+  "minutes": 521,
+  "pool": 60,
   "rank": null,
-  "percentile": 88.1,
-  "reliability": 0.24,
+  "percentile": 88.3,
+  "reliability": 0.26,
   "group": "goalies",
   "neighbors": [],
   "method": "A 0-100 rating where 50 is the average NHL goalie with 600+ minutes; built on goals saved above expected (MoneyPuck, all situations), this season only."
@@ -58,16 +58,16 @@
   "playerId": 8485545,
   "name": "Michal Postava",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8485545.png",
-  "gamesPlayed": 9,
-  "gamesStarted": 7,
+  "gamesPlayed": 10,
+  "gamesStarted": 8,
   "wins": 6,
-  "losses": 1,
+  "losses": 2,
   "otLosses": 1,
-  "savePct": 0.937198,
-  "gaa": 1.687946,
+  "savePct": 0.929461,
+  "gaa": 1.956084,
   "shutouts": 1,
-  "gsax": 10.32,
-  "pctl_gsax": 88.1,
+  "gsax": 11.07,
+  "pctl_gsax": 88.3,
   "qualifiesForPercentiles": false
  },
  "gameLog": [
@@ -187,6 +187,19 @@
    "savePct": 0.931034,
    "shutout": 0,
    "toi": 60.0
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "started": 1,
+   "decision": "L",
+   "shotsAgainst": 34,
+   "goalsAgainst": 4,
+   "savePct": 0.882353,
+   "shutout": 0,
+   "toi": 59.4
   }
  ],
  "gameScore": null,
@@ -197,7 +210,7 @@
  "myComponents": null,
  "hsc": {},
  "note": null,
- "detGames": 9,
+ "detGames": 10,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -210,5 +223,5 @@
   "template": "nhl"
  },
  "art": false,
- "updatedAt": "2026-12-30T08:56:06-08:00"
+ "updatedAt": "2027-01-02T07:52:58-08:00"
 }

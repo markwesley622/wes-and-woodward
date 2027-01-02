@@ -57,10 +57,10 @@
   {
    "league": "AHL",
    "team": "Grand Rapids Griffins",
-   "gp": 13,
+   "gp": 14,
    "goals": 1,
-   "assists": 2,
-   "points": 3,
+   "assists": 3,
+   "points": 4,
    "plusMinus": 1,
    "pim": 11
   }
@@ -85,7 +85,7 @@
    "onIceXgPct": 0.41,
    "onIceCorsiPct": 0.48,
    "ixgPer60": 0.0,
-   "pctl_onIceXgPct": 4.5,
+   "pctl_onIceXgPct": 4.0,
    "pctl_ixgPer60": 0.0,
    "qualifiesForPercentiles": false
   }
@@ -93,11 +93,11 @@
  "hsc": {
   "Game score": {
    "value": 0.57,
-   "percentile": 71
+   "percentile": 72
   },
   "Offense": {
    "value": -0.6,
-   "percentile": 55
+   "percentile": 54
   },
   "Defense": {
    "value": -0.4,
@@ -112,12 +112,12 @@
   "value": 27.3,
   "low": 22.4,
   "high": 32.9,
-  "isolated": 37.8,
-  "production": 27.5,
+  "isolated": 37.6,
+  "production": 27.4,
   "weightIsolated": 0.012,
   "sustainable": 38.9,
-  "results": 37.8,
-  "percentile": 13.6,
+  "results": 37.6,
+  "percentile": 13.2,
   "goalsBlended": 0.0,
   "goalsSustainable": 0.0,
   "goalsResults": 0.1,
@@ -7370,8 +7370,8 @@
    "team": "UTA",
    "pos": "D",
    "gp": 16,
-   "distance": 0.32,
-   "value": 34.6,
+   "distance": 0.31,
+   "value": 34.3,
    "goals": -0.5,
    "components": {
     "EVO": -0.6,
@@ -7386,31 +7386,31 @@
    "team": "MTL",
    "pos": "D",
    "gp": 11,
-   "distance": 0.33,
-   "value": 33.7,
-   "goals": -0.6,
+   "distance": 0.36,
+   "value": 32.9,
+   "goals": -0.8,
    "components": {
-    "EVO": -0.4,
-    "EVD": -0.0,
+    "EVO": -0.1,
+    "EVD": -0.5,
     "PPO": 0.0,
     "SHD": 0.0,
     "Pens": -0.2
    }
   },
   {
-   "name": "Mario Ferraro",
-   "team": "WPG",
+   "name": "Trevor Van Riemsdyk",
+   "team": "PIT",
    "pos": "D",
-   "gp": 39,
-   "distance": 0.35,
-   "value": 39.4,
-   "goals": 0.3,
+   "gp": 17,
+   "distance": 0.37,
+   "value": 35.6,
+   "goals": -0.3,
    "components": {
-    "EVO": 0.6,
-    "EVD": -0.4,
+    "EVO": -0.6,
+    "EVD": 0.1,
     "PPO": 0.0,
     "SHD": 0.0,
-    "Pens": 0.1
+    "Pens": 0.2
    }
   }
  ],
@@ -7477,5 +7477,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:54:38-08:00"
+ "updatedAt": "2027-01-02T07:03:24-08:00"
 }

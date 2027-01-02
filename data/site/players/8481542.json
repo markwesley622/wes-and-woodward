@@ -26,16 +26,16 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 40,
-  "goals": 1,
+  "gp": 41,
+  "goals": 2,
   "assists": 23,
-  "points": 24,
-  "plusMinus": -2,
-  "pim": 19,
-  "shots": 85,
-  "shootingPct": 0.011765,
-  "toiPerGame": "25:38",
-  "ppPoints": 6,
+  "points": 25,
+  "plusMinus": -5,
+  "pim": 21,
+  "shots": 89,
+  "shootingPct": 0.022472,
+  "toiPerGame": "25:40",
+  "ppPoints": 7,
   "wins": null,
   "losses": null,
   "otLosses": null,
@@ -47,12 +47,12 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 40,
-   "goals": 1,
+   "gp": 41,
+   "goals": 2,
    "assists": 23,
-   "points": 24,
-   "plusMinus": -2,
-   "pim": 19
+   "points": 25,
+   "plusMinus": -5,
+   "pim": 21
   }
  ],
  "moneypuck": {
@@ -60,23 +60,23 @@
   "name": "Moritz Seider",
   "position": "D",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8481542.png",
-  "gamesPlayed": 40,
-  "goals": 1,
+  "gamesPlayed": 41,
+  "goals": 2,
   "assists": 23,
-  "points": 24,
-  "shots": 85,
-  "shootingPct": 0.011765,
-  "toiPerGame": 1538.5,
-  "ixG": 3.89,
-  "goalsAboveExpected": -2.89,
-  "gameScore": 29.47,
+  "points": 25,
+  "shots": 89,
+  "shootingPct": 0.022472,
+  "toiPerGame": 1540.0,
+  "ixG": 4.03,
+  "goalsAboveExpected": -2.03,
+  "gameScore": 29.82,
   "fiveOnFive": {
-   "icetimeMinutes": 764.7,
-   "onIceXgPct": 0.5,
+   "icetimeMinutes": 787.1,
+   "onIceXgPct": 0.49,
    "onIceCorsiPct": 0.53,
    "ixgPer60": 0.131,
-   "pctl_onIceXgPct": 49.5,
-   "pctl_ixgPer60": 25.8,
+   "pctl_onIceXgPct": 40.3,
+   "pctl_ixgPer60": 25.9,
    "qualifiesForPercentiles": true
   }
  },
@@ -90,28 +90,28 @@
    "percentile": 70
   },
   "Defense": {
-   "value": 2.2,
-   "percentile": 88
+   "value": 2.1,
+   "percentile": 87
   },
   "Net": {
-   "value": 2.7,
+   "value": 2.5,
    "percentile": 80
   }
  },
  "score": {
-  "value": 60.7,
-  "low": 50.1,
-  "high": 70.4,
-  "isolated": 54.3,
-  "production": 66.5,
+  "value": 62.9,
+  "low": 52.5,
+  "high": 72.3,
+  "isolated": 58.6,
+  "production": 66.2,
   "weightIsolated": 0.566,
   "sustainable": 48.8,
-  "results": 62.6,
-  "percentile": 73.0,
-  "goalsBlended": 2.6,
+  "results": 71.6,
+  "percentile": 74.8,
+  "goalsBlended": 3.3,
   "goalsSustainable": 1.7,
-  "goalsResults": 3.9,
-  "gameScore": 25.27,
+  "goalsResults": 5.8,
+  "gameScore": 25.68,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -148,19 +148,19 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": -3.4,
-    "results": -1.0,
+    "results": -0.6,
     "shrink": 0.38,
     "repeat": 0.464,
-    "counted": -2.4
+    "counted": -2.3
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 2.6,
-    "results": 1.8,
+    "results": 3.0,
     "shrink": 0.35,
     "repeat": 0.431,
-    "counted": 2.3
+    "counted": 2.8
    },
    {
     "key": "PPO",
@@ -175,16 +175,16 @@
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 1.5,
-    "results": 1.7,
+    "results": 2.1,
     "shrink": 0.15,
     "repeat": 0.199,
-    "counted": 1.6
+    "counted": 1.7
    },
    {
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.9,
-    "results": 0.9,
+    "results": 0.8,
     "shrink": 0.45,
     "repeat": 0.536,
     "counted": 0.9
@@ -192,8 +192,8 @@
   ],
   "raw": {
    "xGAR": 1.8,
-   "GAR": 3.8,
-   "WAR": 0.6,
+   "GAR": 5.8,
+   "WAR": 0.9,
    "xWAR": 0.3,
    "toiAll": 945.9
   },
@@ -210,66 +210,66 @@
    "CF/60": 0.94,
    "CA/60": -1.92
   },
-  "rank": 189,
+  "rank": 176,
   "neighbors": [
    {
-    "rank": 187,
-    "name": "Mason McTavish",
-    "team": "STL",
-    "gp": 39,
+    "rank": 174,
+    "name": "Elias Pettersson",
+    "team": "VAN",
+    "gp": 27,
     "pos": "C",
-    "value": 61.1,
-    "isolated": 52.8,
-    "production": 65.1,
-    "weight": 0.42,
+    "value": 63.1,
+    "isolated": 72.4,
+    "production": 55.1,
+    "weight": 0.38,
     "isMe": false
    },
    {
-    "rank": 188,
-    "name": "William Nylander",
-    "team": "TOR",
-    "gp": 39,
+    "rank": 175,
+    "name": "Simon Holmstrom",
+    "team": "NYI",
+    "gp": 37,
     "pos": "R",
-    "value": 61.0,
-    "isolated": 54.0,
-    "production": 65.2,
-    "weight": 0.48,
+    "value": 63.1,
+    "isolated": 59.1,
+    "production": 64.6,
+    "weight": 0.45,
     "isMe": false
    },
    {
-    "rank": 189,
+    "rank": 176,
     "name": "Moritz Seider",
     "team": "DET",
     "gp": 37,
     "pos": "D",
-    "value": 60.7,
-    "isolated": 54.3,
-    "production": 66.5,
+    "value": 62.9,
+    "isolated": 58.6,
+    "production": 66.2,
     "weight": 0.57,
     "isMe": true
    },
    {
-    "rank": 190,
-    "name": "Anthony Cirelli",
-    "team": "T.B",
-    "gp": 29,
-    "pos": "C",
-    "value": 60.7,
-    "isolated": 54.3,
-    "production": 62.7,
-    "weight": 0.36,
+    "rank": 177,
+    "name": "Roman Kantserov",
+    "team": "CHI",
+    "gp": 36,
+    "pos": "R",
+    "value": 62.7,
+    "isolated": 70.5,
+    "production": 54.1,
+    "weight": 0.44,
     "isMe": false
    },
    {
-    "rank": 191,
-    "name": "Kaapo Kakko",
-    "team": "SEA",
-    "gp": 36,
-    "pos": "R",
-    "value": 60.7,
-    "isolated": 59.8,
-    "production": 59.6,
-    "weight": 0.39,
+    "rank": 178,
+    "name": "Will Smith",
+    "team": "S.J",
+    "gp": 40,
+    "pos": "C",
+    "value": 62.4,
+    "isolated": 52.3,
+    "production": 69.2,
+    "weight": 0.48,
     "isMe": false
    }
   ],
@@ -7379,72 +7379,72 @@
    "gp": 37,
    "toi": 946,
    "components": {
-    "EVO": -2.4,
-    "EVD": 2.3,
+    "EVO": -2.3,
+    "EVD": 2.8,
     "PPO": 0.3,
-    "SHD": 1.6,
+    "SHD": 1.7,
     "Pens": 0.9
    },
-   "total": 2.7,
+   "total": 3.4,
    "xGAR": 1.8,
-   "GAR": 3.8
+   "GAR": 5.8
   }
  ],
  "comps": [
-  {
-   "name": "Esa Lindell",
-   "team": "DAL",
-   "pos": "D",
-   "gp": 31,
-   "distance": 1.38,
-   "value": 60.6,
-   "goals": 3.6,
-   "components": {
-    "EVO": 0.1,
-    "EVD": 1.8,
-    "PPO": -0.1,
-    "SHD": 1.0,
-    "Pens": 0.7
-   }
-  },
   {
    "name": "Adam Wilsby",
    "team": "NSH",
    "pos": "D",
    "gp": 37,
-   "distance": 1.48,
-   "value": 75.4,
-   "goals": 6.2,
+   "distance": 1.41,
+   "value": 74.4,
+   "goals": 6.1,
    "components": {
-    "EVO": 1.0,
-    "EVD": 2.8,
+    "EVO": 1.1,
+    "EVD": 2.7,
     "PPO": 0.0,
-    "SHD": 1.8,
+    "SHD": 1.7,
     "Pens": 0.6
    }
   },
   {
-   "name": "Yan Kuznetsov",
-   "team": "CGY",
+   "name": "Esa Lindell",
+   "team": "DAL",
    "pos": "D",
-   "gp": 37,
-   "distance": 1.51,
-   "value": 47.3,
-   "goals": 1.5,
+   "gp": 31,
+   "distance": 1.52,
+   "value": 62.1,
+   "goals": 3.9,
    "components": {
-    "EVO": -1.7,
-    "EVD": 2.1,
+    "EVO": 0.5,
+    "EVD": 1.6,
     "PPO": 0.0,
     "SHD": 1.1,
-    "Pens": 0.0
+    "Pens": 0.7
+   }
+  },
+  {
+   "name": "Albert Johansson",
+   "team": "DET",
+   "pos": "D",
+   "gp": 26,
+   "distance": 1.57,
+   "value": 60.1,
+   "goals": 3.6,
+   "components": {
+    "EVO": -0.1,
+    "EVD": 2.2,
+    "PPO": 0.0,
+    "SHD": 0.8,
+    "Pens": 0.7
    }
   }
  ],
  "myComponents": {
-  "EVO": -2.4,
-  "EVD": 2.3,
+  "EVO": -2.3,
+  "EVD": 2.8,
   "PPO": 0.3,
-  "SHD": 1.6,
+  "SHD": 1.7,
   "Pens": 0.9
  },
  "gameLog": [
@@ -8407,12 +8407,36 @@
     "moneypuck": 1.3,
     "hockeystatcards": 4.13
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 1,
+   "assists": 0,
+   "points": 1,
+   "plusMinus": -3,
+   "shots": 4,
+   "pim": 2,
+   "toi": 26.7,
+   "ixg": 0.11,
+   "xgf": 0.93,
+   "xga": 1.26,
+   "gf": 0.0,
+   "ga": 2.0,
+   "blocks": 1.0,
+   "gameScore": 0.41,
+   "gameScoreParts": {
+    "moneypuck": 0.35,
+    "hockeystatcards": 0.48
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
   "average": 0.63,
-  "games": 40,
+  "games": 41,
   "best": {
    "date": "2026-10-09",
    "opponent": "SEA",
@@ -8426,7 +8450,7 @@
   "above2": 7,
   "below0": 15
  },
- "detGames": 40,
+ "detGames": 41,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8439,5 +8463,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:55:52-08:00"
+ "updatedAt": "2027-01-02T07:52:43-08:00"
 }

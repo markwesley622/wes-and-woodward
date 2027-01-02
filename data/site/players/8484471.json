@@ -26,15 +26,15 @@
  "seasonLine": {
   "league": "NHL",
   "team": null,
-  "gp": 40,
+  "gp": 41,
   "goals": 13,
   "assists": 9,
   "points": 22,
-  "plusMinus": 6,
+  "plusMinus": 4,
   "pim": 19,
-  "shots": 75,
-  "shootingPct": 0.173333,
-  "toiPerGame": "18:21",
+  "shots": 78,
+  "shootingPct": 0.166667,
+  "toiPerGame": "18:26",
   "ppPoints": 4,
   "wins": null,
   "losses": null,
@@ -47,11 +47,11 @@
   {
    "league": "NHL",
    "team": "Detroit Red Wings",
-   "gp": 40,
+   "gp": 41,
    "goals": 13,
    "assists": 9,
    "points": 22,
-   "plusMinus": 6,
+   "plusMinus": 4,
    "pim": 19
   }
  ],
@@ -60,58 +60,58 @@
   "name": "Emmitt Finnie",
   "position": "C",
   "headshot": "https://assets.nhle.com/mugs/nhl/20262027/DET/8484471.png",
-  "gamesPlayed": 40,
+  "gamesPlayed": 41,
   "goals": 13,
   "assists": 9,
   "points": 22,
-  "shots": 75,
-  "shootingPct": 0.173333,
-  "toiPerGame": 1100.5,
-  "ixG": 11.85,
-  "goalsAboveExpected": 1.15,
-  "gameScore": 26.38,
+  "shots": 78,
+  "shootingPct": 0.166667,
+  "toiPerGame": 1105.7,
+  "ixG": 12.62,
+  "goalsAboveExpected": 0.38,
+  "gameScore": 26.28,
   "fiveOnFive": {
-   "icetimeMinutes": 565.3,
+   "icetimeMinutes": 582.5,
    "onIceXgPct": 0.53,
    "onIceCorsiPct": 0.53,
-   "ixgPer60": 0.745,
-   "pctl_onIceXgPct": 64.9,
-   "pctl_ixgPer60": 59.5,
+   "ixgPer60": 0.723,
+   "pctl_onIceXgPct": 63.5,
+   "pctl_ixgPer60": 54.7,
    "qualifiesForPercentiles": true
   }
  },
  "hsc": {
   "Game score": {
-   "value": 0.76,
+   "value": 0.75,
    "percentile": 80
   },
   "Offense": {
-   "value": 2.5,
-   "percentile": 84
+   "value": 2.4,
+   "percentile": 83
   },
   "Defense": {
-   "value": 1.0,
-   "percentile": 73
+   "value": 1.1,
+   "percentile": 75
   },
   "Net": {
-   "value": 3.5,
-   "percentile": 84
+   "value": 3.4,
+   "percentile": 83
   }
  },
  "score": {
-  "value": 72.9,
-  "low": 63.7,
-  "high": 80.5,
-  "isolated": 72.4,
-  "production": 71.0,
+  "value": 71.4,
+  "low": 62.0,
+  "high": 79.3,
+  "isolated": 70.2,
+  "production": 70.3,
   "weightIsolated": 0.451,
   "sustainable": 74.4,
-  "results": 65.7,
-  "percentile": 84.4,
-  "goalsBlended": 5.6,
+  "results": 59.8,
+  "percentile": 83.5,
+  "goalsBlended": 5.3,
   "goalsSustainable": 6.4,
-  "goalsResults": 4.4,
-  "gameScore": 28.4,
+  "goalsResults": 3.7,
+  "gameScore": 28.62,
   "blend": {
    "sustainable": 0.6,
    "results": 0.4
@@ -148,16 +148,16 @@
     "key": "EVO",
     "label": "Even-strength offense",
     "sustainable": 5.2,
-    "results": 3.7,
+    "results": 3.5,
     "shrink": 0.31,
     "repeat": 0.464,
-    "counted": 4.6
+    "counted": 4.5
    },
    {
     "key": "EVD",
     "label": "Even-strength defense",
     "sustainable": 1.0,
-    "results": 1.5,
+    "results": 1.6,
     "shrink": 0.28,
     "repeat": 0.431,
     "counted": 1.2
@@ -166,25 +166,25 @@
     "key": "PPO",
     "label": "Power play",
     "sustainable": 0.2,
-    "results": -1.0,
+    "results": -1.5,
     "shrink": 0.23,
     "repeat": 0.371,
-    "counted": -0.3
+    "counted": -0.5
    },
    {
     "key": "SHD",
     "label": "Penalty kill",
     "sustainable": 0.0,
-    "results": 0.2,
+    "results": 0.0,
     "shrink": 0.11,
     "repeat": 0.199,
-    "counted": 0.1
+    "counted": 0.0
    },
    {
     "key": "Pens",
     "label": "Penalties drawn minus taken",
     "sustainable": 0.0,
-    "results": 0.0,
+    "results": 0.1,
     "shrink": 0.37,
     "repeat": 0.536,
     "counted": 0.0
@@ -192,8 +192,8 @@
   ],
   "raw": {
    "xGAR": 6.5,
-   "GAR": 4.4,
-   "WAR": 0.7,
+   "GAR": 3.7,
+   "WAR": 0.6,
    "xWAR": 1.0,
    "toiAll": 675.5
   },
@@ -210,66 +210,66 @@
    "CF/60": 0.86,
    "CA/60": 0.48
   },
-  "rank": 109,
+  "rank": 115,
   "neighbors": [
    {
-    "rank": 107,
-    "name": "Frank Nazar",
-    "team": "CHI",
-    "gp": 34,
-    "pos": "C",
-    "value": 73.5,
-    "isolated": 79.9,
-    "production": 65.4,
+    "rank": 113,
+    "name": "Hampus Lindholm",
+    "team": "BOS",
+    "gp": 31,
+    "pos": "D",
+    "value": 71.6,
+    "isolated": 83.6,
+    "production": 57.4,
     "weight": 0.43,
     "isMe": false
    },
    {
-    "rank": 108,
-    "name": "Dylan Holloway",
-    "team": "STL",
-    "gp": 39,
-    "pos": "L",
-    "value": 73.2,
-    "isolated": 61.7,
-    "production": 79.0,
-    "weight": 0.45,
+    "rank": 114,
+    "name": "Jake Sanderson",
+    "team": "OTT",
+    "gp": 30,
+    "pos": "D",
+    "value": 71.5,
+    "isolated": 68.0,
+    "production": 72.2,
+    "weight": 0.47,
     "isMe": false
    },
    {
-    "rank": 109,
+    "rank": 115,
     "name": "Emmitt Finnie",
     "team": "DET",
     "gp": 37,
     "pos": "C",
-    "value": 72.9,
-    "isolated": 72.4,
-    "production": 71.0,
+    "value": 71.4,
+    "isolated": 70.2,
+    "production": 70.3,
     "weight": 0.45,
     "isMe": true
    },
    {
-    "rank": 110,
+    "rank": 116,
     "name": "Justin Barron",
     "team": "STL",
     "gp": 36,
     "pos": "D",
-    "value": 72.5,
-    "isolated": 81.5,
-    "production": 62.1,
+    "value": 71.4,
+    "isolated": 80.1,
+    "production": 61.4,
     "weight": 0.42,
     "isMe": false
    },
    {
-    "rank": 111,
-    "name": "Matvei Michkov",
-    "team": "PHI",
+    "rank": 117,
+    "name": "Jack Roslovic",
+    "team": "TOR",
     "gp": 36,
-    "pos": "R",
-    "value": 72.5,
-    "isolated": 79.9,
-    "production": 64.4,
-    "weight": 0.4,
+    "pos": "C",
+    "value": 71.3,
+    "isolated": 64.3,
+    "production": 74.1,
+    "weight": 0.42,
     "isMe": false
    }
   ],
@@ -7319,15 +7319,15 @@
    "gp": 37,
    "toi": 676,
    "components": {
-    "EVO": 4.6,
+    "EVO": 4.5,
     "EVD": 1.2,
-    "PPO": -0.3,
-    "SHD": 0.1,
+    "PPO": -0.5,
+    "SHD": 0.0,
     "Pens": 0.0
    },
-   "total": 5.6,
+   "total": 5.2,
    "xGAR": 6.5,
-   "GAR": 4.4
+   "GAR": 3.7
   }
  ],
  "comps": [
@@ -7336,15 +7336,31 @@
    "team": "BOS",
    "pos": "C",
    "gp": 29,
-   "distance": 0.52,
-   "value": 68.5,
-   "goals": 4.9,
+   "distance": 0.5,
+   "value": 65.5,
+   "goals": 4.5,
    "components": {
-    "EVO": 3.5,
-    "EVD": 1.5,
-    "PPO": -0.1,
+    "EVO": 3.4,
+    "EVD": 1.3,
+    "PPO": -0.2,
     "SHD": 0.0,
     "Pens": 0.0
+   }
+  },
+  {
+   "name": "Denver Barkey",
+   "team": "PHI",
+   "pos": "C",
+   "gp": 35,
+   "distance": 0.79,
+   "value": 64.7,
+   "goals": 4.3,
+   "components": {
+    "EVO": 3.5,
+    "EVD": 1.7,
+    "PPO": -0.4,
+    "SHD": 0.0,
+    "Pens": -0.4
    }
   },
   {
@@ -7352,39 +7368,23 @@
    "team": "MTL",
    "pos": "C",
    "gp": 31,
-   "distance": 0.71,
-   "value": 67.8,
+   "distance": 0.79,
+   "value": 67.3,
    "goals": 4.8,
    "components": {
-    "EVO": 4.6,
-    "EVD": 1.0,
+    "EVO": 5.0,
+    "EVD": 0.6,
     "PPO": -0.4,
     "SHD": 0.1,
-    "Pens": -0.5
-   }
-  },
-  {
-   "name": "Jesperi Kotkaniemi",
-   "team": "CAR",
-   "pos": "C",
-   "gp": 25,
-   "distance": 0.79,
-   "value": 69.3,
-   "goals": 5.0,
-   "components": {
-    "EVO": 4.0,
-    "EVD": 1.5,
-    "PPO": -0.1,
-    "SHD": 0.0,
-    "Pens": -0.5
+    "Pens": -0.4
    }
   }
  ],
  "myComponents": {
-  "EVO": 4.6,
+  "EVO": 4.5,
   "EVD": 1.2,
-  "PPO": -0.3,
-  "SHD": 0.1,
+  "PPO": -0.5,
+  "SHD": 0.0,
   "Pens": 0.0
  },
  "gameLog": [
@@ -8347,12 +8347,36 @@
     "moneypuck": 1.015,
     "hockeystatcards": 1.04
    }
+  },
+  {
+   "gameId": 2026020643,
+   "date": "2026-12-31",
+   "opponent": "CAR",
+   "home": true,
+   "goals": 0,
+   "assists": 0,
+   "points": 0,
+   "plusMinus": -2,
+   "shots": 3,
+   "pim": 0,
+   "toi": 21.9,
+   "ixg": 0.85,
+   "xgf": 0.98,
+   "xga": 1.09,
+   "gf": 0.0,
+   "ga": 1.0,
+   "blocks": 1.0,
+   "gameScore": 0.22,
+   "gameScoreParts": {
+    "moneypuck": -0.095,
+    "hockeystatcards": 0.53
+   }
   }
  ],
  "teamGameScore": null,
  "gameScore": {
-  "average": 0.71,
-  "games": 40,
+  "average": 0.7,
+  "games": 41,
   "best": {
    "date": "2026-10-13",
    "opponent": "NJD",
@@ -8366,7 +8390,7 @@
   "above2": 4,
   "below0": 10
  },
- "detGames": 40,
+ "detGames": 41,
  "currentTeam": "DET",
  "prospect": false,
  "prospectStatus": {
@@ -8379,5 +8403,5 @@
   "template": "nhl"
  },
  "art": true,
- "updatedAt": "2026-12-30T08:52:58-08:00"
+ "updatedAt": "2027-01-02T06:30:46-08:00"
 }

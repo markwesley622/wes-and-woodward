@@ -31,11 +31,11 @@
   {
    "league": "OHL",
    "team": "Erie Otters",
-   "gp": 30,
-   "g": 11,
+   "gp": 31,
+   "g": 13,
    "a": 5,
-   "pts": 16,
-   "pm": -12,
+   "pts": 18,
+   "pm": -10,
    "pim": 8,
    "gaa": null,
    "svp": null,
@@ -123,11 +123,11 @@
     {
      "league": "OHL",
      "team": "Erie Otters",
-     "gp": 30,
-     "g": 11,
+     "gp": 31,
+     "g": 13,
      "a": 5,
-     "pts": 16,
-     "pm": -12,
+     "pts": 18,
+     "pm": -10,
      "pim": 8,
      "gaa": null,
      "svp": null,
@@ -164,19 +164,19 @@
   "table": "OHL",
   "coef": 0.144,
   "team": "Erie Otters",
-  "gp": 30,
-  "g": 11,
+  "gp": 31,
+  "g": 13,
   "a": 5,
-  "pts": 16,
-  "pgp": 0.533,
-  "lineGp": 30,
-  "nhle": 0.077,
-  "nhlePace": 6.5,
+  "pts": 18,
+  "pgp": 0.581,
+  "lineGp": 31,
+  "nhle": 0.084,
+  "nhlePace": 7.1,
   "lines": [
    "OHL"
   ],
-  "feature": 0.0687,
-  "feature1": 0.077,
+  "feature": 0.0733,
+  "feature1": 0.084,
   "featureSeasons": 2
  },
  "league": {
@@ -192,34 +192,84 @@
    "season": "2026-2027",
    "ageBucket": "U19",
    "cohortN": 86,
-   "gp": 30,
-   "value": 0.5333,
-   "percentile": 53.5,
-   "percentileAllAges": 55.9,
+   "gp": 31,
+   "value": 0.5806,
+   "percentile": 59.3,
+   "percentileAllAges": 60.5,
    "allAgesN": 1875
   }
  },
  "ceiling": {
   "n": 50,
-  "expected": 8.1,
+  "expected": 6.1,
   "median": 0.0,
   "p75": 0.0,
-  "p90": 31.0,
-  "pRegular": 0.22,
-  "pTopLine": 0.04,
-  "pAboveAvg": 0.08,
+  "p90": 26.5,
+  "pRegular": 0.18,
+  "pTopLine": 0.02,
+  "pAboveAvg": 0.06,
   "pElite": 0.0,
   "poolN": 1362,
   "group": "F",
   "age": 18,
   "pickWeight": 1.0,
   "tier": "replacement level",
-  "pCeiling": 0.22,
+  "pCeiling": 0.18,
   "featureBand": [
-   0.058,
-   0.083
+   0.06,
+   0.085
   ],
   "examples": [
+   {
+    "name": "Avery Peterson",
+    "year": 2013,
+    "pick": 167,
+    "league": "USHL",
+    "feature": 0.073,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Steven Lorentz",
+    "year": 2015,
+    "pick": 186,
+    "league": "OHL",
+    "feature": 0.0733,
+    "peak": 18.0,
+    "tier": "replacement level",
+    "nhlGp": 381
+   },
+   {
+    "name": "Mason Appleton",
+    "year": 2015,
+    "pick": 168,
+    "league": "USHL",
+    "feature": 0.0743,
+    "peak": 52.2,
+    "tier": "above average",
+    "nhlGp": 467
+   },
+   {
+    "name": "Mitchell Hoelscher",
+    "year": 2018,
+    "pick": 172,
+    "league": "OHL",
+    "feature": 0.0767,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Austin Carroll",
+    "year": 2014,
+    "pick": 184,
+    "league": "WHL",
+    "feature": 0.0737,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Tommy Wingels",
     "year": 2008,
@@ -231,6 +281,16 @@
     "nhlGp": 448
    },
    {
+    "name": "Dominik Kubal\u00edk",
+    "year": 2013,
+    "pick": 191,
+    "league": "OHL",
+    "feature": 0.073,
+    "peak": 76.8,
+    "tier": "top-line",
+    "nhlGp": 357
+   },
+   {
     "name": "Tyler Randell",
     "year": 2009,
     "pick": 176,
@@ -239,66 +299,6 @@
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 27
-   },
-   {
-    "name": "Stephen Johnston",
-    "year": 2008,
-    "pick": 181,
-    "league": "OHL",
-    "feature": 0.067,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Cam Darcy",
-    "year": 2014,
-    "pick": 185,
-    "league": "USHL",
-    "feature": 0.0677,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Eric Wellwood",
-    "year": 2009,
-    "pick": 172,
-    "league": "OHL",
-    "feature": 0.0647,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 31
-   },
-   {
-    "name": "Roy Radke",
-    "year": 2015,
-    "pick": 164,
-    "league": "OHL",
-    "feature": 0.07,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Andre Lee",
-    "year": 2019,
-    "pick": 188,
-    "league": "USHL",
-    "feature": 0.0693,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 27
-   },
-   {
-    "name": "Kristians Pelss",
-    "year": 2010,
-    "pick": 181,
-    "league": "WHL",
-    "feature": 0.066,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
    }
   ]
  },
@@ -319,8 +319,8 @@
   "w": 0.5,
   "sinceDraft": 0,
   "pedigreeExpected": 7.5,
-  "cohortExpected": 8.1,
-  "expected": 7.8,
+  "cohortExpected": 6.1,
+  "expected": 6.8,
   "tier": "replacement level"
  },
  "trajectory": {
@@ -333,19 +333,19 @@
   "to": {
    "season": "2026-2027",
    "league": "OHL",
-   "feature": 0.077,
-   "gp": 30
+   "feature": 0.084,
+   "gp": 31
   },
-  "delta": 0.025
+  "delta": 0.032
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 30,
+  "gp": 31,
   "season": "2026-2027"
  },
  "rank": 19,
- "score": 7.8,
+ "score": 6.8,
  "rankStart": 21,
  "rankStartDate": "2026-10-06"
 }

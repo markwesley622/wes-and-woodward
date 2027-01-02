@@ -31,11 +31,11 @@
   {
    "league": "NCAA",
    "team": "Univ. of Wisconsin",
-   "gp": 19,
+   "gp": 20,
    "g": 3,
-   "a": 3,
-   "pts": 6,
-   "pm": 20,
+   "a": 4,
+   "pts": 7,
+   "pm": 24,
    "pim": 8,
    "gaa": null,
    "svp": null,
@@ -72,11 +72,11 @@
     {
      "league": "NCAA",
      "team": "Univ. of Wisconsin",
-     "gp": 19,
+     "gp": 20,
      "g": 3,
-     "a": 3,
-     "pts": 6,
-     "pm": 20,
+     "a": 4,
+     "pts": 7,
+     "pm": 24,
      "pim": 8,
      "gaa": null,
      "svp": null,
@@ -162,19 +162,19 @@
   "table": "NCAA",
   "coef": 0.194,
   "team": "Univ. of Wisconsin",
-  "gp": 19,
+  "gp": 20,
   "g": 3,
-  "a": 3,
-  "pts": 6,
-  "pgp": 0.316,
-  "lineGp": 19,
-  "nhle": 0.061,
-  "nhlePace": 5.1,
+  "a": 4,
+  "pts": 7,
+  "pgp": 0.35,
+  "lineGp": 20,
+  "nhle": 0.068,
+  "nhlePace": 5.7,
   "lines": [
    "NCAA"
   ],
-  "feature": 0.0563,
-  "feature1": 0.061,
+  "feature": 0.061,
+  "feature1": 0.068,
   "featureSeasons": 2
  },
  "league": {
@@ -200,10 +200,10 @@
    "season": "2026-2027",
    "ageBucket": "U23",
    "cohortN": 84,
-   "gp": 19,
-   "value": 0.3158,
-   "percentile": 53.6,
-   "percentileAllAges": 56.5,
+   "gp": 20,
+   "value": 0.35,
+   "percentile": 64.3,
+   "percentileAllAges": 66.3,
    "allAgesN": 1198
   }
  },
@@ -224,10 +224,40 @@
   "tier": "replacement level",
   "pCeiling": 0.06,
   "featureBand": [
-   0.032,
-   0.072
+   0.04,
+   0.08
   ],
   "examples": [
+   {
+    "name": "Tyler Nanne",
+    "year": 2014,
+    "pick": 142,
+    "league": "NCAA",
+    "feature": 0.0613,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Michael Karow",
+    "year": 2017,
+    "pick": 126,
+    "league": "NCAA",
+    "feature": 0.06,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
+   {
+    "name": "Cliff Watson",
+    "year": 2012,
+    "pick": 168,
+    "league": "NCAA",
+    "feature": 0.0607,
+    "peak": null,
+    "tier": "did not stick",
+    "nhlGp": 0
+   },
    {
     "name": "Nick Seeler",
     "year": 2011,
@@ -249,61 +279,31 @@
     "nhlGp": 0
    },
    {
-    "name": "Nikolas Koberstein",
-    "year": 2014,
-    "pick": 125,
+    "name": "Dane Birks",
+    "year": 2013,
+    "pick": 164,
     "league": "NCAA",
-    "feature": 0.053,
+    "feature": 0.066,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
    },
    {
-    "name": "Michael Karow",
-    "year": 2017,
-    "pick": 126,
+    "name": "Vincent Desharnais",
+    "year": 2016,
+    "pick": 183,
     "league": "NCAA",
-    "feature": 0.06,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
+    "feature": 0.0587,
+    "peak": 8.7,
+    "tier": "replacement level",
+    "nhlGp": 220
    },
    {
-    "name": "Tyler Nanne",
-    "year": 2014,
-    "pick": 142,
+    "name": "Ryan Jones",
+    "year": 2016,
+    "pick": 121,
     "league": "NCAA",
-    "feature": 0.0613,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Luke Witkowski",
-    "year": 2008,
-    "pick": 160,
-    "league": "NCAA",
-    "feature": 0.0523,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 132
-   },
-   {
-    "name": "Benton Maass",
-    "year": 2017,
-    "pick": 182,
-    "league": "NCAA",
-    "feature": 0.055,
-    "peak": null,
-    "tier": "did not stick",
-    "nhlGp": 0
-   },
-   {
-    "name": "Matthew Berkovitz",
-    "year": 2014,
-    "pick": 123,
-    "league": "NCAA",
-    "feature": 0.05,
+    "feature": 0.068,
     "peak": null,
     "tier": "did not stick",
     "nhlGp": 0
@@ -341,15 +341,15 @@
   "to": {
    "season": "2026-2027",
    "league": "NCAA",
-   "feature": 0.061,
-   "gp": 19
+   "feature": 0.068,
+   "gp": 20
   },
-  "delta": 0.014
+  "delta": 0.021
  },
  "nhlSample": null,
  "nhlUsage": null,
  "availability": {
-  "gp": 19,
+  "gp": 20,
   "season": "2026-2027"
  },
  "rank": 30,
